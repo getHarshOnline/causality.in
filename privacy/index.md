@@ -6,7 +6,7 @@ Title: Privacy notice
 
 # Privacy notice
 
-RawThoughts Enterprises Private Limited (RTEPL) is responsible for deciding how personal data is used on [rawthoughts.in](https://rawthoughts.in/) (on RawThoughts), [causality.in](https://causality.in/), [sleepwalker.in](https://sleepwalker.in/) (on Sleepwalker) and [post-agi-economics.org](https://post-agi-economics.org/) (on Post-AGI Economics), and on their subdomains, including the documentation at [docs.rawthoughts.in](https://docs.rawthoughts.in/gazette/overview) and [docs.causality.in](https://docs.causality.in/reckon/overview). RTEPL publishes and operates these websites. This notice explains the information handled when you read these websites or use their contact and reading tools.
+RawThoughts Enterprises Private Limited (RTEPL) is responsible for deciding how personal data is used on [rawthoughts.in](https://rawthoughts.in/) (on RawThoughts), [causality.in](https://causality.in/), [sleepwalker.in](https://sleepwalker.in/) (on Sleepwalker) and [post-agi-economics.org](https://post-agi-economics.org/) (on Post-AGI Economics), and on their subdomains, including the documentation at [docs.rawthoughts.in](https://docs.rawthoughts.in/gazette/overview) and [docs.causality.in](https://docs.causality.in/reckon/overview). RTEPL publishes and operates the four publications and the documentation sites. Substack operates the newsletter website where RTEPL publishes the RawThoughts newsletter. This notice explains what happens to your information when you read these sites, use their tools or visit the newsletter.
 
 <a id="visiting-the-website"></a>
 
@@ -48,7 +48,11 @@ The reading cache sets no cookies. It stores public page content in your browser
 
 Google Analytics is optional on the four publications named above. Each site asks before loading Google’s tag. Allow covers the pages of the site where you chose it. The site saves either answer and keeps the notice closed. You can change your choice any time in **Settings → Google Analytics**.
 
-We use Analytics to understand which pages people read, how far they read, which videos they play and which links they follow next. For example, we can see which writing leads to a newsletter signup link or an enquiry link. We record the handoff, without the text of your message, your search terms or a confirmation that you subscribed. Google receives the measurement data under its [policy for sites that use its services](https://policies.google.com/technologies/partner-sites).
+We use Analytics to understand which pages you read, how far you read, which videos you play and which links you follow. We record the kind of page you read and the version of the site that served it.
+
+This tells us which writing leads to a click to join the newsletter or open a services enquiry email. If we recognise the outside site or service that sent you here, we record only its domain. When you click an email button, we record the page and button you used. A link to Services can carry the site, page and button you followed. If you allow Analytics, we use those labels when you open an enquiry email. Analytics leaves out your message and search terms. Google estimates your country and region from your connection.
+
+Google receives the measurement data under its [policy for sites that use its services](https://policies.google.com/technologies/partner-sites).
 
 When you set your Analytics choice, the publication saves it in its own cookie.
 
@@ -67,9 +71,15 @@ The site's copy of the choice in browser storage stays until you change your cho
 
 ### Analytics on the documentation sites
 
-On docs.rawthoughts.in and docs.causality.in, use **Change analytics settings** in the footer to choose whether to allow Google Analytics. The tag loads only after you choose **Allow analytics**. We use it to see which documentation pages people read. The measurement includes the page address without its query or fragment.
+On docs.rawthoughts.in and docs.causality.in, use **Change analytics settings** in the footer to choose whether to allow Google Analytics. The tag loads only after you choose **Allow analytics**. We record which documentation site and page you opened and which version was served. Analytics receives the page address without its query or fragment. If we recognise the outside site that sent you here, we record only its domain.
 
 Each documentation site saves your choice in its own browser storage. If you allow Analytics, the Google tag can set `_ga` and `_ga_<container-id>` on that documentation hostname. Those cookies let Google distinguish browsers and visits. You can go back to **Change analytics settings** and choose **Keep analytics off** at any time. With Off saved, the site stops future measurement and removes its Google Analytics cookies from that hostname. If your browser cannot save Off, clear that documentation site’s stored data to remove your earlier choice.
+
+<a id="analytics-on-the-newsletter"></a>
+
+### Analytics on the newsletter
+
+The [RawThoughts newsletter](https://newsletter.rawthoughts.in/) runs on Substack. Substack handles signups, sends the newsletter and runs its own tracking tools, including a Google Ads tag. Its [privacy policy](https://substack.com/privacy) explains how it uses your data. Substack’s cookie choices depend on your location. Substack can load our Google Analytics tag and send a page view when you open the newsletter or signup page, before it offers a choice. We use those page views to understand visits to the newsletter. When you follow a newsletter signup link from one of our sites, it tells Substack the site and button you followed.
 
 <a id="asking-about-a-passage"></a>
 
@@ -77,11 +87,15 @@ Each documentation site saves your choice in its own browser storage. If you all
 
 When you select text and choose a reading assistant, the link opens that provider with the selected passage, nearby context, the section and article titles, the publication's name, and the article and publication addresses. The passage is limited to 4,096 characters and the nearby context to 1,024. Selecting text alone prepares the link in your browser; choosing the provider sends it there.
 
+If you allow Analytics, we record which assistant you chose. Analytics receives none of the passage or its context.
+
 The assistant is an external service. The request is included in its link, so it can also appear in your browser history. The provider's own terms, privacy policy and your account settings govern what it does with the request and any conversation that follows. Reading the article does not require using an assistant.
 
 <a id="how-long-information-is-kept"></a>
 
 ## How long information is kept
+
+Google Analytics keeps visit and action details for up to 14 months. New activity restarts the 14-month period for your browser identifier. Totals in summary reports can last longer.
 
 We keep no record of visits on our own systems; GitHub and Mintlify keep their connection logs for the periods their policies set. Correspondence you send is kept for as long as the matter it concerns needs it and as the law requires.
 

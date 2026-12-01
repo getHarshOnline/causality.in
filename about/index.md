@@ -64,4 +64,4 @@ Causality is a research programme within RawThoughts Enterprises Private Limited
 
 We share it in the RawThoughts newsletter.
 
-[Sign up for RawThoughts newsletter](https://newsletter.rawthoughts.in/subscribe?utm_source=causality.in&utm_medium=referral&utm_campaign=rawthoughts-newsletter)
+[Sign up for RawThoughts newsletter](https://newsletter.rawthoughts.in/subscribe?utm_source=causality.in&utm_medium=referral&utm_campaign=rawthoughts-newsletter&utm_content=newsletter-about)
