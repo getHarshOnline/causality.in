@@ -46,7 +46,7 @@ The reading cache sets no cookies. It stores public page content in your browser
 
 ### Cookies and optional analytics
 
-Google Analytics is optional on the four publications named above. The Mintlify documentation sites are outside this measurement. Each site asks before loading Google’s tag. Allow covers the pages of the site where you chose it. The site saves either answer and keeps the notice closed. You can change your choice any time in **Settings → Google Analytics**.
+Google Analytics is optional on the four publications named above. Each site asks before loading Google’s tag. Allow covers the pages of the site where you chose it. The site saves either answer and keeps the notice closed. You can change your choice any time in **Settings → Google Analytics**.
 
 We use Analytics to understand which pages people read, how far they read, which videos they play and which links they follow next. For example, we can see which writing leads to a newsletter signup link or an enquiry link. We record the handoff, without the text of your message, your search terms or a confirmation that you subscribed. Google receives the measurement data under its [policy for sites that use its services](https://policies.google.com/technologies/partner-sites).
 
@@ -62,6 +62,14 @@ The choice cookie records your answer and the Analytics stream and notice it app
 Google sets its measurement cookies for this site after you allow Analytics. The browser keeps those cookies on this hostname. `_ga` lets it distinguish browsers across visits. `_ga_<container-id>` keeps pages and actions in the same visit together. The Google tag sets the suffix. Google gives both cookies a default lifetime of two years and can renew them on later visits. Your browser may shorten that lifetime.
 
 The site's copy of the choice in browser storage stays until you change your choice or clear the site's data. **Keep analytics off** stops future measurement on that site. Settings warns you if the browser cannot save the change. In that case, use your browser's site-data controls to remove the earlier saved choice. You can also use those controls to remove measurement cookies already stored. [Google's cookie reference](https://support.google.com/analytics/answer/11397207) lists the measurement cookies and their defaults.
+
+<a id="analytics-on-the-documentation-sites"></a>
+
+### Analytics on the documentation sites
+
+On docs.rawthoughts.in and docs.causality.in, use **Change analytics settings** in the footer to choose whether to allow Google Analytics. The tag loads only after you choose **Allow analytics**. We use it to see which documentation pages people read. The measurement includes the page address without its query or fragment.
+
+Each documentation site saves your choice in its own browser storage. If you allow Analytics, the Google tag can set `_ga` and `_ga_<container-id>` on that documentation hostname. Those cookies let Google distinguish browsers and visits. You can go back to **Change analytics settings** and choose **Keep analytics off** at any time. With Off saved, the site stops future measurement and removes its Google Analytics cookies from that hostname. If your browser cannot save Off, clear that documentation site’s stored data to remove your earlier choice.
 
 <a id="asking-about-a-passage"></a>
 
