@@ -38,7 +38,7 @@ That makes the elementary example useful beyond its simplicity. It shows how a w
 
 ## Predicting is another construction
 
-A planner can simulate candidate actions, score their predicted consequences and choose one. Its predictions may be mistaken because the action at the present time depends on an available model of the future, not an observation of the actual future. The prediction and objective are the information available for that choice. Comparing the actions they select and the outcomes that follow tests their usefulness; the actual future remains something the planner will encounter, including the consequences its model missed.
+A planner can simulate candidate actions, score their predicted consequences and choose one. Its choice rests on a model of the future rather than an observation of it, so its predictions can be wrong. The prediction and the objective are all it has to choose with. Comparing the actions they select with the outcomes that follow tests how useful they are; the planner meets the actual future later, including the consequences its model missed.
 
 An equation containing $x(t+\tau)$ makes a different commitment. One must specify a domain, admissible solution class and boundary data, and establish whether a solution exists or is unique. Inconsistency or non-uniqueness is a possible mathematical outcome. Physical realisation would be a further question about that particular model.
 
@@ -68,6 +68,6 @@ Eliminating an unobserved linear component from a larger model can leave a histo
 
 The wider ambition is to understand how the path taken changes what a description needs to preserve. Two states may answer the same questions now and give different answers after an allowed continuation. A terminal condition may rule out a path that otherwise looks locally admissible. A model adequate for one predicted future may fail when another becomes relevant. These are connected intuitions, but they are not the same mathematical relation.
 
-[MONAD](https://causality.in/monad/) investigates descriptions, probes and the continuations a description permits; its temporal branch asks how planning, whole-trajectory constraints and literal advanced states fit into that inquiry. How the three connect remains research work. The endpoint calculation supplies one exact construction, not a theory of every temporal dependence or a physical demonstration of retrocausation.
+[MONAD](https://causality.in/monad/) investigates descriptions, probes and the continuations a description permits; its temporal branch asks how planning, whole-trajectory constraints and literal advanced states fit into that inquiry. How the three connect is what that branch is working out. The endpoint calculation supplies one exact construction, not a theory of every temporal dependence or a physical demonstration of retrocausation.
 
 What makes the question promising is the possibility of following a local description through a larger stretch of permitted change. Instead of giving the future a mysterious influence, we can ask which paths remain possible, which information their selection requires, and where a present description ceases to be enough.

@@ -31,7 +31,7 @@ Remembering an early clue and practising an old skill put different demands on m
 
 You can change how much memory the task receives, or change the rule that chooses what survives. Keep the other choice fixed when you want to understand its effect. In the replay example, both buffers discard the oldest retained example first, so the comparison asks about room for examples rather than which removal rule is better.
 
-The [completed retention-policy comparison](https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/what-did-selective-memory-buy/) instead tests several rules on Tutor, Continual, scripted Conversation and TextWorld. It reports the controls and the cost of the extra experiments used to estimate record effects. Read those results when choosing a workload or deciding whether a more expensive rule is worth testing.
+The [completed retention-policy comparison](https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/what-did-selective-memory-buy/) instead tests several rules on the tutoring simulation, continual classification, scripted Conversation and TextWorld. It reports the controls and the cost of the extra experiments used to estimate record effects. Read those results when choosing a workload or deciding whether a more expensive rule is worth testing.
 
 <a id="follow-a-record-through-the-laboratory"></a>
 
@@ -55,7 +55,7 @@ The result stays within the configured bounds. Suppose a record's utility was 0.
 
 Python's `observe()` shares credit equally by default. Shaped credit instead turns the current utilities into positive weights and normalises them. Daemon callers choose their credit policy explicitly. These rules assign a share; they do not measure each record's individual effect. The [memory-manager guide](https://docs.causality.in/reckon/memory-manager) explains the alternatives and their inputs.
 
-An early record may matter long after its last use, while a recent one contributes nothing. A score matters for survival only if the retention rule uses it. FIFO removes the oldest record and LRU the least recently accessed one. Importance uses a score supplied by the caller; learned utility ranks records by updated utility per byte. That remains a per-byte ranking even when a slot limit forces the removal.
+An early record may matter long after its last use, while a recent one contributes nothing. A score matters for survival only if the retention rule uses it. FIFO removes the oldest record and LRU the least recently accessed one. Importance uses a score supplied by the caller; learned utility ranks records by updated utility per byte. Learned utility keeps that per-byte ranking even when a slot limit is what forces the removal.
 
 The replay tutorial uses FIFO. It still updates utilities, but those updates do not change which examples FIFO removes. Its one episode ends after the utility update. When a run carries memory into later episodes, surviving records can be retrieved and scored again. To compare the removal rules themselves, use the [policy comparison](https://docs.causality.in/reckon/tasks-and-benchmarks) with matched tasks, limits and seeds.
 
@@ -63,11 +63,11 @@ The replay tutorial uses FIFO. It still updates utilities, but those updates do 
 
 ## Test what made the difference
 
-Start with the task's outcome: accuracy for the replay comparison, or reward for a task that reports reward. Keep the settings, results and activity log together. The log helps explain what happened during the run, but counting writes and removals does not tell you how well the task performed. The debugger's default frontier uses writes divided by writes plus removals and labels it as an operation proxy; read task accuracy from the saved result.
+Start with the task's outcome: accuracy for the replay comparison, or reward for a task that reports reward. Keep the settings, results and activity log together. The log helps explain what happened during the run, but counting writes and removals does not tell you how well the task performed. By default, the debugger's budget-against-performance frontier plots writes divided by writes plus removals on its performance axis and labels it an operation proxy; read task accuracy from the saved result.
 
 To find out whether remembering a cue helped the task, compare its outcome with and without that record. Reckon's evaluator waits until the first read that could return the chosen instance. It checks that both runs reached the same memory state and read boundary, then verifies that the record was actually removed in one of them. The task may later write the same fact again, so the comparison tests losing that instance rather than permanently forbidding the information. The [evaluation guide](https://docs.causality.in/reckon/evaluation-metrics#evaluation-protocol) explains how to set up the comparison and handle a target it cannot test.
 
-Choosing what to discard raises another question: is it worth running extra trials to estimate which records matter? The measured retention policy copies the retained memory into fresh task episodes and compares outcomes with and without a candidate under a declared reference policy. Positive removal estimates contribute to the utility ranking; the report keeps the signed estimates, including zero and negative ones. Judge the resulting task performance alongside the extra trials and time needed to make those choices.
+Choosing what to discard raises another question: is it worth running extra trials to estimate which records matter? The measured retention policy copies the retained memory into fresh task episodes and compares outcomes with and without a candidate under a declared reference policy. Positive removal estimates contribute to the utility ranking; the report keeps every estimate with its sign, including zero and negative ones. Judge the resulting task performance alongside the extra trials and time needed to make those choices.
 
 Those fresh episodes do not tell you what a different removal would do at the current write. For that comparison, the Conversation, MiniGrid and TextWorld notebooks can reconstruct the actual episode prefix and earlier removals, then compare removing a candidate with removing FIFO's choice. Both continuations use FIFO afterwards. The [notebook guide](https://docs.causality.in/reckon/notebooks) explains this path and the separate record-removal experiments, including how the controller and continuation rule limit the result.
 
@@ -77,7 +77,7 @@ Whichever comparison you choose, report the outcome difference, its uncertainty 
 
 ## Cases, evaluations and decisions beyond the laboratory
 
-Reckon's wider [design for cases, evaluations and decisions](https://causality.in/reckon/cases-evaluations-and-decisions/) is the work in front: it preserves an experiment's inputs, compares a proposed change and keeps the decision its owner makes from the result, and none of it is built yet.
+Reckon's wider [design for cases, evaluations and decisions](https://causality.in/reckon/cases-evaluations-and-decisions/) is the work in front, and none of it is built yet. As designed, it preserves an experiment's inputs, compares a proposed change and keeps the decision its owner makes from the result.
 
 <a id="how-this-supports-adaptive-systems"></a>
 

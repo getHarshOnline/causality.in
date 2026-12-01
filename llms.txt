@@ -29,7 +29,7 @@
 
 - [Q-MUON](https://causality.in/q-muon/index.md): Research into a quantum reasoning unit that keeps MUON’s caller interface. ([HTML](https://causality.in/q-muon/))
 
-- [Reckon](https://causality.in/reckon/index.md): Measure what memory changes for its cost, and compare proposed improvements before deciding to use them. ([HTML](https://causality.in/reckon/))
+- [Reckon](https://causality.in/reckon/index.md): Measure what memory changes for its cost, and compare proposed improvements before deciding to use them. Reckon is an open-source laboratory that runs on your own machine. ([HTML](https://causality.in/reckon/))
 
 
 ## Collections

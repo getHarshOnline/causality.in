@@ -34,7 +34,7 @@ Give the two hypotheses equal prior probability and charge the same loss for eit
 
 The optimal decision is therefore original when all observations are at most $\theta$, alternative otherwise. It never mistakes the original law for the alternative. Under the alternative, it is wrong with probability $q_n$. Averaging over the equal priors gives total error $q_n/2$.
 
-This is a complete calculation for the declared test. It is not an empirical error estimate or a guarantee for an unknown population. Different priors or unequal losses would change the decision threshold.
+This is the exact error of the declared test. It is not an empirical error estimate or a guarantee for an unknown population. Different priors or unequal losses would change the decision threshold.
 
 <a id="an-inverse-sample-change-remains-detectable"></a>
 
@@ -49,7 +49,7 @@ $$
 
 The limit lies strictly between zero and one half. Thus an endpoint difference on the $1/n$ scale retains nontrivial discrimination in this model.
 
-For an arithmetic illustration, choose θ and h both equal to ten. With one hundred observations, the alternative endpoint is 10.1 and the error is about 0.185. As n grows, the error approaches `e⁻¹/2`, about 0.184, while the endpoint difference shrinks. These are model calculations, not measurements from an experiment.
+For an arithmetic illustration, choose θ and h both equal to ten. With one hundred observations, the alternative endpoint is 10.1 and the error is about 0.185. As n grows, the error approaches `e⁻¹/2`, about 0.184, while the endpoint difference shrinks.
 
 At a larger difference $h/\sqrt n$, the same test's error instead tends to zero. The square-root scale is therefore not the smallest scale that retains discrimination here. That does not disprove square-root conclusions in models whose assumptions justify them. It disproves their unrestricted use across different experiments.
 
@@ -65,7 +65,7 @@ All three curves use $\theta=10$ and the exact error $q_n/2$. The alternatives d
 
 Dependence, measurement noise, a different distribution family or a different decision can change the information in each observation. A noisy instrument may erase the sharp boundary that makes this calculation possible.
 
-[MONAD's](https://causality.in/monad/) formal testing work includes this moving-support counterexample. Its particular resource consequence comes from the sharp boundary: each sample has an opportunity to enter a region the original hypothesis cannot produce. Changing that opportunity changes what another sample is worth. Sample count becomes informative through the observation model, and the model's support is part of the detection claim rather than a detail to omit from its reported rate.
+[MONAD's](https://causality.in/monad/) formal testing work includes this moving-support counterexample. Its particular resource consequence comes from the sharp boundary: each sample has an opportunity to enter a region the original hypothesis cannot produce. Changing that opportunity changes what another sample is worth. Sample count tells us something through the observation model, and the model's support belongs in any statement of the detection rate.
 
 
 ## Article notes

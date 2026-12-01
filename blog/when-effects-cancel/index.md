@@ -39,7 +39,7 @@ Now intervene on B, replacing its equation while leaving A’s distribution unch
 
 A graph algorithm can compute transitive reachability. That is a valid operation on graph structure. Reinterpreting every reachable pair as a directly detectable intervention effect is a separate operation requiring assumptions the graph alone does not contain.
 
-A debugger can use inferred paths to choose which relationships to examine next, while retaining measured edges as a separate relation. Testing an implied edge costs trials and supplies its own comparison. The graph becomes an instrument for investigation when reachability directs attention without replacing the evidence that an intervention needs.
+A debugger can use inferred paths to choose which relationships to examine next, while retaining measured edges as a separate relation. Testing an implied edge costs trials and supplies its own comparison. Reachability then tells the debugger where to look, and an intervention tells it what the edge does.
 
 <a id="reliable-does-not-mean-detectable-at-every-threshold"></a>
 

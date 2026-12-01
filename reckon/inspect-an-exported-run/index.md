@@ -22,7 +22,7 @@ Find the run folder that contains `logs/events.jsonl`. Notebook runs normally li
 
 In the replay example, pick one stored example. Open `logs/events.jsonl` in a text editor, find a `write` and copy its `record_id`. Search below it for that ID in a later read's `details`, a score update or a removal.
 
-Use richer exports to see what a record contained and how it relates to other records. A read tells you that a record was returned. Showing that it helped requires a separate outcome comparison. For a measured connection between two records, supply the probe result for that pair. The debugger displays the result after you run the probe elsewhere.
+Use richer exports to see what a record contained and how it relates to other records. A read tells you that a record was returned. Showing that it helped requires a separate outcome comparison. To show a measured connection between two records, run the probe for that pair outside the debugger and supply its result; the debugger then displays it.
 
 <a id="the-key-and-door-example"></a>
 
@@ -101,7 +101,7 @@ A successful import prints `Imported run:` and an event count. If it fails:
 | Message or situation | What to check |
 | --- | --- |
 | `Path not found` | Check the full path and folder name. If you used a relative path, check the terminal's working directory too |
-| `No events.jsonl found` | The producer actually saved an event log |
+| `No events.jsonl found` | Check that whatever produced the run actually saved an event log |
 | Run identity already exists | Inspect the existing import, or choose a new identity |
 | `Cannot display run` | Read the reported format or identity error and correct the export; keep its original bytes for diagnosis |
 
@@ -119,7 +119,7 @@ reckon viz import "/absolute/path/to/your-run" --run-id inspected-copy
 
 **Activity is not accuracy.** The debugger's default performance axis divides writes by writes plus removals and labels that as an operation proxy. It describes memory activity, not task success. Open the saved task result for accuracy or reward. Missing measurements remain unavailable; the event log alone cannot supply probe cost or accuracy.
 
-When measured points are supplied, the frontier retains a point unless another uses no more cost and achieves at least as much performance, with one strict improvement. Exact duplicates remain visible, and overruns expand the budget axis beyond 100%. The plot does not choose a policy or calculate uncertainty across repeated trials. For adding measured points and declaring their units, see the [frontier reference](https://docs.causality.in/reckon/debugger#c-budget-vs-performance-frontier).
+When measured points are supplied, the debugger's budget-against-performance plot keeps a point on its frontier unless another uses no more cost and achieves at least as much performance, with one strict improvement. Exact duplicates remain visible, and overruns expand the budget axis beyond 100%. The plot does not choose a policy or calculate uncertainty across repeated trials. For adding measured points and declaring their units, see the [frontier reference](https://docs.causality.in/reckon/debugger#c-budget-vs-performance-frontier).
 
 The [laboratory guide](https://causality.in/reckon/understand-the-memory-laboratory/) explains what you can infer from a write, a read or an outcome difference.
 

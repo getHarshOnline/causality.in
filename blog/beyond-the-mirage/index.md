@@ -42,7 +42,7 @@ That is a useful correction to the spectacle of the ever-larger number. Better e
 
 Schaeffer, Miranda and Koyejo's 2023 study offered a measurement explanation for apparently abrupt abilities. A strict all-correct score can stay near zero even while the probability of getting each part right improves. Change the metric, and the same outputs can reveal a smoother progression. They examined arithmetic in the GPT-3/InstructGPT family, metric choices in BIG-Bench, and artificial examples of apparent emergence in vision models.<sup><a id="fnref-note-656d657267656e6365"></a>[3](#fn-note-656d657267656e6365)</sup>
 
-Imagine a task with ten independently correct steps, each succeeding with probability $p$. Success on the whole task is $p^{10}$. That curve can make a steady improvement in the parts look like a sudden arrival of useful whole-task performance. The example is a calculation under an independence assumption, not a model of every reasoning process.
+Imagine a task with ten independently correct steps, each succeeding with probability $p$. Success on the whole task is $p^{10}$. That curve can make a steady improvement in the parts look like a sudden arrival of useful whole-task performance.
 
 Before declaring a new kind of intelligence, inspect the metric. The same model outputs can support a story about a sudden leap or a story about steady improvement, depending on how success is counted. That makes measurement part of the explanation, rather than a neutral window onto it.<sup><a id="fnref-note-656d657267656e63652d6c696d6974"></a>[4](#fn-note-656d657267656e63652d6c696d6974)</sup>
 
@@ -98,13 +98,13 @@ Fluent models can stumble when a causal question becomes unfamiliar, logically c
 | Corr2Cause | More than 200,000 examples generated to test causal inference from correlational statements; seventeen evaluated LLMs | The authors report near-random performance and limited out-of-distribution generalisation after fine-tuning. |
 | CausalBench, mathematics | GPT-4 Turbo, as named in Table 2 of the paper | 88.7% of individual questions correct; 61.4% of scenario groups had all four question types correct. |
 
-CausalProbe drew news from the BBC and the Guardian dated 1 January–29 April 2024. Its freshness checks reduce a memorisation concern; they do not make every training exposure independently inspectable. Its “level-1” and “level-2” terminology distinguishes recalled associations from the authors' notion of more genuine reasoning, and must not be substituted automatically for the three Pearl rungs.<sup><a id="fnref-note-63617573616c70726f6265"></a>[8](#fn-note-63617573616c70726f6265)</sup>
+CausalProbe drew news from the BBC and the Guardian dated 1 January–29 April 2024. Its freshness checks reduce the worry that a model is recalling answers it has already seen. Its “level-1” and “level-2” are the authors' own scale, separating recalled associations from what they call more genuine reasoning, and they must not be substituted automatically for the three Pearl rungs above.<sup><a id="fnref-note-63617573616c70726f6265"></a>[8](#fn-note-63617573616c70726f6265)</sup>
 
-Corr2Cause is a test of reasoning under a constructed set of conditions. Its result does not establish that arbitrary real-world correlations identify a causal relationship. The conditions that make a conclusion follow are part of the problem.<sup><a id="fnref-note-636f7272326361757365"></a>[9](#fn-note-636f7272326361757365)</sup>
+Corr2Cause tests reasoning under a constructed set of conditions, and the conditions that make a causal conclusion follow are part of each problem. Its result does not establish that arbitrary real-world correlations identify a causal relationship.<sup><a id="fnref-note-636f7272326361757365"></a>[9](#fn-note-636f7272326361757365)</sup>
 
-CausalBench's two percentages use different denominators. The lower score counts success on all four perspectives together: cause to effect, effect to cause, and each with intervention. This is a stricter consistency requirement, not a before-and-after decline on the same measure. The paper separately compares causal scores with a summarisation hallucination leaderboard, including Mistral; that association is not an experiment showing causal skill reduces hallucination.<sup><a id="fnref-note-63617573616c62656e6368"></a>[10](#fn-note-63617573616c62656e6368)</sup>
+CausalBench's two percentages use different denominators. The lower score counts success on all four perspectives together: cause to effect, effect to cause, and each with intervention. This is a stricter consistency requirement, not a before-and-after decline on the same measure. The paper separately compares causal scores with a summarisation hallucination leaderboard, including Mistral; what it reports there is an association between the two.<sup><a id="fnref-note-63617573616c62656e6368"></a>[10](#fn-note-63617573616c62656e6368)</sup>
 
-These are concrete failures to explain and concrete tests for future systems to improve. The architectural interpretation is that crossing from association to reliable intervention requires a deeper change than another headline model size. The benchmark results locate weaknesses in the tested systems; the architectural interpretation remains the stronger thesis being advanced here.
+These are concrete failures to explain and concrete tests for future systems to improve. The benchmarks show where the tested systems are weak. The architectural thesis here goes further than they do: crossing from association to reliable intervention takes a deeper change than another headline model size.
 
 <a id="a-roadmap-for-verification-and-control"></a>
 
@@ -124,7 +124,7 @@ The first layer tries to keep prompts and responses within stated requirements. 
 
 These techniques can be evaluated against particular unwanted outputs. They do not turn a policy into a guarantee that every output, downstream interpretation or tool action is safe. Their usefulness depends on the requirements, test population and ways they can fail.
 
-The governance side matters too. NIST's AI Risk Management Framework and its July 2024 Generative AI Profile organise risks and responses across a system's lifecycle, including confabulation, harmful bias and information integrity.<sup><a id="fnref-note-6e697374"></a>[15](#fn-note-6e697374)</sup> They give an organisation questions to manage and evidence to maintain, rather than certifying a model's ACI level. The EU AI Act is another governance example, with its own risk-based legal categories and duties; those categories are not the ACI matrix.<sup><a id="fnref-note-65752d616374"></a>[16](#fn-note-65752d616374)</sup>
+The governance side matters too. NIST's AI Risk Management Framework and its July 2024 Generative AI Profile organise risks and responses across a system's lifecycle, including confabulation, harmful bias and information integrity.<sup><a id="fnref-note-6e697374"></a>[15](#fn-note-6e697374)</sup> They give an organisation questions to manage and records to keep; they do not certify a model's ACI level. The EU AI Act is another governance example, with its own risk-based legal categories and duties, and those categories are not the ACI matrix.<sup><a id="fnref-note-65752d616374"></a>[16](#fn-note-65752d616374)</sup>
 
 <a id="verifiable-process"></a>
 
@@ -136,7 +136,7 @@ Trusted execution environments can isolate a computation from parts of the host 
 
 Zero-knowledge machine learning proposes proofs that a stated computation was carried out without revealing all the underlying private information. A proof of inference can establish execution of the represented model and operation; it does not establish that the model's answer is true or that the chosen objective is acceptable. Proof generation and the faithful representation of the computation introduce costs and assumptions of their own.<sup><a id="fnref-note-7a6b6d6c"></a>[18](#fn-note-7a6b6d6c)</sup>
 
-The earlier blockchain essay, [A precognition court for AI](https://daostudio.in/collections/protocols-and-reuse/a-court-before-the-consequence/a-precognition-court-for-ai/) (on DAO Studio), explores a related intuition: make relevant operations inspectable and constrain what a system can do through the surrounding arrangement. It is a deliberately abstract argument, not a claim that a ledger solves intelligence or control. The useful question remains what is verified, by whom, and what the verification leaves outside its scope.
+The earlier blockchain essay, [A precognition court for AI](https://daostudio.in/collections/protocols-and-reuse/a-court-before-the-consequence/a-precognition-court-for-ai/) (on DAO Studio), explores a related intuition: make relevant operations inspectable and constrain what a system can do through the surrounding arrangement. It is a deliberately abstract argument, not a claim that a ledger solves intelligence or control. The useful question is what is verified, by whom, and what the verification leaves outside its scope.
 
 <a id="constrained-agency"></a>
 
@@ -166,7 +166,7 @@ The policy proposal is to make permission to advance and deploy depend on eviden
 
 AGI dates that leave the definition moving miss this distinction. An increasingly useful tool-using or autonomous assistant may be called AGI while leaving the causal threshold unanswered. Conversely, a narrow system can answer a difficult causal question without having general agency. A date means little until the capability and the test are stated.
 
-The proposed path is a sequence of demanding phase transitions in what can be explained, predicted and done. The phrase expresses a qualitative change in capability; deriving a mathematical phase transition would need a specified model and parameter. The immediate challenge is to master intervention verifiably, alongside the separate growth of autonomy, and to build the corresponding means of control.
+The proposed path is a sequence of demanding phase transitions in what can be explained, predicted and done. Here “phase transition” names a qualitative change in capability; deriving a mathematical phase transition would need a specified model and parameter. The immediate challenge is to master intervention verifiably, alongside the separate growth of autonomy, and to build the corresponding means of control.
 
 The measure of progress should therefore be more than model size or fluent prose. The ambition is robust causal reasoning, demonstrable alignment with the task and control over consequential action. Each needs evidence of its own. A matrix helps only if it makes those demands clearer.
 

@@ -8,7 +8,7 @@ Author: Harsh Joshi
 
 # Comparing a quantum unit with its classical counterpart
 
-Suppose the central step of a computation becomes dramatically shorter. Preparing its input and obtaining a sufficiently precise answer take longer than before. Has the computation become cheaper? A quantum candidate makes that familiar boundary question especially consequential: the circuit is part of a workload whose preparation, measurement and repetition may decide whether the change helps.
+Suppose the central step of a computation becomes dramatically shorter. Preparing its input and obtaining a sufficiently precise answer take longer than before. Has the computation become cheaper? A quantum candidate makes that familiar question, where to draw the boundary around the cost, matter more: the circuit is part of a workload whose preparation, measurement and repetition may decide whether the change helps.
 
 [Q-MUON](https://causality.in/q-muon/) proposes a quantum unit behind [MUON's](https://causality.in/muon/) unit contract; [Q-HENA](https://causality.in/q-hena/) proposes a corresponding swarm adaptation. A common outer boundary would make the change of substrate easier to examine: what task can the candidate perform, at which tolerated error, and for what complete cost?
 
@@ -22,7 +22,7 @@ If both units accept a common task and return a common result shape, they can be
 
 ## Preparation, measurement and repetition
 
-There are constructive questions worth putting inside that boundary. A quantum feature map could transform classical input before a kernel comparison; a parameterised circuit could learn a measurement-based response; a composite design could ask what correlations its units can establish and use. Each proposes a different place where the substrate might matter. None becomes a Q-MUON result merely by being a recognised research direction.
+There are constructive questions worth putting inside that boundary. A quantum feature map could transform classical input before a kernel comparison; a parameterised circuit could learn a measurement-based response; a composite design could ask what correlations its units can establish and use. Each proposes a different place where the substrate might matter. All three are recognised research directions, and a Q-MUON result needs its own test.
 
 | Candidate mechanism | Question it makes concrete | Work the comparison must include |
 | --- | --- | --- |
@@ -40,19 +40,19 @@ The task size and tolerated error decide how much repetition is needed before th
 
 ## Trainability is itself a question
 
-The [barren-plateau result of McClean and colleagues](https://www.nature.com/articles/s41467-018-07090-4) identifies exponentially vanishing gradients for an important class of randomly initialised parameterised circuits. It is a reason to examine a proposed ansatz, not a theorem that every quantum learning design fails. Escaping that obstacle would make a construction easier to train, but would not establish an advantage over classical methods: the same construction may admit an effective classical simulation. The relevant comparison therefore includes appropriate classical methods, rather than a deliberately weak baseline or a convenient library default.
+The [barren-plateau result of McClean and colleagues](https://www.nature.com/articles/s41467-018-07090-4) identifies exponentially vanishing gradients for an important class of randomly initialised parameterised circuits. It is a reason to examine a proposed ansatz closely. Escaping that obstacle would make a construction easier to train, and the same construction may admit an effective classical simulation, so easier training alone shows no advantage over classical methods. The relevant comparison therefore includes appropriate classical methods, rather than a deliberately weak baseline or a convenient library default.
 
 <a id="whether-many-quantum-units-can-form-a-useful-collective"></a>
 
 ## Whether many quantum units can form a useful collective
 
-MUON and Q-MUON investigate the local building block; [HENA](https://causality.in/hena/) and Q-HENA investigate how many units can form a useful intelligence. Q-HENA's target is a distributed quantum compute substrate with quantum communication, entanglement-mediated memory and hierarchy from quantum local rules. That is an architectural aspiration, not just a test harness around an isolated circuit. The comparisons locate what would make it worthwhile, while the exact unit and collective mechanisms remain research.
+MUON and Q-MUON investigate the local building block; [HENA](https://causality.in/hena/) and Q-HENA investigate how many units can form a useful intelligence. Q-HENA's target is a distributed quantum compute substrate with quantum communication, entanglement-mediated memory and hierarchy from quantum local rules. That is an architectural aspiration for a whole collective. The comparisons locate what would make it worthwhile, and the exact unit and collective mechanisms are what the research is working out.
 
 <a id="keeping-the-classical-and-quantum-paths-apart-makes-a-negative-result-usable"></a>
 
 ## Keeping the classical and quantum paths apart makes a negative result usable
 
-Keeping classical and quantum paths distinct avoids forcing every result into a succession story. A quantum component may lose on the intended task. It may win only within a narrow scale or error regime. It may remain inconclusive because the total comparison is too costly. Those are informative outcomes if the claim was fixed beforehand.
+Keeping classical and quantum paths distinct means a result need not be told as the quantum path replacing the classical one. A quantum component may lose on the intended task. It may win only within a narrow scale or error regime. It may remain inconclusive because the total comparison is too costly. Those are informative outcomes if the claim was fixed beforehand.
 
 Compatibility makes such findings portable only to the extent actually shown. Repeating a probability distribution, restoring a declared internal representation and [recovering a live swarm](https://causality.in/collections/composition-and-learning/recovery-across-a-changing-world/) are different promises. A component might preserve one while requiring the next run to start afresh. The useful comparison identifies which task benefit survives that change, and which preparation or recovery cost must be paid again.
 

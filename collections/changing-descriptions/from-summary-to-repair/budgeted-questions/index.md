@@ -50,9 +50,9 @@ An archive or a fresh measurement could make the missing bits available. Its sto
 
 Three-bit rotation uses one simple cost. Real investigations may be limited by memory, compute, bandwidth, trials and elapsed time. A procedure using less memory but more communication is not automatically cheaper. A larger allowance can bring another query within reach, but only if its source remains accessible.
 
-A useful comparison first names which resources can substitute for one another, which are hard ceilings and which measurements actually require them. Otherwise a claim of greater distinguishability may merely have changed the accounting unit.
+A useful comparison first names which resources can substitute for one another, which are hard ceilings and which measurements actually require them. Otherwise an observer that seems to tell more states apart may only be counting its costs in another unit.
 
-The broader [MONAD question](https://causality.in/monad/) asks how descriptions remain adequate as their admissible questions change. This example makes one part tractable: future questions can be indexed by a finite cost, and spending that cost changes the remaining comparison. The observer's representation is now tied to a protocol with an allowance, rather than to a glance treated as the whole investigation. Choosing among those reads introduces [repair cost](https://causality.in/collections/changing-descriptions/from-summary-to-repair/the-price-of-another-question/): an affordable first question may leave an expensive distinction unresolved.
+The broader [MONAD question](https://causality.in/monad/) asks how descriptions remain adequate as their admissible questions change. This example makes one part tractable: future questions can be indexed by a finite cost, and spending that cost changes the remaining comparison. The observer's representation is now tied to a protocol with an allowance to spend, where before a single glance stood for the whole investigation. Choosing among those reads introduces [repair cost](https://causality.in/collections/changing-descriptions/from-summary-to-repair/the-price-of-another-question/): an affordable first question may leave an expensive distinction unresolved.
 
 
 ## Article notes

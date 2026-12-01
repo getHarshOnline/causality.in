@@ -10,21 +10,19 @@ Rights holder: RawThoughts Enterprises Private Limited
 
 # Descriptions and repair
 
-Two parts are in stock. One fits the machine you need to repair; the other does not. An inventory can be perfectly accurate about availability and still leave you unable to choose between them.
-
-[MONAD](https://causality.in/monad/) starts from this difficulty: which answers does a description keep, and what happens when a later question needs a distinction it left out?
+[MONAD](https://causality.in/monad/) asks which answers a description keeps and what happens when a later question needs a distinction it left out. An inventory can tell you which parts are in stock and leave open whether any of them fit the machine.
 
 <a id="a-small-exact-example"></a>
 
 ## A small exact example
 
-Write the state of a part as `(a,b)`. The first value says whether it is available; the second says whether it fits. Repair requires both. A summary that keeps only `a=1` gives the same answer for `(1,0)` and `(1,1)`, although only the second part permits repair. No amount of calculation on that summary can tell you which part fits.
+Write a part’s state as `(a,b)`, where `a` says whether it is in stock and `b` whether it fits. The stock-only summary returns `a=1` for both `(1,0)` and `(1,1)`. Only `(1,1)` permits repair. The summary gives you the same input in either case, so no calculation on it alone can tell you which part fits.
 
 Write the answer you need as $f:X\to Y$ and the summary as $q:X\to S$. The answer survives if there is a rule $g:S\to Y$ such that
 
 $$f=g\circ q.$$
 
-In other words, you can get the required answer from the summary alone. When two states share a summary but need different answers, no such rule exists. [What a summary preserves](https://causality.in/monad/what-a-summary-preserves/) works through all four states and shows how choosing a different question changes which summary is sufficient.
+In other words, you can get the required answer from the summary alone. Two parts that share the same summary have to give the same repair answer for that rule to exist. [What a summary preserves](https://causality.in/monad/what-a-summary-preserves/) works through all four states and shows how a different question changes which summary is sufficient.
 
 <a id="the-representation-can-become-the-problem"></a>
 
@@ -50,7 +48,7 @@ Changing availability from 0 to 1 leaves the four-state description intact. Addi
 
 ## What the calculus needs to explain
 
-Four working requirements follow from that question. They guide the research; they are not a finished set of axioms.
+Four working requirements follow from that question, and they guide the research.
 
 **Generative openness** asks how a description can express a distinction it could not previously support. Finding the old compatibility bit is different from introducing machines and compatibility into a language that had neither. Both can change the answers we can give, but they do not change the description in the same way.
 
@@ -80,9 +78,9 @@ The example above requires every declared answer to survive exactly. [Preservati
 
 ## Take the example into the Lean library
 
-Try [the four-state example](https://causality.in/monad/what-a-summary-preserves/) on paper first. In the [MONAD repository](https://github.com/getHarshOnline/MONAD), you can then read the same example in Lean and inspect the hypotheses behind the theorem. Its formal guide leads through the rest of the proof library.
+Try [the four-state example](https://causality.in/monad/what-a-summary-preserves/) on paper first. Then [read the same example in Lean](https://docs.causality.in/monad/mathematics#read-a-preservation-claim-in-lean) and inspect the hypotheses behind the theorem. The [formal guide](https://github.com/getHarshOnline/MONAD/tree/main/formal) leads through the rest of the proof library.
 
-For Rust integration, the repository's kernel guide compares two finite probability distributions.
+The [first Rust example](https://docs.causality.in/monad/kernel#a-first-rust-call) compares two finite probability distributions.
 
 **Note**
 
@@ -98,7 +96,7 @@ For Rust integration, the repository's kernel guide compares two finite probabil
 
 ## Working with the source
 
-The Lean library and paper require source access. The existing proofs hold under their stated assumptions. A downstream adaptive system still needs tests of its own behaviour.
+Read the [Lean library](https://github.com/getHarshOnline/MONAD/tree/main/formal) and the [paper source](https://github.com/getHarshOnline/MONAD/tree/main/paper), or download the [released paper](https://github.com/getHarshOnline/MONAD/releases/download/v0.1.0/MONAD.pdf). The existing proofs hold under their stated assumptions. A downstream adaptive system that relies on these proofs needs tests of its own behaviour.
 
 
 Reading path: [MONAD](https://causality.in/monad/) > [Descriptions and repair](https://causality.in/monad/descriptions-and-repair/)

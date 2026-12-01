@@ -22,7 +22,7 @@ $$
 \sup_\theta\operatorname{TV}(KE_\theta,F_\theta)\leq\delta.
 $$
 
-Any decision rule $D$ designed for $F$ can then run after $K$ on $E$. With a loss in $[0,1]$, its expected loss changes by at most $\delta$ in each condition. The reason is concrete: the decision and its loss together are another bounded test of the simulated law. The guarantee concerns using that rule through that simulator, not a claim that the two experiments are identical.
+Any decision rule $D$ designed for $F$ can then run after $K$ on $E$. With a loss in $[0,1]$, its expected loss changes by at most $\delta$ in each condition. The reason is concrete: the decision and its loss together are another bounded test of the simulated law. The guarantee is about using that rule through that simulator; the two experiments themselves may differ.
 
 Take two stipulated binary sensors for a condition $\theta\in\{0,1\}$. The first reports the correct bit with probability $0.9$; the second with probability $0.8$. Flip the first report independently with probability $1/8$. Its probability of remaining correct becomes
 
@@ -30,9 +30,9 @@ $$
 0.9(1-1/8)+0.1(1/8)=0.8.
 $$
 
-This one kernel simulates the second sensor exactly in both conditions. A decision rule expecting the second sensor therefore has exactly its old risk after the simulation. If the target instead reports correctly with probability $0.82$, the same simulated output is within total variation $0.02$ of it in either condition. Guessing the reported bit has risk $0.2$ after simulation and $0.18$ under the target: a difference of $0.02$, meeting the bound. The numbers describe a constructed comparison, not a sensor experiment.
+This one kernel simulates the second sensor exactly in both conditions. A decision rule expecting the second sensor therefore has exactly its old risk after the simulation. If the target instead reports correctly with probability $0.82$, the same simulated output is within total variation $0.02$ of it in either condition. Guessing the reported bit has risk $0.2$ after simulation and $0.18$ under the target: a difference of $0.02$, meeting the bound.
 
-The smallest attainable error raises a further mathematical question. Simulation deficiency is the infimum of the uniform errors over common kernels. It follows the deficiency Lucien Le Cam introduced for comparing statistical experiments. An infimum need not have a minimising kernel, so the general transfer uses a kernel within a positive tolerance of it rather than assuming an exact best simulator exists. [MONAD](https://causality.in/monad/) formalises that forward guarantee. It does not turn a small decision difference into a converse construction of an affordable simulator; feasibility and resource cost need their own account.
+The smallest attainable error raises a further mathematical question. Simulation deficiency is the infimum of the uniform errors over common kernels. It follows the deficiency Lucien Le Cam introduced for comparing statistical experiments. An infimum need not have a minimising kernel, so the general transfer uses a kernel within a positive tolerance of it rather than assuming an exact best simulator exists. [MONAD](https://causality.in/monad/) formalises that forward guarantee. The converse, building an affordable simulator from a small decision difference, needs its own account of feasibility and resource cost.
 
 <a id="composing-simulators-also-spends-an-error-allowance"></a>
 

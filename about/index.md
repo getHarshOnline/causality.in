@@ -44,14 +44,24 @@ What would a learned architecture have to improve?
 
 [Pale](https://rawthoughts.in/pale/) (on RawThoughts) gives people and agents an explicit account of their work: who is responsible, what each participant may do and which context a task needs. Its local compiler checks that declared account. HENA asks a further question: could useful organisation emerge and adapt through local interactions, so less of it has to be prescribed?
 
-[Counsel](https://rawthoughts.in/counsel/) (on RawThoughts) supplies local judgments within Pale’s organisation. MUON and HENA investigate those two scales as a learning architecture: the unit and the collective. HENA is Pale’s research successor: if its learned organisation proves useful, it could take over some of the coordination Pale describes explicitly. Pale, which sits around the coding agents and applications people already use, would then stand to it as a harness stands to the model it runs, more guardrail than organiser, still controlling permissions and external actions. HENA needs MUON’s unit and MONAD’s account of how a description can change, and the more the system organises itself, the more it depends on both. The mechanism remains open, and Pale’s own usefulness does not wait for it. In Harsh’s account HENA is an evolving swarm of MUONs that reasons about what could have happened, the counterfactual rung of the ACI framework in [Beyond the Mirage](https://causality.in/blog/beyond-the-mirage/). The products come first because they let agents see what a change would affect before they make it.
+[Counsel](https://rawthoughts.in/counsel/) (on RawThoughts) supplies local judgments within Pale’s organisation. MUON and HENA investigate the same two scales, the unit and the collective, as a learning architecture. HENA is Pale’s research successor: if its learned organisation proves useful, it could take over some of the coordination Pale describes explicitly. Pale, which sits around the coding agents and applications people already use, would then stand to it as a harness stands to the model it runs: HENA the intelligence, and Pale the harness through which it acts in a declared world, more guardrail than organiser. Which parts of the work Pale keeps and which HENA takes on is for the research to settle, and Pale’s own usefulness does not wait for it. HENA needs MUON’s unit and MONAD’s account of how a description can change, and the more the system organises itself, the more it depends on both.
+
+In Harsh’s account HENA is an evolving swarm of MUONs that reasons about what could have happened, the third, counterfactual rung of the Agentic Causal Intelligence framework in [Beyond the Mirage](https://causality.in/blog/beyond-the-mirage/). RawThoughts’ products come first because they let agents see what a change would affect before they make it.
 
 Keep the experience that helps. Explore the substrates that could carry it.
 
-[Reckon](https://causality.in/reckon/) studies which retained experience helps later work. Its laboratory compares memory policies under a budget. Reckon’s design also preserves an experiment’s inputs for reuse, compares improvements to everyday tools as well as Causality research candidates, and keeps the decision an owner makes from the result. Running an evaluation and deciding to use its candidate remain separate acts. For everyday tools Reckon works from Pale’s history of what each piece of work relied on and what followed; without that history it has nothing to compare.
+[Reckon](https://causality.in/reckon/) studies which retained experience helps later work. Its laboratory compares memory policies under a budget. Reckon’s design also preserves an experiment’s inputs for reuse, compares improvements to everyday tools as well as Causality research candidates, and keeps the owner’s decision beside the result it was made from. Running an evaluation and deciding to use its candidate are separate acts. For everyday tools Reckon works from Pale’s history of what each piece of work relied on and what followed; without that history it has nothing to compare.
 
 [Q-MUON](https://causality.in/q-muon/) and [Q-HENA](https://causality.in/q-hena/) explore the unit and collective architectures through quantum states, gates, channels and entanglement-mediated memory. Both classical and quantum paths are permanent peers. A different substrate opens research possibilities; its useful contribution has to be found, not assumed.
 
-Planning over predictions, whole-trajectory constraints and equations with future states give the originating intuition different mathematical forms. [The endpoint example](https://causality.in/blog/future-without-retrocausation/) follows what information each form requires.
+The opening question, whether a law can depend on where a path can go as well as on its past, takes different mathematical forms: planning over predictions, constraints on a whole path and equations with future states. [The endpoint example](https://causality.in/blog/future-without-retrocausation/) follows what information each form requires.
 
 Causality is a research programme within RawThoughts Enterprises Private Limited, authored by [Harsh Joshi](https://getharsh.in/about/) (on getHarsh).
+
+<a id="follow-new-work-from-causality"></a>
+
+## Follow new work from Causality.
+
+We share it in the RawThoughts newsletter.
+
+[Sign up for RawThoughts newsletter](https://newsletter.rawthoughts.in/subscribe?utm_source=causality.in&utm_medium=referral&utm_campaign=rawthoughts-newsletter)

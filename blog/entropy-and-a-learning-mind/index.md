@@ -12,7 +12,7 @@ A coffee mug can shatter into pieces. We do not expect the pieces to jump back t
 
 That familiar asymmetry led to a question I wrote about in January 2024. Could a neural network begin with a useful intuition about the problem it faces, rather than having to discover every regularity from scratch? And if it kept learning from a stream of feedback, what would happen to the special arrangement that carried the intuition?
 
-The question connects an image from thermodynamics with learning. It is an analogy to investigate, not a thermodynamic law for neural-network weights.
+The question carries an image from thermodynamics into learning, as an analogy to investigate.
 
 <a id="what-the-mug-helps-us-see"></a>
 
@@ -22,7 +22,7 @@ One way into entropy is to count the microscopic arrangements consistent with a 
 
 Think of a low-entropy arrangement as a special state, then ask why a system tends to leave it. The picture needs a system boundary and assumptions about its dynamics. The second law concerns total entropy for an isolated system; local order can increase while energy and entropy are exchanged with an environment. A refrigerator and a living organism do not contradict it merely by maintaining an organised part.
 
-Still, the mug makes the temporal intuition vivid. We expect some changes in one direction and regard their reversal as extraordinarily unlikely under ordinary conditions. That expectation informs how we read a cause and its aftermath. It does not, on its own, supply a complete theory of causation.
+Still, the mug makes the temporal intuition vivid. We expect some changes in one direction and regard their reversal as extraordinarily unlikely under ordinary conditions. That expectation informs how we read a cause and its aftermath.
 
 <a id="begin-with-an-intuition-then-keep-learning"></a>
 
@@ -34,7 +34,7 @@ The weights are an arrangement that makes some responses possible and others unl
 
 An aligned prior could make learning more efficient. A mistaken prior could send the model towards a poor solution or make new evidence harder to absorb. Neither consequence follows just from giving the system more information. The initial arrangement, the task and the update rule interact.
 
-Continued learning could spread those weights into a less special state, perhaps making the model more general. That is a hypothesis about learning dynamics, not something the second law establishes. A weight distribution needs a defined measure before we can speak precisely about its entropy; performance and that measure need not move together. Training also supplies an objective and repeated interventions, rather than leaving an isolated physical system to evolve freely.
+Continued learning could spread those weights into a less special state, perhaps making the model more general. That is a hypothesis about learning dynamics. Before we can speak precisely about the entropy of a weight distribution, we need a defined measure for it, and performance and that measure need not move together. Training also supplies an objective and repeated interventions, rather than leaving an isolated physical system to evolve freely.
 
 <a id="losing-a-bias-and-losing-a-capability-are-different-changes"></a>
 
@@ -44,7 +44,7 @@ Suppose the initial intuition is helpful for yesterday's task and wrong for toda
 
 This makes the question more interesting than whether the weights changed. What did the change let the model do, and what could it no longer do? Can it retain a useful old response while adapting to a new one? Does the cost of preserving the old capability prevent the new learning?
 
-Continual-learning research already studies this problem through catastrophic forgetting and the balance between stability and adaptation. One example, elastic weight consolidation, slows changes to weights estimated to matter for earlier tasks.<sup><a id="fnref-note-6c6561726e696e67"></a>[2](#fn-note-6c6561726e696e67)</sup> It gives a concrete mechanism to compare with the early intuition; it does not establish that all useful knowledge occupies a neatly extractable part of a model.
+Continual-learning research already studies this problem through catastrophic forgetting and the balance between stability and adaptation. One example, elastic weight consolidation, slows changes to weights estimated to matter for earlier tasks.<sup><a id="fnref-note-6c6561726e696e67"></a>[2](#fn-note-6c6561726e696e67)</sup> It gives a concrete mechanism to compare with the early intuition.
 
 Then there is irreversibility. Once training leaves a useful arrangement, will the process naturally return to it? A saved checkpoint can restore parameters, but that is an external recovery procedure, not the learning dynamics reversing themselves. Reaching the same performance later is another claim again: a different internal arrangement might solve the same test.
 

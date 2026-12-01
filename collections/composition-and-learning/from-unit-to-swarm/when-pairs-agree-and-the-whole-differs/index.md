@@ -22,9 +22,9 @@ The upper panel shows disjoint joint supports; every omitted probability is zero
 
 Look only at the first two positions. In either law, $00$, $01$, $10$ and $11$ each occur with probability $1/4$. For example, the first law's $00$ pair comes from $000$; the second law's comes from $001$. Dropping the third coordinate removes their difference. The same happens for either other pair. Every pairwise marginal agrees; the joint parity always differs.
 
-Reconstructing the joint distribution from these marginals has no unique answer. In the relational version, joining the three pair projections admits all eight tuples, including the four the original relation excluded. The projections lost a constraint.
+Reconstructing the joint distribution from these marginals has no unique answer. Treat the same example as a relation, a table whose rows are the allowed tuples: keep only its three pair projections, join them back together, and all eight tuples come out, including the four the original relation excluded. The projections lost a constraint.
 
-This is not the stronger claim that no global model exists. Both distributions are valid global models. Nor is it true that all labelled pairs of one concrete tuple lose that tuple: knowing its coordinate pairs determines its coordinates. Projecting a distribution or relation is a different operation from redundantly encoding one occurrence.
+Both distributions are valid global models, and the pairwise marginals fit either one. If you start with a single observed tuple instead, its labelled coordinate pairs tell you all three coordinates. Here the loss comes from projecting a distribution or relation, where a pair’s values can occur in several different tuples.
 
 <a id="the-request-that-every-pair-permits"></a>
 
@@ -32,7 +32,7 @@ This is not the stronger claim that no global model exists. Both distributions a
 
 Three jobs each require four units from a pool of ten. Any pair requires eight and fits. All three require twelve and do not. A matrix of successful pair tests cannot authorise the aggregate allocation.
 
-Here the missing object is not a higher-order probability law. It is a simultaneous reservation. Reading the same availability snapshot three times and approving each request separately does not create twelve units. The allocator must account for accepted reservations together.
+Here what is missing is a reservation that counts all three jobs at once. Reading the same availability snapshot three times and approving each request separately does not create twelve units. The allocator must account for accepted reservations together.
 
 The two examples have a shared lesson but different mechanisms. Statistical projection loses a joint constraint; separate capacity decisions fail to account for a shared resource. Treating both as generic “emergence” conceals what needs fixing.
 
@@ -40,7 +40,7 @@ The two examples have a shared lesson but different mechanisms. Statistical proj
 
 ## A binary graph can still represent a many-way fact
 
-The issue is not a competition between graph and hypergraph names. A graph can introduce an occurrence node and link it to its participants through typed roles. Its identity keeps the participants attached to one event instead of allowing arbitrary recombination. The [W3C's n-ary relation patterns](https://www.w3.org/TR/swbp-n-aryRelations/) describe this established approach.
+You do not need a hypergraph to keep a many-way fact together. A graph can introduce an occurrence node and link it to its participants through typed roles. Its identity keeps the participants attached to one event instead of allowing arbitrary recombination. The [W3C's n-ary relation patterns](https://www.w3.org/TR/swbp-n-aryRelations/) describe this established approach.
 
 The encoding must preserve the constraint its user needs. Adding a node is not automatically sufficient: if its roles, time or occurrence identity disappear in an export, the export may again permit combinations the original excluded.
 

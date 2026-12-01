@@ -51,7 +51,7 @@ The pair of answers $(a,a\land b)$ identifies these three classes. It still merg
 
 ## A different question changes the judgement
 
-If the only question were whether a part is available, the original summary $q=a$ would be sufficient. Its inadequacy appears when the repair question needs compatibility. A description can therefore be sufficient for one purpose and insufficient for another without either claim being contradictory.
+If the only question were whether a part is available, the original summary $q=a$ would be sufficient. Its inadequacy appears when the repair question needs compatibility. A description can therefore be sufficient for one purpose and insufficient for another.
 
 That is why preserving every currently asked question is not the same as preserving every question a later language or task might admit. The [broader programme](https://causality.in/monad/descriptions-and-repair/) asks what happens as those descriptions, questions and change rules themselves grow.
 
@@ -67,11 +67,11 @@ If an accessible compatibility record exists, a permitted observation can supply
 
 Starting from $q=a$, no further observation is needed when $a=0$: the repair answer is already No. When $a=1$, asking for $b$ determines the answer. If that query is permitted and costs one unit, the strategy costs zero on the unavailable-part branch and one on the available-part branch. An average cost would also need a distribution over states. If no source of $b$ is accessible, noticing the collision between $(1,0)$ and $(1,1)$ cannot recover the missing value.
 
-Keeping $b$ before discarding the original state would be a different operation. A supplement encoder with access to $(a,b)$ can save the missing information; a later procedure with access only to $a$ cannot manufacture it. Revealing this old coordinate also adds nothing to the original four-state carrier. It is not evidence that a new dimension has emerged.
+Keeping $b$ before discarding the original state would be a different operation. A supplement encoder that still has access to $(a,b)$ can save the missing information beside the summary; a later procedure with access only to $a$ cannot manufacture it. Revealing this old coordinate recovers a value that was already part of the original four states, the description's carrier, so it is no sign that a new dimension has emerged.
 
 A description with no objects for machines, parts or compatibility has a different problem. Another value in the old vocabulary cannot express the missing relation. The account needs a richer description before it can ask the repair question properly.
 
-[Summary and repair](https://causality.in/collections/changing-descriptions/from-summary-to-repair/) develops the information-and-access problem, while [changing the description](https://causality.in/collections/changing-descriptions/when-the-description-must-change/) follows the need for a different representational frame. The wider calculus remains a research programme.
+[Summary and repair](https://causality.in/collections/changing-descriptions/from-summary-to-repair/) develops the first problem, recovering an answer from information that can be reached, and [changing the description](https://causality.in/collections/changing-descriptions/when-the-description-must-change/) follows the second, where the description itself has to become richer. Both lead into the wider calculus, which is MONAD's research programme.
 
 The formal guide in the [MONAD repository](https://github.com/getHarshOnline/MONAD) translates this example into Lean's existing definitions and results. The kernel's finite-distribution example addresses a separate, narrower task: computing a numerical distance between supplied probability laws. It does not implement the quotient or the repair strategy above.
 

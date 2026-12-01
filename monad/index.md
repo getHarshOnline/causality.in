@@ -6,7 +6,7 @@ Title: MONAD
 
 # MONAD
 
-An inventory says a part is in stock. Can it tell you whether the part fits the machine? MONAD studies which answers survive a change of description and what you need to recover a missing answer. It asks what would let a fixed frame become something a system can change without losing account of its meaning.
+An inventory says a part is in stock. Can it tell you whether the part fits the machine? MONAD studies which answers survive a change of description and what you need to recover a missing answer. It asks what would let a system change a description it has held fixed, and still keep track of what that description means.
 
 <a id="when-a-better-answer-needs-a-different-language"></a>
 
@@ -54,7 +54,7 @@ Start with the answer you need. Try to reconstruct it from the shorter descripti
    
    ### Repair or enrich the account
    
-   Recover the missing distinction from an available source, or enrich a description whose objects, questions or rules cannot express what is needed. The longer-term calculus also asks how the rules of change can themselves become objects of change.
+   Recover the missing distinction from an available source, or enrich a description whose objects, questions or rules cannot express what is needed. The longer-term calculus also asks how the rules for changing a description can themselves be changed.
 
 <a id="questions-a-description-must-answer"></a>
 
@@ -77,7 +77,7 @@ In this illustrative two-bit model, a records availability and b records fit. Bo
 
 **What does MONAD let researchers do?**
 
-State which distinctions a representation must preserve, examine a transformation or compression, and reason about the information and cost needed to repair an inadequate account. The Lean library makes parts of that mathematics exact, and the Rust kernel brings its types and numerical operations into research code.
+State which distinctions a description must preserve, examine a change or compression of it, and reason about the information and cost needed to repair one that falls short. The Lean library makes parts of that mathematics exact, and the Rust kernel brings its types and numerical operations into research code.
 
 **Is MONAD only about AI?**
 

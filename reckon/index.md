@@ -6,7 +6,7 @@ Title: Reckon
 
 # Reckon
 
-What should an agent keep when it has room for only a few records? Reckon measures what changes outcomes for what it costs, with the uncertainty shown. The laboratory runs locally for Causality’s research. The problem in front is serving RawThoughts’ agent tools with the same comparison, so a proposed improvement can be compared before anyone decides to use it. The cases for that comparison come from [Pale](https://rawthoughts.in/pale/) (on RawThoughts)'s genealogy, its history of what each agent was given, what it did and what followed; the laboratory here runs without it.
+What should an agent keep when it has room for only a few records? Reckon measures what changes outcomes for what it costs, with the uncertainty shown. The laboratory runs locally for Causality’s research. The problem in front is bringing the same comparison to RawThoughts’ agent tools, so a proposed improvement can be compared before anyone decides to use it. The cases for that comparison come from [Pale](https://rawthoughts.in/pale/) (on RawThoughts)'s genealogy, its history of what each agent was given, what it did and what followed; the laboratory here runs without it.
 
 Use the local laboratory to [compare two replay budgets](https://causality.in/reckon/compare-replay-budgets/) or [inspect a saved run](https://causality.in/reckon/inspect-an-exported-run/).
 
@@ -16,7 +16,7 @@ Use the local laboratory to [compare two replay budgets](https://causality.in/re
 
 An early clue can matter several steps later. Run the same task with different memory rules or limits, then follow the surviving records into the outcome.
 
-To find out whether one record helped, compare runs with that instance present and absent. Report the cost of finding out alongside the outcome difference. The comparison tests one change under stated conditions; a causal claim also needs the assumptions that support that interpretation.
+To find out whether one record helped, compare runs with that record present and absent. Report the cost of finding out alongside the outcome difference. The comparison tests one change under stated conditions; a causal claim also needs the assumptions that support that interpretation.
 
 - [Docs](https://docs.causality.in/reckon/overview "Developer documentation") 
 
@@ -58,7 +58,7 @@ Give the same classifier room for 2 examples or 16. [Compare its accuracy](https
    
    ### Compare the useful result
    
-   Compare accuracy or reward for each pair. When you test a policy or a record, report the uncertainty and what it cost to measure the difference, as well as the task's memory use.
+   Compare accuracy or reward for each pair of runs. When you test a policy or a record, report the uncertainty and what it cost to measure the difference, as well as the task's memory use.
 
 ## Collection contents
 
@@ -75,7 +75,7 @@ Give the same classifier room for 2 examples or 16. [Compare its accuracy](https
 
 **How do Reckon’s wider roles relate to the laboratory?**
 
-A correction can become a case for testing a better method. Reckon connects the case, comparison and owner's decision while keeping ordinary evaluation useful on its own. [Cases, evaluations and decisions](https://causality.in/reckon/cases-evaluations-and-decisions/) follows that wider use.
+A correction can become a case for testing a better method. Reckon links the case to its comparison and to the owner's decision, and an ordinary evaluation stays useful on its own. [Cases, evaluations and decisions](https://causality.in/reckon/cases-evaluations-and-decisions/) follows that wider use.
 
 **What does the laboratory show?**
 
@@ -87,7 +87,7 @@ A causal claim needs a test that changes the record as intended, states the assu
 
 **Does Reckon own HENA’s or Scope’s memory?**
 
-[HENA](https://causality.in/hena/) keeps its own swarm store and decides what to keep; [Scope](https://rawthoughts.in/scope/) (on RawThoughts) keeps only context derived from what Pale and Weave hold. Reckon runs a separate lab. Its wider services concern experiment inputs, results and decisions.
+[HENA](https://causality.in/hena/) keeps its own swarm store and decides what to keep; [Scope](https://rawthoughts.in/scope/) (on RawThoughts) keeps only context derived from what Pale and Weave hold. Reckon runs its own lab, and its wider services concern experiment inputs, results and decisions.
 
 **How do I run the laboratory?**
 

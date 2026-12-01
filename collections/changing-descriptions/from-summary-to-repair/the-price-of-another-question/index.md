@@ -14,7 +14,7 @@ A summary can tell us that an answer is missing without supplying the answer. Re
 
 ## A cheap first question is not the whole cost
 
-Suppose the hidden state is one of `A`, `B` or `C`. The retained summary is identical in all three cases, so identifying the state requires another read. Three source queries are available: asking “Is it A?” costs one unit, asking “Is it B?” costs two, and reading the complete identity costs four. These costs are stipulated for a toy model, not observed retrieval prices.
+Suppose the hidden state is one of `A`, `B` or `C`. The retained summary is identical in all three cases, so identifying the state requires another read. Three source queries are available in this toy model: asking “Is it A?” costs one unit, asking “Is it B?” costs two, and reading the complete identity costs four.
 
 Ask the first question. If its answer is yes, stop. Otherwise ask the second:
 
@@ -51,7 +51,7 @@ This is the Bellman principle in the declared query problem. Finding the best tr
 
 If two compatible states give the same answer to every available query but require different final answers, adaptation cannot help. They follow the same branch after every query and reach the same leaf. No correct tree exists for both.
 
-Conversely, zero repair cost need not mean the answer was stored. A free measurement of an accessible original bit can recover that bit from a constant summary. The result is free only within the declared access model; storage, latency, permission and real instrumentation have not vanished because the mathematical query cost is zero.
+Conversely, zero repair cost need not mean the answer was stored. A free measurement of an accessible original bit can recover that bit from a constant summary. The read is free only within the declared access model; storage, latency, permission and real instrumentation keep their own costs even when the mathematical query cost is zero.
 
 <a id="worst-case-and-expected-cost-serve-different-promises"></a>
 

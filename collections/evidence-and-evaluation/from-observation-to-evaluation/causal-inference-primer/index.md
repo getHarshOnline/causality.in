@@ -8,13 +8,13 @@ Author: Harsh Joshi
 
 # Did the cache make it faster?
 
-Suppose a cache rollout coincides with lower request latency. The graph establishes a change in the measured requests. It does not yet establish how much the cache caused, because traffic, request mix, upstream behaviour and other releases may also have changed. Crediting the wrong mechanism has a practical consequence: the next rollout may repeat the change and fail to repeat the result.
+Suppose a cache rollout coincides with lower request latency. The graph shows the requests got faster. It cannot yet say how much of that the cache did, because traffic, request mix, upstream behaviour and other releases may have changed too. Crediting the wrong mechanism has a practical consequence: the next rollout may repeat the change and fail to repeat the result.
 
 <a id="the-comparison-behind-the-metric"></a>
 
 ## The comparison behind the metric
 
-For an eligible population over a stated period, the question is what would change if requests used the cache rather than the previous path. The assignment unit and outcome give that comparison its meaning. Average latency, tail latency, error rate and resource cost answer different questions; an improvement in one can hide a loss in another.
+For an eligible population over a stated period, the question is what would change if requests used the cache rather than the previous path. Two choices give that comparison its meaning: what gets assigned to the cache, a single request or a whole pool, and which outcome is measured. Average latency, tail latency, error rate and resource cost answer different questions; an improvement in one can hide a loss in another.
 
 For a request $i$, write $Y_i(1)$ for latency with the cache and $Y_i(0)$ for latency without it. The average treatment effect is
 
@@ -43,7 +43,7 @@ One possible design uses paired, isolated cache pools and a common release. With
 
 The causal picture explains why. Time and request difficulty can both affect latency; a rollout scheduled at a particular time can become associated with either. Assignment changes the cache policy, which changes cache state and upstream reads, which affect latency. Shared upstream load can also carry a path from one pool's policy into the other pool's result. Random assignment addresses the first association, while independent pools address one interference path. Neither automatically removes the shared-load path.
 
-Suppose four paired blocks produce the following *invented* mean latencies. Each block has two newly prepared pools and the same stipulated eligible workload; these are arithmetic examples, not measurements of a deployment.
+Suppose four paired blocks give these mean latencies; the numbers are invented for the arithmetic. Each block starts with two fresh pools and the same eligible workload.
 
 | Paired block | New-policy pool, ms | Old-path pool, ms | Paired difference, ms |
 | --: | --: | --: | --: |
@@ -52,7 +52,7 @@ Suppose four paired blocks produce the following *invented* mean latencies. Each
 | 3 | 85 | 95 | -10 |
 | 4 | 114 | 120 | -6 |
 
-The average paired difference is $-8$ ms. Averaging all requests without retaining their blocks would discard part of the assignment design. Treating every request as an independent randomised unit would also overstate how many independent treatment allocations occurred: the policy was assigned to pools. Reusing a warm pool in another block would introduce carryover that this stipulated construction excludes.
+The average paired difference is $-8$ ms. Averaging all requests without retaining their blocks would discard part of the assignment design. Treating every request as an independent randomised unit would also overstate how many independent treatment allocations occurred: the policy was assigned to pools. Reusing a warm pool in another block would carry one block's cache into the next, which is why each block starts fresh.
 
 A report of this experiment would keep the block-level differences and allocations, request counts and difficulty mix, warm-up interval, upstream-read counts, errors, tail latency and resource cost together. Four blocks are a small comparison, not grounds for a precise production guarantee. If average latency improves while timeouts rise, the experiment has found a trade-off rather than an unqualified victory. If an uncached negative-control workload improves similarly, shared load becomes a concrete competing explanation to examine.
 
@@ -68,9 +68,9 @@ Repeated trials help distinguish a stable result from noise. They do not repair 
 
 ## Retaining a useful record is another question
 
-[Reckon](https://causality.in/reckon/) studies which records an agent should keep under a budget. Removing a record and observing a performance drop is an informative contrast, but it still needs a design and assumptions before receiving a causal interpretation. A retention score can be useful without being causal proof.
+[Reckon](https://causality.in/reckon/) studies which records an agent should keep under a budget. Removing a record and watching performance drop is a useful contrast, but like the cache experiment it needs a design and stated assumptions before it says what the record caused. A retention score can earn its keep without answering that question.
 
-Delayed contribution makes the memory problem harder. A record can matter well after its arrival, and other records may have intervened before the successful decision. An [updated estimate](https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/ema-vs-bayesian-updates/) has to absorb some account of that credit. The update can faithfully process the observations while their attribution still needs the same care as the cache rollout.
+Delayed contribution makes the memory problem harder. A record can matter well after its arrival, and other records may have intervened before the successful decision. An [updated estimate](https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/ema-vs-bayesian-updates/) has to take in some account of that credit. Its arithmetic can be exact and the credit still wrong, so the credit needs the same care as the cache rollout.
 
 
 Reading path: [What does the measurement establish?](https://causality.in/collections/evidence-and-evaluation/) > [From observation to evaluation](https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/) > [Did the cache make it faster?](https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/causal-inference-primer/)

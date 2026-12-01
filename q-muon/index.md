@@ -34,7 +34,7 @@ A unit has to prepare an input, apply a circuit and measure an answer. All three
    
    ### Prepare the input
    
-   The candidate encodes a task input as a quantum state. The encoding determines which differences between inputs the unit can use.
+   The unit encodes a task input as a quantum state. The encoding determines which differences between inputs the unit can use.
 
 2. 
    
@@ -62,11 +62,11 @@ A unit has to prepare an input, apply a circuit and measure an answer. All three
 
 **What exists today?**
 
-The repository holds the fork of MUON, a kernel that builds on MONAD and a paper with an abstract. It has no quantum code; a classical candidate to mirror is the first problem in front.
+The repository holds the fork of MUON, a kernel that builds on MONAD and a paper with an abstract. It has no quantum code; the first problem in front is to mirror a fixed classical candidate from MUON.
 
 **Is Q-MUON meant to replace MUON?**
 
-Both paths are permanent. MUON develops the classical unit and owns the interface. Q-MUON carries that work into the fork and adapts what runs behind it.
+Both paths are permanent. MUON develops the classical unit and owns the interface. Q-MUON carries that work into its own fork of MUON’s repository and adapts what runs behind the interface.
 
 **Where could quantum structure enter?**
 
@@ -74,7 +74,7 @@ Candidate directions include a quantum feature map used by a kernel, a parameter
 
 **Does one interface imply one kind of state?**
 
-No. Quantum state, measurement and recovery depend on the backend and calibration. Each unit declares what can be restored or repeated rather than inheriting a classical checkpoint promise.
+No. Quantum state, measurement and recovery depend on the backend and calibration. Each unit declares what it can restore or repeat, instead of inheriting a classical checkpoint promise.
 
 **How can I explore the design?**
 

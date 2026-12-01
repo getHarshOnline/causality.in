@@ -38,7 +38,7 @@ The generic bound is the sum, not the larger allowance. Additional structure may
 
 ## The loss the distance controls
 
-A representation can be close in one sense and poor in another. Two probability laws can be close under a declared measure while a chosen rare-event decision remains sensitive. Two models can agree on average accuracy while disagreeing on a protected task. A small reconstruction error need not mean low decision regret, and neither is a measurement of repair cost.
+A representation can be close in one sense and poor in another. Two probability laws can be close under a declared measure while a chosen rare-event decision remains sensitive. Two models can agree on average accuracy while disagreeing on a protected task. A small reconstruction error need not mean that decisions made from the reconstruction lose little, and neither the error nor that loss measures what a repair costs.
 
 For a concrete total-variation statement, take a loss $\ell$ with $0\leq\ell\leq1$. Then
 
@@ -58,7 +58,7 @@ An exact quotient groups states on which every question the description must ans
 
 [MONAD](https://causality.in/monad/) keeps these branches separate. Its research question needs approximation, but adding approximation does not merely decorate the exact definitions with a small epsilon. It changes what can compose and what a downstream caller may conclude.
 
-A tolerance lets a system accept variation instead of demanding an exact copy. Its usefulness depends on carrying the comparison through subsequent changes: the reference, observation family and cumulative allowance determine what remains promised. Approximation gains that flexibility by keeping the error visible, rather than by turning overlapping neighbourhoods into identities.
+A tolerance lets a system accept variation instead of demanding an exact copy. It stays useful only while the comparison is carried through each later change: the reference, the observation family and the cumulative allowance decide what is still promised. Approximation gains that flexibility by keeping the error visible, rather than by turning overlapping neighbourhoods into identities.
 
 
 Reading path: [Changing descriptions](https://causality.in/collections/changing-descriptions/) > [Preservation under uncertainty](https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/) > [How tolerances accumulate](https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/)

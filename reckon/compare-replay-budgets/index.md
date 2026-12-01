@@ -168,7 +168,7 @@ Open `result.json`. In `raw_data.episodes[0].accuracy_matrix[i][j]`, the row tel
 
 `forgetting` compares each earlier task's first score on the diagonal with its score in the final row. Count drops only, treating gains as zero, and leave out the last task. An intermediate score higher than the diagonal score does not enter this calculation.
 
-Two fields in the saved example have older names. In those original runs, `causal_precision` is one minus forgetting and `reward_per_slot` is final mean accuracy divided by counted writes, with a denominator of at least one. Current runs name these `diagnostics.one_minus_mean_forgetting` and `diagnostics.mean_episode_accuracy_per_write`; the latter averages each episode’s accuracy divided by its write count, with the same minimum denominator. This example runs one episode per configuration, so that average has one term. See the [metrics reference](https://docs.causality.in/reckon/evaluation-metrics) for definitions. The three seeds give an exploratory comparison of this task and learner. To measure one record's contribution, run a separate comparison that changes whether that record is available.
+Two fields in the saved example have older names. In those original runs, `causal_precision` is one minus forgetting and `reward_per_slot` is final mean accuracy divided by counted writes, with a denominator of at least one. Current runs name these `diagnostics.one_minus_mean_forgetting` and `diagnostics.mean_episode_accuracy_per_write`; the latter averages each episode’s accuracy divided by its write count, with the same minimum denominator. This example runs one episode per configuration, so that average has one term. See the [metrics reference](https://docs.causality.in/reckon/evaluation-metrics) for definitions. To measure one record's contribution, run a separate comparison that changes whether that record is available.
 
 <a id="inspect-the-saved-activity"></a>
 
@@ -193,7 +193,7 @@ reckon viz import "replay-budget-comparison/replay-s2-seed41"
 reckon viz import "replay-budget-comparison/replay-s16-seed41"
 ```
 
-The importer checks that the events can be projected for display before saving the run. The timeline preserves numeric event identities and their sequence, so operations at the same logical step remain distinct. Use it to compare writes, reads and removals; the raw log cannot supply full record snapshots or reconstruct the classifier.
+Before saving the run, the importer checks that the debugger can display its events. The timeline keeps each event's numeric ID and order, so operations at the same logical step stay distinct. Use it to compare writes, reads and removals; the raw log cannot supply full record snapshots or reconstruct the classifier.
 
 **Note**
 

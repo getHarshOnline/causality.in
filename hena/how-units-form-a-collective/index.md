@@ -8,9 +8,7 @@ Rights holder: RawThoughts Enterprises Private Limited
 
 # How units form a collective
 
-Imagine a maintenance note warning that a replacement part has a different connector. Much later, a repair request arrives. One small reasoning unit reads the warning; another gets the request. Can the first unit's experience change the second unit's answer?
-
-[HENA](https://causality.in/hena/) is a proposed architecture for learning that coordination. Instead of one large model attending to the whole input, many small units would each see part of it, exchange a few messages and share limited memory.
+One unit reads a warning that a replacement part has a different connector. Much later, another unit gets the repair request. Can the first unit’s experience change the second unit’s answer? [HENA](https://causality.in/hena/) proposes an alternative to one large model attending to the whole input. Each small unit would see part of it, exchange a few messages and share limited memory. The question is what they can learn to do together under those limits.
 
 <a id="memory-and-communication-are-the-architecture"></a>
 
@@ -18,13 +16,13 @@ Imagine a maintenance note warning that a replacement part has a different conne
 
 The connector warning has to survive the intervening input, stay associated with the right machine and reach the unit choosing the repair. Saving the note is only the beginning. A retrieved note might concern another machine; a correct message might arrive too late. The answer needs to account for the connector when deciding which work can proceed.
 
-This gives us a path to investigate: where the cue enters, what keeps it available, how it reaches the later question and whether it changes the answer. Fixed-size memory means that keeping one item can displace another. Sparse communication means that every unit cannot receive every update. Learning what to keep and where to send it together could produce specialisation: some units perform particular computations, and recurring routes connect complementary work.
+The connector example lets us follow where the warning enters, what keeps it available, how it reaches the later question and whether it changes the answer. When memory has a fixed size, keeping one item can displace another. Sparse communication limits which updates each unit receives. If units learn both what to keep and where to send it, they could specialise: some units perform particular computations, and recurring routes connect complementary work.
 
 <a id="how-a-unit-updates-from-its-view-messages-and-memory"></a>
 
 ## How a unit updates from its view, messages and memory
 
-Each unit would combine its local input with its current state, incoming messages and reads from memory. A candidate update is
+In HENA's design, each unit combines its local input with its current state, incoming messages and reads from memory. A candidate update is
 
 $$h_i^{t+1}=f_\theta(h_i^t,\tilde x_i^t,m_i^t,r_i^t).$$
 
@@ -40,15 +38,15 @@ The target is to handle long sequences at less than quadratic cost while keeping
 
 If the answer misses the connector warning, training should be able to improve how that relation survives and reaches the later decision. The longer-term target is **differentiable memory**: reads and writes that can learn from task errors alongside routing and unit updates. Saving and retrieving text alone does not provide that training path.
 
-[Differentiable-memory research](https://deepmind.google/blog/differentiable-neural-computers/) demonstrates the general idea. HENA has not chosen a mechanism. An error at the answer may depend on several earlier messages, updates and memory operations; working out how it should change them remains open. [Communication and memory](https://causality.in/hena/communication-and-memory/) follows the cue through those choices in more detail.
+[Differentiable-memory research](https://deepmind.google/blog/differentiable-neural-computers/) demonstrates the general idea. HENA has not chosen a mechanism. An error at the answer may depend on several earlier messages, updates and memory operations, and working out how it should change each of them is one of the questions the research takes on. [Communication and memory](https://causality.in/hena/communication-and-memory/) follows the warning through those choices in more detail.
 
 <a id="evolving-local-rules"></a>
 
 ## Evolving local rules
 
-The programme also asks whether changing local rules can produce better collective behaviour. Here a candidate is a set of local rules, kept as a rule document, edited and tested in separate trials. Its proposed evolution mechanism groups these candidates into *niches* according to a behaviour characteristic. Small edits improve candidates within a niche, while quality-diversity selection keeps useful alternatives across niches rather than reducing the whole population to one winner. Ancestry records retain the rejected candidates too.
+The programme also asks whether changing local rules can produce better collective behaviour. Here a candidate is a set of local rules, kept as a rule document, edited and tested in separate trials. Its proposed evolution mechanism groups these candidates into *niches* by how they behave, measured by a chosen behaviour characteristic. Small edits improve candidates within a niche, while quality-diversity selection keeps useful alternatives across niches rather than reducing the whole population to one winner. Ancestry records retain the rejected candidates too.
 
-Mutation and evaluation operators start fixed. That lets an experiment change a candidate without changing how it is judged at the same time. [Changing the rule](https://causality.in/collections/composition-and-learning/changing-the-rule/) develops this distinction.
+How a candidate is changed (mutation) and how it is judged (evaluation) both start fixed. That lets an experiment change a candidate without changing how it is judged at the same time. [Changing the rule](https://causality.in/collections/composition-and-learning/changing-the-rule/) develops this distinction.
 
 <a id="what-would-establish-useful-hierarchy"></a>
 
@@ -78,7 +76,7 @@ The longer-term design would train the units, routes and memory together and tes
 
 ## Inspect the source
 
-With source access, developers can check the kernel crate in the [HENA repository](https://github.com/getHarshOnline/HENA), which re-exports the MONAD, MUON and Reckon kernels because swarm coordination is not implemented. They can also inspect what the kernel exposes; its developer manual covers the resource and recovery decisions an implementation would need to make.
+Clone the [HENA repository](https://github.com/getHarshOnline/HENA) and follow the [build guide](https://docs.causality.in/hena/building) to check the Rust crate. Cargo fetches the pinned MONAD, MUON and Reckon kernels that the crate re-exports. The developer manual explains what the crate exposes and the resource and recovery decisions the proposed swarm would need.
 
 
 Reading path: [HENA](https://causality.in/hena/) > [How units form a collective](https://causality.in/hena/how-units-form-a-collective/)

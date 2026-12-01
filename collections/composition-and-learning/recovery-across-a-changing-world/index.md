@@ -20,7 +20,7 @@ A restore may aim at the same declared state, a state equivalent under specified
 
 For a quantum unit, compatibility also depends on the backend, circuit representation, topology, calibration or noise model and measurement procedure. A classical checkpoint does not acquire quantum meaning because the new unit preserves the old API. [Q-MUON's](https://causality.in/q-muon/) proposed profile separates exact, semantic and restart-only modes so that each candidate would declare which state and observations its restoration preserves.
 
-If a swarm contains one restart-only unit, its saved internal state is not restored. A semantic unit needs its equivalence criterion checked. Combining these with exact units cannot produce an unqualified claim of exact whole-swarm recovery.
+If a swarm contains one restart-only unit, its saved internal state is not restored. A semantic unit needs its equivalence criterion checked. Mix them with exact units, and the swarm as a whole has still not been restored exactly.
 
 | Proposed mode | What carries across the interruption | What the task must tolerate |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ where $L_p(x)$ is the output law of probe $p$ on state $x$. This illustrative co
 
 ## Recovery of the collective task
 
-[Q-HENA](https://causality.in/q-hena/) proposes adapting [HENA's](https://causality.in/hena/) swarm responsibilities on top of quantum units. A recovery experiment would have to follow the restored units into the collective task, identifying the candidate, profiles, budgets, repetitions and coverage. That makes it possible to ask whether the differences each unit's restore mode allows change the result the swarm was meant to produce.
+[Q-HENA](https://causality.in/q-hena/) proposes adapting [HENA's](https://causality.in/hena/) swarm responsibilities on top of quantum units. A recovery experiment would have to follow the restored units into the collective task and ask whether the differences each unit's restore mode allows change the result the swarm was meant to produce. To ask that, it has to name the candidate, profiles, budgets, repetitions and coverage.
 
 In the reservation example, the bytes can restore exactly while the work still cannot resume. In a mixed swarm, one unit may resume from its exact state, another from a state that agrees only on selected observations, and another from a fresh start. The collective result depends on which of those changes the task can tolerate, not on the number of files that loaded successfully.
 

@@ -16,7 +16,7 @@ Consider a toy search for a rule that routes jobs between two workers. One worke
 
 The routing rule can change; the workload and the way success is measured stay outside the candidate's control.
 
-The threshold may change which worker receives a job. Queue estimates may change within the state budget, and messages within the communication ceiling. The generator cannot supply easier jobs to a favoured candidate, and the evaluator continues counting every missed deadline. These boundaries make the candidate's extra expressiveness testable.
+The threshold may change which worker receives a job. Queue estimates may change within the state budget, and messages within the communication ceiling. The generator cannot supply easier jobs to a favoured candidate, and the evaluator continues counting every missed deadline. With those limits fixed, a candidate can be allowed to change more and still be tested.
 
 <a id="a-local-rule-has-a-collective-expression"></a>
 
@@ -44,11 +44,11 @@ The research proposal limits what a candidate may edit. A mutation can vary a lo
 
 Local improvement asks whether a small edit improves a particular rule under its existing conditions. Population selection asks which rules deserve further attention across different conditions. A diverse archive can preserve a rule that is excellent for long jobs even if another dominates the common short-job workload, but keeping specialists also changes what a leaderboard can mean. Incomparable niche scales make global ranking arbitrary; a single global score can instead erase the specialists the archive was meant to preserve. Local improvement and population selection therefore need different comparisons.
 
-Causality proposes separating validation-gated edits inside a niche from selection across a population. The experiment would start with frozen mutation and evaluation machinery, candidates held within fixed limits and recorded ancestry, making it possible to compare local improvement with the population’s ability to keep useful specialists.
+Causality's proposal keeps two steps apart: an edit inside a niche stands only once it passes validation, and selection across the population decides which rules get more attention. Its experiment would start with the mutation and evaluation machinery frozen, every candidate held within fixed limits and its ancestry recorded, so local improvement could be compared with how well the population keeps its useful specialists.
 
-This mechanism has a place in the architectural programme. [MUON](https://causality.in/muon/) supplies the unit boundary against which a local rule is defined; [HENA](https://causality.in/hena/) would execute the rules and population dynamics. The aim is to discover useful organisation, including specialisation and routes that a designer did not prescribe for every case. What the search edits is the local rule inside a fixed experiment, not a live model’s architecture.
+This mechanism has a place in the architectural programme. [MUON](https://causality.in/muon/) supplies the unit boundary against which a local rule is defined; [HENA](https://causality.in/hena/) would execute the rules and population dynamics. The aim is to discover useful organisation, including specialisation and routes that a designer did not prescribe for every case. The search edits only the local rule inside a fixed experiment; a live model’s architecture stays out of its reach.
 
-There is a nearby practical comparison in [changing an agent's procedure while keeping its model fixed](https://rawthoughts.in/collections/systems/making-a-working-world-intelligible/improving-the-system-between-runs/) (on RawThoughts). SkillOpt uses trajectory feedback and validation to search in that text space. Its target helps locate the difference here: the proposed routing experiment varies a collective update rule, not just a procedure executed by one agent. A validation-gated search can supply a useful pattern without transferring its results to the new candidate or workload.
+There is a nearby practical comparison in [changing an agent's procedure while keeping its model fixed](https://rawthoughts.in/collections/systems/making-a-working-world-intelligible/improving-the-system-between-runs/) (on RawThoughts). SkillOpt edits one agent's written procedure, using what happened in earlier runs, and keeps an edit only when it passes validation. The proposed routing experiment takes that pattern to a different target, a rule that many units share. It takes the method only: SkillOpt's results belong to its own procedures and workloads.
 
 <a id="the-safety-control-is-also-a-research-variable"></a>
 
@@ -56,13 +56,13 @@ There is a nearby practical comparison in [changing an agent's procedure while k
 
 A frozen evaluator and an editable one create different experiments. In the routing example, allowing a candidate to drop missed jobs from its score exposes the temptation to improve the mark without improving the work. An independent count of completed jobs and missed deadlines can then reveal the exploit. That count must stay out of the candidate's reach, or the comparison loses the means to distinguish improvement from tampering.
 
-Local selection adds another question. It can preserve useful specialists that a global average would discard, but a niche can also develop a locally convenient deception. The relation between locality and reward hacking is therefore an experimental variable, not a safety property conferred by distributing the population.
+Local selection adds another question. It can preserve useful specialists that a global average would discard, but a niche can also develop a locally convenient deception. So how local selection and reward hacking interact is something the experiment has to measure; spreading the population across niches gives no safety by itself.
 
 <a id="what-a-rejected-change-contributes"></a>
 
 ## What a rejected change contributes
 
-A candidate's ancestry explains how it arrived, including revisions that made performance worse. A rejected routing rule can make a later search less wasteful when its workload, evaluator and failure remain identifiable. Its value is the specific contrast: this routing rule, under this evaluator and workload, performed worse. Remembering only that it lost says little about the next candidate, while an explanation of why it failed remains another hypothesis. Retaining both the result and that distinction lets a later search reuse the evidence without turning one failed proposal into a universal prohibition.
+A candidate's ancestry explains how it arrived, including revisions that made performance worse. A rejected routing rule can make a later search less wasteful when its workload, evaluator and failure remain identifiable. Its value is the specific contrast: this routing rule, under this evaluator and workload, performed worse. Remembering only that it lost says little about the next candidate, and a story about why it failed is a guess until it is tested. Keep the result, keep the guess marked as a guess, and a later search can learn from the failure without turning one failed proposal into a universal prohibition.
 
 An ancestry record would distinguish a child that lowers $\tau$ from one that changes the alert policy, and keep the parent, edit, niche and comparison attached to each. If the first child improves short-job throughput but worsens long-job deadlines, it may be rejected in one niche and worth testing in another. If a later child also changes $\alpha$, the earlier result cannot be attributed to that new pair of edits. Rejected siblings are consequently part of the search history, not missing rungs on a straight ladder of winners. Search cost includes their trials too.
 
@@ -70,7 +70,7 @@ An ancestry record would distinguish a child that lowers $\tau$ from one that ch
 
 ## Search and use have different boundaries
 
-A sandbox can let candidates vary aggressively without allowing each variation to replace a live component. The protected evaluator and its [separate evaluation coordinates](https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/) give those variations something stable to answer to. A live change also needs the operator's decision; generating it is a different operation from using it.
+A sandbox can let candidates vary aggressively without allowing each variation to replace a live component. The protected evaluator, and the [four separate questions asked of any result](https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/), give those variations something stable to answer to. A live change also needs the operator's decision: the search can generate it, and only that decision puts it to use.
 
 The routing example makes the boundary concrete. A better completion rate can come from allocating work more effectively or from dropping missed jobs out of the denominator. Only the first improves the work. Letting the rule evolve is useful precisely because the independent count can still tell those outcomes apart.
 

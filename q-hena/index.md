@@ -63,7 +63,7 @@ An improved answer could come from the quantum computation, from a better divisi
 | What does quantum computation contribute? | Task and organisation | Relevant classical and quantum units |
 | What does the organisation contribute? | Task and substrate | Learned routes, an imposed hierarchy and simpler arrangements |
 
-Follow each contribution through the units, channels and memory, counting preparation, measurement and repeated work. [The collective-computation guide](https://causality.in/q-hena/quantum-collective-computation/#two-contributions-to-examine) explains these comparisons alongside recovery. The classical architecture remains part of the programme.
+Follow each contribution through the units, channels and memory, counting preparation, measurement and repeated work. [The collective-computation guide](https://causality.in/q-hena/quantum-collective-computation/#two-contributions-to-examine) explains these comparisons alongside recovery.
 
 ## Collection contents
 
@@ -83,8 +83,8 @@ They investigate collective intelligence on different substrates. HENA remains t
 
 **Why does recovery matter to the architecture?**
 
-Units may restore an exact state, return to behaviour equivalent under declared observations, or restart. A collective has to preserve the relationships its task needs across those differences, including preparation and work that must be repeated.
+Units can restore an exact state, return to behaviour that looks the same under the declared observations, or restart. The collective has to keep the relationships its task needs across those differences, including any preparation and work that must be repeated.
 
-**Where should I start?**
+**Where should I start with Q-HENA?**
 
-[Quantum collective computation](https://causality.in/q-hena/quantum-collective-computation/) follows a joint operation between two units and what changes when one must restart. Developers can check the Rust crate in the [Q-HENA repository](https://github.com/getHarshOnline/Q-HENA), which re-exports its dependencies because quantum swarm coordination is not implemented yet.
+[Quantum collective computation](https://causality.in/q-hena/quantum-collective-computation/) follows a joint operation between two units and what changes when one must restart. Developers can check the Rust crate in the [Q-HENA repository](https://github.com/getHarshOnline/Q-HENA). Quantum swarm coordination is not implemented yet, so today the crate only re-exports its dependencies.

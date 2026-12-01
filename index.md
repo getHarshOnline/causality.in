@@ -18,7 +18,7 @@ A model can answer every question its language permits and still miss the relati
 
 ## When the frame becomes too small.
 
-More accurate estimates cannot supply a distinction the representation cannot express. MONAD seeks a calculus for changing that representation, including the questions and transformations it admits.
+More accurate estimates cannot supply a distinction the description cannot express. MONAD seeks a calculus for changing that description, including the questions it can ask and its rules of change.
 
 ![A dense field of blue-white points threaded with fine curving lines.](https://causality.in/assets/renditions/relation-field/scene-1.webp)
 
@@ -48,7 +48,7 @@ MUON investigates the adaptive local unit. HENA asks how many such units can lea
 
 ## An organisation that can learn.
 
-[Pale](https://rawthoughts.in/pale/) (on RawThoughts) makes responsibilities, capabilities and coordination explicit, and HENA explores whether more of that organisation could arise from intent through local interactions, a direction [the About page](https://causality.in/about/) sets out.
+[Pale](https://rawthoughts.in/pale/) (on RawThoughts) makes responsibilities, capabilities and coordination explicit, and [HENA](https://causality.in/hena/) explores whether more of that organisation could arise from intent through local interactions, a direction [the About page](https://causality.in/about/) sets out.
 
 ![Sparse rose points carried along long, sweeping currents.](https://causality.in/assets/renditions/relation-field/scene-4.webp)
 

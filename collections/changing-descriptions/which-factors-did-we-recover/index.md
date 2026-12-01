@@ -8,13 +8,13 @@ Author: Harsh Joshi
 
 # Which factors did we recover?
 
-A model reconstructs the observations perfectly, and its learned coordinates are independent. We would like to call those coordinates the underlying factors. The difficulty is not necessarily that the fit is poor. Another set of coordinates may satisfy the same observational tests while mixing the quantities we intended to separate.
+A model reconstructs the observations perfectly, and its learned coordinates are independent. We would like to call those coordinates the underlying factors. The fit can be perfect and the difficulty still there: another set of coordinates may satisfy the same observational tests while mixing the quantities we intended to separate.
 
 <a id="the-observed-distribution-leaves-a-choice"></a>
 
 ## The observed distribution leaves a choice
 
-Even an unlimited collection of the same kind of observation may leave the intended factors unidentified. [Locatello and colleagues' 2019 result](https://proceedings.mlr.press/v97/locatello19a.html) concerns latent generative models with more than one factor and a factorised prior admitting a density. They construct invertible, entangling changes of latent coordinates which, with the corresponding change of decoder, preserve the observed distribution. A representation separating the original factors can mix the transformed ones. Identifying the intended factors therefore needs information beyond that observed distribution, such as explicit model and data biases or supervision. This is not an impossibility theorem for every representation-learning problem or for [MONAD](https://causality.in/monad/).
+Even an unlimited collection of the same kind of observation may leave the intended factors unidentified. [Locatello and colleagues' 2019 result](https://proceedings.mlr.press/v97/locatello19a.html) concerns latent generative models with more than one factor and a factorised prior admitting a density. They construct invertible, entangling changes of latent coordinates which, with the corresponding change of decoder, preserve the observed distribution. A representation separating the original factors can mix the transformed ones. Identifying the intended factors therefore needs information beyond that observed distribution, such as explicit model and data biases or supervision. The result is specific to that class of models: other representation-learning problems, and [MONAD](https://causality.in/monad/), need their own analysis.
 
 A finite illustration makes the ambiguity visible without reproducing that continuous construction. Let two independent fair bits be $U$ and $V$. Describe the same four states either by $(U,V)$ or by $(A,B)=(U\mathbin{\oplus}V,V)$, where $\oplus$ is exclusive-or:
 
@@ -35,7 +35,7 @@ For a modelling contract, that extra information has a concrete job. A label can
 
 The inventory example behind [a change of description](https://causality.in/collections/changing-descriptions/when-the-description-must-change/) names stock, compatibility and inspection because the problem already tells us what those quantities mean. A representation learner does not inherit that interpretation merely by finding three coordinates. The source of the names and relevant interventions is part of the modelling problem.
 
-This is a narrower question than whether a description needs another carrier. It can arise with two invertibly related descriptions of exactly the same states. Their observational adequacy agrees, while their response to a named intervention differs. A test of factor recovery therefore has to say what information fixes the intended factors, and whether that information actually excludes the alternative representation.
+This is a narrower question than whether a description needs another carrier. It can arise with two invertibly related descriptions of exactly the same states. They explain the observations equally well and respond differently to a named intervention. A test of factor recovery therefore has to say what information fixes the intended factors, and whether that information actually excludes the alternative representation.
 
 
 Reading path: [Changing descriptions](https://causality.in/collections/changing-descriptions/) > [Which factors did we recover?](https://causality.in/collections/changing-descriptions/which-factors-did-we-recover/)

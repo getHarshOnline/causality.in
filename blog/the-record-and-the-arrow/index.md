@@ -12,7 +12,7 @@ The trace is still there: a sensor value, an image, a stored summary. Following 
 
 This is one reason the observer belongs inside a description of the problem. Not because attention changes physical law, but because resolution, noise, preparation and permitted operations change which questions a record can answer. [A finite budget](https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/) can make a distinction unreachable even when it still exists in the underlying system.
 
-The record-and-observer account began in [Reckon's](https://causality.in/reckon/) February 2026 framework. Its [retrodiction chapter](https://docs.causality.in/reckon/retrodiction) separates identifiability, inverse sensitivity and noise before deriving the logarithmic horizon. The calculation here develops that distinction for a reader who need not run the laboratory.
+The record-and-observer account began in [Reckon's](https://causality.in/reckon/) February 2026 framework. Its [retrodiction chapter](https://docs.causality.in/reckon/retrodiction) separates identifiability, inverse sensitivity and noise before deriving the logarithmic horizon. Here the calculation develops that distinction so you can follow it without running the laboratory.
 
 <a id="reversing-the-dynamics-does-not-reverse-the-channel"></a>
 
@@ -67,6 +67,6 @@ $$
 
 where $\Gamma_m$ is the set of microstates in macrostate $m$, $\mu$ is the measure the map preserves and $k_B$ is Boltzmann's constant. These are different objects. A macrostate can become more typical without the fine-grained distribution acquiring or destroying information in the same sense.
 
-[Lebowitz's account of Boltzmann's entropy and time's arrow](https://physicstoday.aip.org/features/boltzmanns-entropy-and-times-arrow) explains how macroscopic irreversibility can coexist with reversible microscopic dynamics. Coarse and fine descriptions, a low-entropy past and typicality matter to that explanation. Reversibility by itself does not supply a theorem that every observation has an arrow, nor does naming a learning loss “entropy” make it a thermodynamic quantity.
+[Lebowitz's account of Boltzmann's entropy and time's arrow](https://physicstoday.aip.org/features/boltzmanns-entropy-and-times-arrow) explains how macroscopic irreversibility can coexist with reversible microscopic dynamics. Coarse and fine descriptions, a low-entropy past and typicality matter to that explanation. Reversibility by itself does not supply a theorem that every observation has an arrow. And calling a learning loss “entropy” does not make it a thermodynamic quantity.
 
 The observer-relative question is consequently more precise than “is the past lost?” Which distinction was recorded, through which channel, at what scale, and which inverse problem is being attempted? [Given endpoint data](https://causality.in/blog/future-without-retrocausation/) can constrain a path because the information is part of the problem. A trace has to preserve the information from which the path might be recovered. The past can remain unique in the dynamics while several pasts remain compatible with the record.

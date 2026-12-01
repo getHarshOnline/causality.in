@@ -14,7 +14,7 @@ Can a warning read by one small unit reach another unit’s later decision? HENA
 
 ## From arranging a system to learning its arrangement
 
-[Pale](https://rawthoughts.in/pale/) (on RawThoughts) coordinates work through declared responsibilities and capabilities, while HENA asks how a division of work and a hierarchy could arise as units learn to solve tasks together, as [Causality’s About page](https://causality.in/about/) sets out.
+[Pale](https://rawthoughts.in/pale/) (on RawThoughts) coordinates work through declared responsibilities and capabilities. HENA asks how a division of work and a hierarchy could arise as units learn to solve tasks together, as [Causality’s About page](https://causality.in/about/) sets out.
 
 - [Docs](https://docs.causality.in/hena/overview "Developer documentation") 
 
@@ -77,11 +77,11 @@ Compare the learned arrangement with a flat collective, a central coordinator, a
 
 **What makes HENA different from orchestrating agents?**
 
-Orchestration scripts who does what; HENA tests whether the units can learn that organisation themselves, deciding whom to message, sharing limited memory and forming a hierarchy that helps them solve a task. The first swarm coordinates existing open-weight models as its baseline.
+Orchestration scripts who does what; HENA tests whether the units can learn that organisation themselves, deciding whom to message, sharing limited memory and forming a hierarchy that helps them solve a task. Its first milestone is a swarm of existing open-weight models, the baseline for that test.
 
 **Would HENA replace Pale?**
 
-HENA is Pale’s research successor in one limited sense: its learned organisation could take over some of the coordination Pale describes explicitly. Pale sits around the tools people already use; should HENA prove itself, Pale would stand to it as a harness stands to the model it runs, more guardrail than organiser, still governing permissions and resources and observing its work. In Harsh’s account HENA is an evolving swarm of MUONs that reasons about what could have happened, the third rung of the ACI framework in [Beyond the Mirage](https://causality.in/blog/beyond-the-mirage/); today’s products come first because they let agents see what a change would affect before they make it. HENA is a hypothesis under study, and how that would work remains open. HENA also stands on its own. [Causality’s wider question](https://causality.in/about/) explains that direction.
+HENA is Pale’s research successor in one limited sense: its learned organisation could take over some of the coordination Pale describes explicitly. Pale sits around the tools people already use; should HENA prove itself, Pale would stand to it as a harness stands to the model it runs, more guardrail than organiser, and which parts of the work Pale keeps is for the research to settle. HENA is a hypothesis under study, and HENA also stands on its own. In Harsh’s account it is an evolving swarm of MUONs that reasons about what could have happened, the third rung of the ACI framework in [Beyond the Mirage](https://causality.in/blog/beyond-the-mirage/); [Causality’s wider question](https://causality.in/about/) explains that direction and why today’s products come first.
 
 **Could it serve as a model behind a coding harness?**
 

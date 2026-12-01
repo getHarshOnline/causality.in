@@ -45,11 +45,11 @@ A publication gives this a practical form. A listing can keep an article's title
 
 ## Repair needs an information source
 
-Several repairs are possible, and they have different costs. Retaining the original two bits preserves both answers directly; a supplement containing the second bit restores just the missing distinction. Measuring the original object again can supply that bit if the object still exists and the measurement is permitted. Without one of these sources, declining to answer preserves the boundary between an unresolved question and a guess presented as reconstruction.
+Several repairs are possible, and they have different costs. Retaining the original two bits preserves both answers directly; a supplement containing the second bit restores just the missing distinction. Measuring the original object again can supply that bit if the object still exists and the measurement is permitted. Without one of these sources, declining to answer keeps an unresolved question apart from a guess presented as reconstruction.
 
-In this example, preserving the ability to answer both coordinate questions requires distinguishing all four states. A binary supplement with two values suffices because each old summary class contains two states. This is finite alphabet accounting, not a coding theorem about an arbitrary stream, and it assumes the supplement's encoder had access to the original state.
+In this example, preserving the ability to answer both coordinate questions requires distinguishing all four states. A binary supplement with two values suffices because each old summary class contains two states. This is a finite alphabet count, not a coding theorem about an arbitrary stream, and it assumes the supplement's encoder had access to the original state.
 
-The question sits near established mathematics of abstraction. [Cousot and Cousot's abstract interpretation](https://www.di.ens.fr/~cousot/COUSOTpapers/POPL77.shtml) studies computation through abstractions; an exact correspondence would locate which existing constructions a changing-question account can reuse and where its additional obligations begin.
+The question sits near established mathematics of abstraction. [Cousot and Cousot's abstract interpretation](https://www.di.ens.fr/~cousot/COUSOTpapers/POPL77.shtml) studies computation through abstractions; matching a changing-question account against it exactly would show which existing constructions carry over and where new work begins.
 
 An exact supplement and [a noisy observation](https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/recovering-a-distinction-from-a-noisy-answer/) make different promises. A report can be informative while leaving both original states possible. Repeated measurements may reduce a decision's error, but improving the chance of being right is not the same as restoring the answer in every state.
 
@@ -99,7 +99,7 @@ No function of the retained timestamps alone can recover the answer for both his
 
 **Note**
 
-**Drawing the dependency diagram cannot supply a fact omitted by the record.** The relation must come from somewhere: a protocol's reply identifier, retained contents that resolve the association, or an explicitly uncertain interpretation. A clearer picture can reveal what we need to learn before it can represent the exchange correctly.
+**Drawing who answered whom cannot supply a fact the record omitted.** The relation must come from somewhere: a protocol's reply identifier, retained contents that resolve the association, or an explicitly uncertain interpretation. A clearer picture can reveal what we need to learn before it can represent the exchange correctly.
 
 <a id="gazette-notes-the-size-of-a-supplement"></a>
 

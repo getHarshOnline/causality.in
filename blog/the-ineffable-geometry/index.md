@@ -12,7 +12,7 @@ Okay, let's run a hypothetical thought experiment. You are participating in a tr
 
 That is the difficulty of finding a mathematical language for causality: a relationship can seem within reach before there is a way to state it. It stops making sense pretty fast.
 
-Mathematics and our understanding of the physical world have developed together. Calculus gives us a language for motion and change. Vector calculus helps describe fields. Tensor methods let us express geometry without tying everything to a particular coordinate system. The interesting part is not a tidy history in which each tool appeared for one purpose. It is that a better language can make a previously awkward question possible to ask precisely.
+Mathematics and our understanding of the physical world have developed together. Calculus gives us a language for motion and change. Vector calculus helps describe fields. Tensor methods let us express geometry without tying everything to a particular coordinate system. The interesting part is that a better language can make a previously awkward question possible to ask precisely.
 
 Could a richer geometric language help articulate causality, especially where quantum theory, complex systems and AI make ordinary intuition unreliable? What would that language let us see?
 
@@ -42,7 +42,7 @@ Time symmetry was one possible direction. A law can admit a reversed description
 
 Could a local mathematical account of intelligence let us isolate and transfer useful pieces of it? The idea of “micro-calculus” is to look closely enough at a system's changes to make a capability transferable in parts. The name supplies no method yet. Defining the unit, the preserved capability and the transformation would be part of the research.
 
-That possibility matters beyond a clever model. If a system's reasoning and changes became more intelligible, it could help with reliability, engineering, public policy and decisions about AI. The chain from a new description to those applications remains work to establish.
+That possibility matters beyond a clever model. If a system's reasoning and changes became more intelligible, it could help with reliability, engineering, public policy and decisions about AI. Getting from a new description to those applications is the work in front.
 
 <a id="more-than-a-line"></a>
 
@@ -52,7 +52,7 @@ Two days later, on 24 December 2023, I took the hunch into another thought exper
 
 Is the sum of a triangle's interior angles always 180 degrees?
 
-For an ordinary triangle in Euclidean plane geometry, yes. On a curved surface, the corresponding rule can differ. A triangle on a sphere, following great-circle arcs from the North Pole to two points on the equator ninety degrees apart, has three right angles. Its sum is 270 degrees. The surface and the meaning of its straightest paths are part of the question.
+The answer is obviously no. On a flat Euclidean plane it is 180 degrees. Change the curvature, and that rule no longer holds. A triangle on a sphere, following great-circle arcs from the North Pole to two points on the equator ninety degrees apart, has three right angles. Its sum is 270 degrees. The surface and the meaning of its straightest paths are part of the question.
 
 The comparison has a third case: on a hyperbolic plane, a geodesic triangle's angles add to less than 180 degrees. Positive, zero and negative curvature give different answers to the apparently familiar question. The [NASA comparison of a sphere, a flat plane and a saddle](https://imagine.gsfc.nasa.gov/observatories/satellite/wmap/shape.html) is a way into that distinction; specifying the geometry is what makes the answer precise.
 
@@ -62,11 +62,11 @@ We know how to measure the dimensions of a phone or a room. Seconds, minutes and
 
 For the sake of the obnoxious experiment, suppose time could be described using a fractional dimension and a non-Euclidean geometry. What would a line through that space look like?
 
-In this image, it bends, loops, disappears and appears before it begins. Could understanding such a line tell us something about the flow of time, and could a framework make sense of an effect preceding its cause? Retrocausality was the question, not an established consequence of the picture.
-
-Fractional dimension, curvature and causal order are different mathematical properties. Choosing the first two does not derive the third. To turn this image into a model, we would have to say what the space is, what counts as a path, how events are ordered, what observations are available and which equations relate them. Only then could we test consistency or ask what the construction predicts.
+In this image, it bends, loops, disappears and appears before it begins. Could understanding such a line tell us something about the flow of time, and could a framework make sense of an effect preceding its cause? That question has a name: retrocausality.
 
 It is a challenging picture to wrap your head around. I don't blame you if it doesn't make sense. Hence the name *ineffable geometry*: the intuition comes before an adequate language for it.
+
+Fractional dimension, curvature and causal order are different mathematical properties. Choosing the first two does not derive the third. To turn this image into a model, we would have to say what the space is, what counts as a path, how events are ordered, what observations are available and which equations relate them. Only then could we test consistency or ask what the construction predicts.
 
 <a id="a-hunch-with-work-in-front-of-it"></a>
 

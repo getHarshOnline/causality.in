@@ -22,14 +22,14 @@ $$
 u_{t+1}=(1-\eta)u_t+\eta c_t o_t,
 $$
 
-where $u$ is the stored utility estimate, $\eta$ the learning rate, $c$ the assigned credit and $o$ the outcome. The implementation clamps the resulting utility to configured lower and upper bounds; the first arithmetic illustration below remains inside zero and one, so clipping does not change its arithmetic. For a fixed scalar, this update uses constant work and storage. The laboratory’s default is $\eta=0.1$, with utility clamped to $[0,1]$. For the first arithmetic illustration, deliberately choose $u_0=0.4$ and the faster rate $\eta=0.25$:
+where $u$ is the stored utility estimate, $\eta$ the learning rate, $c$ the assigned credit and $o$ the outcome. The implementation clamps the resulting utility to configured lower and upper bounds; the first example below stays between zero and one, so the clamp never acts there. For a fixed scalar, this update uses constant work and storage. The laboratory’s default is $\eta=0.1$, with utility clamped to $[0,1]$. For that first example, deliberately choose $u_0=0.4$ and the faster rate $\eta=0.25$:
 
 | Credited observation $co$ | Old score | New score |
 | --: | --: | --: |
 | $1$ | $0.4$ | $0.75(0.4)+0.25=0.55$ |
 | $0$ | $0.55$ | $0.75(0.55)=0.4125$ |
 
-The arithmetic makes the estimate's response concrete, while leaving the origin of its credit unresolved: it does not show that the record caused the outcome.
+The arithmetic shows how the score moves. Where the credit came from is the next question.
 
 Credit matters as much as decay. Giving a record credit in proportion to its existing score feeds the estimate back into itself. A smooth transformation may improve numerical behaviour without removing that circularity. The useful test is a matched comparison against alternatives, not the elegance of the recurrence.
 
@@ -41,7 +41,7 @@ Consider a constructed key-and-door task. An early observation says which of two
 
 Credit assigned after success is still ambiguous. Suppose the agent retrieved both a key cue and a general navigation hint. Equal credit gives each half the outcome. Weighting credit in proportion to existing utility gives the already favoured record more evidence for being favoured. If utilities are `0.9` and `0.1`, the successful episode reinforces a nine-to-one allocation before the episode has shown which record mattered. The current laboratory’s SHAPED rule instead normalises $\log(1+e^{u_i/s})$ across retrieved records, with default scale $s=1$ and utility $0.5$ when a record’s utility is missing. For utilities $0.9$ and $0.1$, this gives shares of about $0.625$ and $0.375$, rather than nine to one. It softens the preference without establishing that either record caused the success. The [credit and memory-manager guide](https://docs.causality.in/reckon/memory-manager) explains the implemented rules and update path. Matched omission or substitution runs can supply a more informative contrast, provided they keep the task and alternative information access comparable.
 
-The [completed Tutor, Continual, Conversation and TextWorld comparisons](https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/what-did-selective-memory-buy/) put the current policies beside their controls and full probe price. They test retention outcomes; the softplus credit transformation still needs its own matched comparison against equal credit.
+The [completed Tutor, Continual, Conversation and TextWorld comparisons](https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/what-did-selective-memory-buy/) put the current policies beside their controls and full probe price. They test how the retention policies did. The SHAPED credit rule, the softplus formula above, still needs its own matched comparison against equal credit.
 
 The task also separates storing, retrieving and using. A cue kept in memory but never reached cannot help the answer. A cue retrieved and quoted may still be ignored by the policy. A successful answer might come from guessing. Measuring those events separately lets the outcome challenge the score rather than merely reward activity around the record.
 
@@ -49,7 +49,7 @@ The task also separates storing, retrieving and using. A cue kept in memory but 
 
 ## A calculator result keeps receiving credit
 
-An actual simulated conversation makes the distinction visible. In a recorded Reckon episode, the agent calculates $81 \times 35$ and stores the result, `2835`. The conversation moves on to a length requirement, a tone requirement and searches for information. The calculator result remains among the retrieved records, so it continues to receive a share of each turn’s reward.
+A real run of a simulated conversation makes the distinction visible. In a recorded Reckon episode, the agent calculates $81 \times 35$ and stores the result, `2835`. The conversation moves on to a length requirement, a tone requirement and searches for information. The calculator result remains among the retrieved records, so it continues to receive a share of each turn’s reward.
 
 This episode used first-in-first-out retention with 100 slots and finished with thirteen records, without pruning. It lets us examine scoring under ample memory; it does not establish that a selective policy kept the right things. The saved notebook follows one record through all seven updates and checks the episode’s full set of seventeen score updates against the recorded reads and rewards.<sup><a id="fnref-note-6f627365727665642d7472616365"></a>[1](#fn-note-6f627365727665642d7472616365)</sup>
 
@@ -99,7 +99,7 @@ We can follow the same four binary observations through simple estimates. Let th
 | 0 | 0.5390625 | $2/3$ | $3/5$ |
 | 1 | 0.654296875 | $3/4$ | $4/6$ |
 
-These methods are processing an availability-conditioned success trace here, not receiving causal credit. The comparison isolates their arithmetic before introducing a retention decision. Two records can have the same posterior mean and different numbers of observations, which changes posterior concentration; an EMA's current scalar does not supply that count. Conversely, a late zero immediately changes the EMA's weighting of all earlier observations. Neither behaviour establishes which estimate will keep the useful cue under a memory ceiling.
+Here all three methods read the same sequence of outcomes observed while the cue was available, so the table compares their arithmetic alone, before any retention decision. Two records can have the same posterior mean and different numbers of observations, which changes posterior concentration; an EMA's current scalar does not supply that count. Conversely, a late zero immediately changes the EMA's weighting of all earlier observations. Neither behaviour establishes which estimate will keep the useful cue under a memory ceiling.
 
 That simple model also treats the success probability as stationary. An EMA deliberately fades old observations; an undiscounted posterior accumulates them. When a hidden task mode changes, a score can remain confident in a cue that belonged to the old mode. A fair comparison must therefore declare whether adaptation comes from a fixed decay, a change model or another reset rule, and count the observations each needs to recognise the change.
 
@@ -111,9 +111,9 @@ The value of a retention policy depends on what it keeps within the memory and c
 
 Storage cost changes the decision too. Ranking utility per byte can favour a small cue over a large history record, but a ratio-based greedy rule is only a heuristic when useful records interact or costs are indivisible. Two fragments might matter only together. And a probe that consumes another trial or model call spends part of the same budget whose allocation it is supposed to improve. A better estimate earns its place only when the decisions it supports repay that expense.
 
-A removal contrast depends on [assignment, alternatives and measurement](https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/causal-inference-primer/) for its causal interpretation. If a run without the cue also changes the task or gives the agent another source of the answer, the contrast has changed more than the retained record. A responsive score cannot disentangle those changes on its own.
+A removal contrast depends on [assignment, alternatives and measurement](https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/causal-inference-primer/) for its causal interpretation. If a run without the cue also changes the task or gives the agent another source of the answer, the contrast has changed more than the retained record. A responsive score cannot tell those changes apart on its own.
 
-Reckon's completed retention comparisons now connect the implemented policies to measured outcomes and their probe price. Comparing shaped credit with equal credit, or a moving average with a separately specified posterior-based retention rule, remains another experiment. Those comparisons would ask whether a better account of a record's usefulness and uncertainty changes what the agent keeps enough to repay the work of estimating it.
+Reckon's completed retention comparisons now connect the implemented policies to measured outcomes and their probe price. Two comparisons have not run yet: shaped credit against equal credit, and a moving average against a separately specified retention rule built on a posterior. They ask whether a better account of a record's usefulness and uncertainty changes what the agent keeps by enough to repay the work of estimating it.
 
 1. 
    

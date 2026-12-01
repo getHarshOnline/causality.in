@@ -80,4 +80,4 @@ Causality asks how a system can change its description and learn its own organis
 
 **Where should I begin?**
 
-For a small mathematical example, [follow a part from stock count to repair](https://causality.in/monad/descriptions-and-repair/): knowing it is available does not tell you whether it fits. To try an experiment, [give a classifier two different replay budgets](https://causality.in/reckon/compare-replay-budgets/) and compare how well it remembers its earlier tasks.
+For a small mathematical example, [follow a part from stock count to repair](https://causality.in/monad/what-a-summary-preserves/): knowing it is available does not tell you whether it fits. To try an experiment, [give a classifier two different replay budgets](https://causality.in/reckon/compare-replay-budgets/) and compare how well it remembers its earlier tasks.

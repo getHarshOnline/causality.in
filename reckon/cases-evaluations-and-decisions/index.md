@@ -20,9 +20,9 @@ In the design, the two teams name one version of the clue sequence and its expec
 
 ## Evaluate a specified comparison
 
-The experiment owner asks which memory rule works better on the delayed-cue task, with the task, inputs and budget specified. The evaluator reports what changed, the uncertainty, the cost and what another team needs to repeat the comparison.
+The experiment owner asks which memory rule works better on the early-clue task, with the task, inputs and budget specified. The evaluator reports what changed, the uncertainty, the cost and what another team needs to repeat the comparison.
 
-Use that result to judge the tested rule in that task. If the reward changes during a bandit task, test the rule on that task separately. If the evaluator changes between runs, account for that before comparing the numbers. The experiment owner decides whether to use the candidate.
+Use that result to judge the tested rule on that task. A different task, such as a bandit whose reward changes partway through, needs its own test of the rule. If the evaluator changes between runs, account for that before comparing the numbers. The experiment owner decides whether to use the candidate.
 
 <a id="keep-a-decision-already-made"></a>
 
@@ -32,7 +32,7 @@ If the owner accepts, rejects or defers the candidate, the record identifies the
 
 An ordinary evaluation can stand on its own. Promoting a learned change needs the case, comparison and owner's decision together, followed by the artifact owner's release checks and the caller's choice to use it. Applying a correction to today's work does not have to wait for that learning process.
 
-A correction from everyday work can supply a case: what information was available, what the agent did, what the person changed and what happened later. Permission to reuse those sources matters. The correction tells us what someone wanted; the later outcome helps test whether it worked. The same cases can inform comparisons of tools, skills, policies or a successor to [Counsel's local judge](https://rawthoughts.in/counsel/) (on RawThoughts).
+A correction from everyday work can supply a case: what information was available, what the agent did, what the person changed and what happened later. Permission to reuse those sources matters. The correction shows what someone wanted; the later outcome helps test whether it worked. The same cases can inform comparisons of tools, skills, policies or a successor to [Counsel's local judge](https://rawthoughts.in/counsel/) (on RawThoughts).
 
 The [developer manual](https://docs.causality.in/reckon/overview) covers the implemented lab.
 

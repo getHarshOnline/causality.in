@@ -44,13 +44,21 @@ External websites and services have their own terms. A reference is not an assur
 
 The publication is provided as information. We do not promise uninterrupted access or that every example will suit a particular purpose. To the extent permitted by applicable law, we make no warranty of fitness for your use and are not responsible for loss arising from reliance on the material or interruption of access. Nothing here excludes a responsibility or remedy that the law does not allow us to exclude.
 
+The four publication sites use a small browser cache to make repeat and offline reading more reliable. The [offline reading section of the privacy notice](https://causality.in/privacy/#offline-reading) explains what the browser saves, when it checks for an update and how to clear the saved copies.
+
 <a id="privacy-and-contact"></a>
 
 ## Privacy and contact
 
-The privacy notice explains the information handled by this publication’s website and reading tools. A new use requiring consent will ask for it; continued reading is not agreement to that use.
+The [privacy notice](https://causality.in/privacy/) explains the information handled by this publication’s website and reading tools. A new use requiring consent will ask for it; continued reading is not agreement to that use.
 
 For a correction, permission request or concern about these terms, write to <info@rtepl.co.in>. Please identify the page and the issue so we can respond.
+
+<a id="changes-to-these-terms"></a>
+
+## Changes to these terms
+
+RTEPL may update these terms from time to time.
 
 <a id="governing-law"></a>
 

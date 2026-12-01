@@ -6,7 +6,7 @@ Title: MUON
 
 # MUON
 
-A road closes just before a route request arrives. Can a small reasoning unit carry the notice into its answer? MUON studies how a unit uses earlier information and learns from experience. [Follow the route example](https://causality.in/muon/computation-state-and-learning/#local-computation-with-useful-temporal-state).
+A road closes just before a route request arrives. Can a small reasoning unit carry the notice into its answer? MUON studies how a unit uses earlier information and learns from experience. [Follow the route example](https://causality.in/muon/computation-state-and-learning/#how-an-earlier-notice-reaches-a-later-answer).
 
 <a id="a-building-block-that-can-keep-learning"></a>
 
@@ -75,21 +75,21 @@ The road notice can change the next route, help with a later request or reveal a
 
 **What exists today?**
 
-Today the repository holds the slot contract as a draft and a kernel that builds on MONAD. A conformance suite, then adapters for open-weight models, are in front, and no unit runs yet.
+Today the repository holds a draft of the slot contract, the interface every unit must honour, and a kernel that builds on MONAD. In front come a conformance suite, the tests that show a unit meets that contract, then adapters for open-weight models. No unit runs yet.
 
 **Is MUON an adapter around an existing model?**
 
-MUON starts with adapters for existing open-weight models. A smaller model designed for MUON later uses the same interface for inference, state, records, resources and lifecycle.
+MUON starts with adapters for existing open-weight models. Later, a smaller model designed for MUON uses the same interface for inference, state, records, resources and lifecycle.
 
 **How does MUON relate to Counsel and Pale?**
 
-MUON studies a learning unit for the scale of work where [Counsel](https://rawthoughts.in/counsel/) (on RawThoughts) supplies local judgments within [Pale’s](https://rawthoughts.in/pale/) (on RawThoughts) explicit organisation, and HENA studies how such units learn to organise collectively; [Causality’s About page](https://causality.in/about/) sets out how those directions connect.
+MUON studies a learning unit for the scale of work where [Counsel](https://rawthoughts.in/counsel/) (on RawThoughts) supplies local judgments within [Pale’s](https://rawthoughts.in/pale/) (on RawThoughts) explicit organisation. HENA studies how such units learn to organise collectively. [Causality’s About page](https://causality.in/about/) sets out how those directions connect.
 
 **Does the design require many small units to win?**
 
 No. The comparison includes many identical units, one stronger unit, a mixture and no swarm, with the full resource cost counted. A negative result can leave a useful unit interface and a stronger baseline.
 
-**Where should I start?**
+**Where should I start with MUON?**
 
 Start with the road notice. [Computation, state and learning](https://causality.in/muon/computation-state-and-learning/) follows it into the next route answer and lays out the comparison between different reasoning units. [Three tests for a reasoning unit](https://causality.in/collections/composition-and-learning/from-unit-to-swarm/three-tests-for-a-reasoning-unit/) then explains why meeting an interface, being adequate for a task and replacing another model are separate claims.
 
