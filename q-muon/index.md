@@ -56,26 +56,4 @@ A unit has to prepare an input, apply a circuit and measure an answer. All three
 
 - [The quantum local unit](https://causality.in/q-muon/the-quantum-local-unit/)
 
-<a id="questions-about-q-muon"></a>
-
-## Questions about Q-MUON
-
-**What exists today?**
-
-The repository holds the fork of MUON, a kernel that builds on MONAD and a paper with an abstract. It has no quantum code; the first problem in front is to mirror a fixed classical candidate from MUON.
-
-**Is Q-MUON meant to replace MUON?**
-
-Both paths are permanent. MUON develops the classical unit and owns the interface. Q-MUON carries that work into its own fork of MUON’s repository and adapts what runs behind the interface.
-
-**Where could quantum structure enter?**
-
-Candidate directions include a quantum feature map used by a kernel, a parameterised circuit that learns an output law, and quantum communication between units.
-
-**Does one interface imply one kind of state?**
-
-No. Quantum state, measurement and recovery depend on the backend and calibration. Each unit declares what it can restore or repeat, instead of inheriting a classical checkpoint promise.
-
-**How can I explore the design?**
-
-The [guide](https://causality.in/q-muon/the-quantum-local-unit/) follows a similarity calculation through the quantum unit and shows what a comparison with a classical unit has to measure. [The substrate comparison](https://causality.in/collections/composition-and-learning/quantum-comparison/) develops those alternatives.
+<section class="faq" itemscope="" itemtype="https://schema.org/FAQPage"><h2 id="questions-about-q-muon">Questions about Q-MUON</h2>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>What exists today?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>The repository holds the fork of MUON, a kernel that builds on MONAD and a paper with an abstract. It has no quantum code; the first problem in front is to mirror a fixed classical candidate from MUON.</p>&#10;</div></div>&#10;</details>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>Is Q-MUON meant to replace MUON?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>Both paths are permanent. MUON develops the classical unit and owns the interface. Q-MUON carries that work into its own fork of MUON’s repository and adapts what runs behind the interface.</p>&#10;</div></div>&#10;</details>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>Where could quantum structure enter?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>Candidate directions include a quantum feature map used by a kernel, a parameterised circuit that learns an output law, and quantum communication between units.</p>&#10;</div></div>&#10;</details>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>Does one interface imply one kind of state?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>No. Quantum state, measurement and recovery depend on the backend and calibration. Each unit declares what it can restore or repeat, instead of inheriting a classical checkpoint promise.</p>&#10;</div></div>&#10;</details>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>How can I explore the design?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>The <a href="https://causality.in/q-muon/the-quantum-local-unit/" data-gazette-link="content:causality-project-q-muon#link-4" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:q-muon-docs" data-gazette-destination-site="site:causality" data-gazette-destination-relationships="collection-member" data-gazette-destination-theme="theme:lattice">guide</a> follows a similarity calculation through the quantum unit and shows what a comparison with a classical unit has to measure. <a href="https://causality.in/collections/composition-and-learning/quantum-comparison/" data-gazette-link="content:causality-project-q-muon#link-5" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:q-muon-quantum-comparison" data-gazette-destination-site="site:causality" data-gazette-destination-theme="theme:lattice">The substrate comparison</a> develops those alternatives.</p>&#10;</div></div>&#10;</details>&#10;</section>

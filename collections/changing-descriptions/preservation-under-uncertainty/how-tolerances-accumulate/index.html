@@ -68,7 +68,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -430,7 +430,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-10-08"},"description":"Each replacement stays close to its predecessor. How far can the chain travel from the original?","headline":"How tolerances accumulate","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-approximate-is-not-equivalent","image":[{"@type":"ImageObject","caption":"The rolling comparison passes both replacements. The fixed comparison passes the first and rejects the second. At step zero there has been no replacement; both distances start at zero.\n","contentUrl":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/fixed-and-rolling-reference.svg","description":"The rolling comparison accepts both changes of 0.075, while the fixed-reference comparison rejects the final drift of 0.15 against tolerance 0.1."}],"inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/","@type":"CollectionPage","identifier":"collection:causality-preservation-under-uncertainty","name":"Preservation under uncertainty","url":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/"}],"keywords":["accumulated approximation","nontransitive tolerance","total-variation distance","fixed-reference comparison"],"mainEntityOfPage":{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/"},"name":"Changing descriptions","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/"},"name":"Preservation under uncertainty","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/"},"name":"How tolerances accumulate","position":3}],"numberOfItems":3}],"name":"How tolerances accumulate","relatedLink":["https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/"],"url":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/"},"name":"How tolerances accumulate","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"How tolerances accumulate\nEach replacement is close enough to the component it replaces. After several replacements, the result is no longer close enough to the component we started with. Nothing had to fail a local check. What travelled through the chain was permission to vary, not a guarantee that the whole chain stayed within the first allowance.\nChoose a positive tolerance \\varepsilon. Let three values be 0, 0.75\\varepsilon and 1.5\\varepsilon. The first two are within tolerance; so are the last two. The endpoints are not. If “close enough” is treated as an equivalence relation, grouping through the middle value merges a pair the original rule meant to distinguish. The calculation is small, but it changes what a sequence of individually acceptable edits can promise.\nFor Bernoulli laws, total-variation distance is the absolute difference between success probabilities. With tolerance 0.1, the same construction becomes:\nThe rolling comparison accepts both changes of 0.075, while the fixed-reference comparison rejects the final drift of 0.15 against tolerance 0.1.\nThe rolling comparison passes both replacements. The fixed comparison passes the first and rejects the second. At step zero there has been no replacement; both distances start at zero.\nThis is the ordinary difference between a distance threshold and a transitive relation, now expressed for observable probability laws rather than positions on a line.\nLocal acceptance does not settle accumulated drift\nImagine replacing one component repeatedly. Each candidate is accepted because it differs from its immediate predecessor by less than a tolerance. After enough replacements, the final component can be far from the initial reference. Comparing every candidate to that fixed reference would answer a different question, as would allocating a cumulative error budget and charging each change against it. Deliberately establishing a new reference is another legitimate policy, but it changes the comparison being promised. The error is to run the predecessor-only policy while claiming the guarantee of the fixed-reference policy.\nIf a distance obeys the triangle inequality and two steps have bounds \\delta_1 and \\delta_2, then\n\nd(P_0,P_2)\\leq d(P_0,P_1)+d(P_1,P_2)\\leq\\delta_1+\\delta_2.\n\nThe generic bound is the sum, not the larger allowance. Additional structure may improve it, but it has to be shown.\nThe loss the distance controls\nA representation can be close in one sense and poor in another. Two probability laws can be close under a declared measure while a chosen rare-event decision remains sensitive. Two models can agree on average accuracy while disagreeing on a protected task. A small reconstruction error need not mean that decisions made from the reconstruction lose little, and neither the error nor that loss measures what a repair costs.\nFor a concrete total-variation statement, take a loss \\ell with 0\\leq\\ell\\leq1. Then\n\n\\left|\\mathbb E_P[\\ell]-\\mathbb E_Q[\\ell]\\right|\\leq\\operatorname{TV}(P,Q).\n\nThis controls the change in expected loss across the declared observation laws. The loss range matters: multiplying the loss by a thousand multiplies the possible difference too.\nA common simulator lets one experiment supply observations for a decision rule designed for another. Its uniform error buys a bounded-loss transfer guarantee. That is another use of total variation, with its own condition: the simulator must work without knowing the hidden answer.\nExact classes and approximate neighbourhoods serve different jobs\nAn exact quotient groups states on which every question the description must answer agrees. That gives genuine classes, and each such answer is a function of the class. Approximate neighbourhoods instead carry tolerances and comparison procedures. Their overlap is not a licence to merge them into exact classes.\nMONAD keeps these branches separate. Its research question needs approximation, but adding approximation does not merely decorate the exact definitions with a small epsilon. It changes what can compose and what a downstream caller may conclude.\nA tolerance lets a system accept variation instead of demanding an exact copy. It stays useful only while the comparison is carried through each later change: the reference, the observation family and the cumulative allowance decide what is still promised. Approximation gains that flexibility by keeping the error visible, rather than by turning overlapping neighbourhoods into identities.\n","url":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-10-08"},"description":"Each replacement stays close to its predecessor. How far can the chain travel from the original?","headline":"How tolerances accumulate","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-approximate-is-not-equivalent","image":[{"@type":"ImageObject","caption":"The rolling comparison passes both replacements. The fixed comparison passes the first and rejects the second. At step zero there has been no replacement; both distances start at zero.\n","contentUrl":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/fixed-and-rolling-reference.svg","description":"The rolling comparison accepts both changes of 0.075, while the fixed-reference comparison rejects the final drift of 0.15 against tolerance 0.1."}],"inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/","@type":"CollectionPage","identifier":"collection:causality-preservation-under-uncertainty","name":"Preservation under uncertainty","url":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/"}],"keywords":["accumulated approximation","nontransitive tolerance","total-variation distance","fixed-reference comparison"],"mainEntityOfPage":{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/"},"name":"Changing descriptions","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/"},"name":"Preservation under uncertainty","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/"},"name":"How tolerances accumulate","position":3}],"numberOfItems":3}],"name":"How tolerances accumulate","relatedLink":["https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/"],"url":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/"},"name":"How tolerances accumulate","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.causality.in/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"How tolerances accumulate\nEach replacement is close enough to the component it replaces. After several replacements, the result is no longer close enough to the component we started with. Nothing had to fail a local check. What travelled through the chain was permission to vary, not a guarantee that the whole chain stayed within the first allowance.\nChoose a positive tolerance \\varepsilon. Let three values be 0, 0.75\\varepsilon and 1.5\\varepsilon. The first two are within tolerance; so are the last two. The endpoints are not. If “close enough” is treated as an equivalence relation, grouping through the middle value merges a pair the original rule meant to distinguish. The calculation is small, but it changes what a sequence of individually acceptable edits can promise.\nFor Bernoulli laws, total-variation distance is the absolute difference between success probabilities. With tolerance 0.1, the same construction becomes:\nThe rolling comparison accepts both changes of 0.075, while the fixed-reference comparison rejects the final drift of 0.15 against tolerance 0.1.\nThe rolling comparison passes both replacements. The fixed comparison passes the first and rejects the second. At step zero there has been no replacement; both distances start at zero.\nThis is the ordinary difference between a distance threshold and a transitive relation, now expressed for observable probability laws rather than positions on a line.\nLocal acceptance does not settle accumulated drift\nImagine replacing one component repeatedly. Each candidate is accepted because it differs from its immediate predecessor by less than a tolerance. After enough replacements, the final component can be far from the initial reference. Comparing every candidate to that fixed reference would answer a different question, as would allocating a cumulative error budget and charging each change against it. Deliberately establishing a new reference is another legitimate policy, but it changes the comparison being promised. The error is to run the predecessor-only policy while claiming the guarantee of the fixed-reference policy.\nIf a distance obeys the triangle inequality and two steps have bounds \\delta_1 and \\delta_2, then\n\nd(P_0,P_2)\\leq d(P_0,P_1)+d(P_1,P_2)\\leq\\delta_1+\\delta_2.\n\nThe generic bound is the sum, not the larger allowance. Additional structure may improve it, but it has to be shown.\nThe loss the distance controls\nA representation can be close in one sense and poor in another. Two probability laws can be close under a declared measure while a chosen rare-event decision remains sensitive. Two models can agree on average accuracy while disagreeing on a protected task. A small reconstruction error need not mean that decisions made from the reconstruction lose little, and neither the error nor that loss measures what a repair costs.\nFor a concrete total-variation statement, take a loss \\ell with 0\\leq\\ell\\leq1. Then\n\n\\left|\\mathbb E_P[\\ell]-\\mathbb E_Q[\\ell]\\right|\\leq\\operatorname{TV}(P,Q).\n\nThis controls the change in expected loss across the declared observation laws. The loss range matters: multiplying the loss by a thousand multiplies the possible difference too.\nA common simulator lets one experiment supply observations for a decision rule designed for another. Its uniform error buys a bounded-loss transfer guarantee. That is another use of total variation, with its own condition: the simulator must work without knowing the hidden answer.\nExact classes and approximate neighbourhoods serve different jobs\nAn exact quotient groups states on which every question the description must answer agrees. That gives genuine classes, and each such answer is a function of the class. Approximate neighbourhoods instead carry tolerances and comparison procedures. Their overlap is not a licence to merge them into exact classes.\nMONAD keeps these branches separate. Its research question needs approximation, but adding approximation does not merely decorate the exact definitions with a small epsilon. It changes what can compose and what a downstream caller may conclude.\nA tolerance lets a system accept variation instead of demanding an exact copy. It stays useful only while the comparison is carried through each later change: the reference, the observation family and the cumulative allowance decide what is still promised. Approximation gains that flexibility by keeping the error visible, rather than by turning overlapping neighbourhoods into identities.\n","url":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
   
 
   
@@ -528,7 +528,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
 
 
   
@@ -726,6 +726,27 @@
 >About</a><p class="frame__destination-description">How Causality connects changing descriptions, learning within a unit and learning among units, with experiments that test what helps.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.causality.in&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -767,7 +788,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -877,8 +898,189 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  <div class="reading-byline"><dt>By</dt> <dd>
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="cross-site"
+ data-relationship="crossing"
+
+ data-gazette-destination-site="site:getharsh"
+ data-gazette-destination-content="content:getharsh-about"
+
+
+ data-gazette-destination-theme="theme:chronicle"
+ 
+
+
+ rel="author"
+
+
+
+ aria-describedby=" crossing-description"
+>Harsh Joshi</a>
+</dd></div>
+  
+  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-10-08">8 October 2026</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>4</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=accumulated%20approximation" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>accumulated approximation</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=nontransitive%20tolerance" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>nontransitive tolerance</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=total-variation%20distance" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>total-variation distance</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=fixed-reference%20comparison" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>fixed-reference comparison</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1206,187 +1408,22 @@ d(P_0,P_2)\leq d(P_0,P_1)+d(P_1,P_2)\leq\delta_1+\delta_2.
   </span>
 </div>
 
-      
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
-      
+    </div>
+    <div class="reading-tail">
+    
 
 
 
 
+    
 
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="cross-site"
- data-relationship="crossing"
-
- data-gazette-destination-site="site:getharsh"
- data-gazette-destination-content="content:getharsh-about"
-
-
- data-gazette-destination-theme="theme:chronicle"
- 
-
-
- rel="author"
-
-
-
- aria-describedby=" crossing-description"
->Harsh Joshi</a>
-</dd></div>
-  
-  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-10-08">8 October 2026</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
-</dl>
-
-
-
-      
-
-
-      
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>4</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=accumulated%20approximation" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->accumulated approximation</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=nontransitive%20tolerance" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->nontransitive tolerance</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=total-variation%20distance" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->total-variation distance</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=fixed-reference%20comparison" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->fixed-reference comparison</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
+    
+    
+    
+    
+    </div>
+    </article>
+    
 
 
 
@@ -1411,8 +1448,8 @@ d(P_0,P_2)\leq d(P_0,P_1)+d(P_1,P_2)\leq\delta_1+\delta_2.
 
 <div class="reading-resources">
 
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="How tolerances accumulate" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="How tolerances accumulate" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
   <ul>
   
     <li class="reading-card card-surface">
@@ -1582,21 +1619,7 @@ d(P_0,P_2)\leq d(P_0,P_1)+d(P_1,P_2)\leq\delta_1+\delta_2.
 </div>
 
 
-      </aside>
-      
     </div>
-    
-
-
-
-
-    
-
-    
-    
-    
-    
-    </article>
     
     
     
@@ -1605,10 +1628,10 @@ d(P_0,P_2)\leq d(P_0,P_1)+d(P_1,P_2)\leq\delta_1+\delta_2.
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -1819,6 +1842,8 @@ d(P_0,P_2)\leq d(P_0,P_1)+d(P_1,P_2)\leq\delta_1+\delta_2.
         
           
             
+          
+        
           
         
           

@@ -68,7 +68,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -426,7 +426,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/muon/how-experience-changes-a-unit/#article","@type":"Article","about":[{"@id":"https://causality.in/muon/#entity","@type":"ResearchProject","description":"Research into how a small reasoning unit uses past observations, learns and works with other units.","http://purl.org/dc/terms/isPartOf":[{"@id":"https://causality.in/#entity"},{"@id":"https://causality.in/#brand"}],"http://purl.org/dc/terms/relation":{"@id":"https://github.com/getHarshOnline/MUON","@type":"SoftwareSourceCode","about":{"@id":"https://causality.in/muon/#entity"},"author":{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"},"citation":{"@id":"https://github.com/getHarshOnline/MUON/blob/main/CITATION.cff"},"codeRepository":"https://github.com/getHarshOnline/MUON","copyrightHolder":{"@id":"https://rawthoughts.in/#organization"},"license":{"@id":"https://github.com/getHarshOnline/MUON/blob/main/LICENSE"}},"identifier":"project:muon","name":"MUON","subjectOf":[{"@id":"https://causality.in/muon/","@type":"CollectionPage","identifier":"content:causality-project-muon","name":"MUON","url":"https://causality.in/muon/"},{"@id":"https://causality.in/muon/computation-state-and-learning/#article","identifier":"content:muon-docs","name":"Computation, state and learning","url":"https://causality.in/muon/computation-state-and-learning/"},{"@id":"https://causality.in/muon/mentions/","@type":"CollectionPage","identifier":"content:muon-mentions","name":"MUON mentions","url":"https://causality.in/muon/mentions/"},{"@id":"https://github.com/getHarshOnline/MUON/blob/main/paper/MUON.tex","@type":"ScholarlyArticle","about":{"@id":"https://causality.in/muon/#entity"},"name":"MUON: Micro-Unit Operating Network","url":"https://github.com/getHarshOnline/MUON/blob/main/paper/MUON.tex"},{"@id":"https://docs.causality.in/muon/overview","@type":"WebPage","name":"MUON","url":"https://docs.causality.in/muon/overview"}]}],"copyrightHolder":[{"@id":"https://rawthoughts.in/#organization"}],"creativeWorkStatus":"published","description":"Follow a road notice through an immediate answer, later recall, learning and a proposed change to the unit.","headline":"How experience can change a unit","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:muon-how-experience-changes-a-unit","inLanguage":"en","isPartOf":[{"@id":"https://causality.in/muon/","@type":"CollectionPage","identifier":"content:causality-project-muon","name":"MUON","url":"https://causality.in/muon/"}],"keywords":["MUON","surprise-driven learning","temporal updates","parameter learning","structural hypotheses"],"mainEntityOfPage":{"@id":"https://causality.in/muon/how-experience-changes-a-unit/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/muon/"},"name":"MUON","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/muon/how-experience-changes-a-unit/"},"name":"How experience can change a unit","position":2}],"numberOfItems":2}],"name":"How experience can change a unit","url":"https://causality.in/muon/how-experience-changes-a-unit/"},"name":"How experience can change a unit","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"How experience can change a unit\nAt noon a road notice should change the next route. At four the road might reopen. A useful unit has to use the first notice when it matters and stop relying on it once conditions change. MUON studies four ways a proposed unit might respond, from updating its current state to trying a different structure.\nRemembering a closure is different from learning a rule\nAsk for the same route with and without the noon notice. If the route changes when it should, the earlier observation has affected this answer. Sending the question to a different expert helps only if that expert’s computation can use the notice. The unit guide compares two ways the notice could reach the calculation.\nStoring the observation solves another part of the problem: making it available later. It still needs to be retrieved at the right time and used well. Keeping a closure after the road reopens could make the answer worse. The useful question is what retaining it contributes to later work, including the cost of keeping and retrieving it.\nLearning across episodes changes how the unit behaves on future tasks. Repeated errors might be a reason to update its parameters so it handles similar notices differently later. If the unit’s structure cannot connect a notice to the affected route, changing parameters may not be enough, and a different structure becomes a candidate to test.\nChange\tWhat changes\tHow to tell whether it helps\t\nTemporal update\tThe state used for the current computation\tCheck whether an earlier cue changes the later answer appropriately\t\nRetention choice\tWhich observations remain available\tCompare later performance and storage or retrieval cost\t\nParameter learning\tLearned behaviour across episodes\tCheck lasting improvement and effects on existing capabilities\t\nStructural hypothesis\tThe unit’s proposed sparse organisation\tCompare the candidate with the existing structure on the failure it should address\t\nUse a separate comparison for each change. Saving the noon notice can help an afternoon request even if the model’s parameters stay the same. To test learning, try new cases after the update and check whether the unit still handles the ones it already got right.\nSurprise can direct attention without explaining the cause\nAn observation that differs from a prediction may deserve attention. The disagreement could come from noise, changed conditions, too few resources or a poor representation. Its size alone cannot distinguish those causes.\nMUON gives surprise three possible jobs: adjust a learning rate, contribute to a retention score, or put forward a structural hypothesis, a different structure to be tested on its own. Learning rates and scores would have finite limits. The store would choose what to retain, and a proposed structure would not replace the current one until it had been tested.\nMUON’s two candidate surprise signals, a gradient and a distributional divergence, need interpretation before they can do any of this. A gradient describes how an error score changes when a component’s representation changes; its magnitude is one possible measure of sensitivity. A distributional divergence measures a difference between probability distributions, such as predicted activity with and without earlier context. The two measures answer different questions and can have very different numerical scales. Adding their raw values could let the larger-numbered one dominate for no useful reason.\nThe design therefore calls for calibrating each signal to a finite value on a common scale between zero and one. The calibration must specify its reference data, weights and limits, including what happens outside the conditions used to set it. Otherwise a signal that had only changed its numerical scale could look as if it had become more important.\nThe surprise inquiry develops these mechanisms and their limits. Computation, state and learning places them within the broader unit design; the developer manual explains the interface that would let a surrounding system use such a unit.\n","url":"https://causality.in/muon/how-experience-changes-a-unit/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/muon/how-experience-changes-a-unit/#article","@type":"Article","about":[{"@id":"https://causality.in/muon/#entity","@type":"ResearchProject","description":"Research into how a small reasoning unit uses past observations, learns and works with other units.","http://purl.org/dc/terms/isPartOf":[{"@id":"https://causality.in/#entity"},{"@id":"https://causality.in/#brand"}],"http://purl.org/dc/terms/relation":{"@id":"https://github.com/getHarshOnline/MUON","@type":"SoftwareSourceCode","about":{"@id":"https://causality.in/muon/#entity"},"author":{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"},"citation":{"@id":"https://github.com/getHarshOnline/MUON/blob/main/CITATION.cff"},"codeRepository":"https://github.com/getHarshOnline/MUON","copyrightHolder":{"@id":"https://rawthoughts.in/#organization"},"license":{"@id":"https://github.com/getHarshOnline/MUON/blob/main/LICENSE"}},"identifier":"project:muon","name":"MUON","subjectOf":[{"@id":"https://causality.in/muon/","@type":"CollectionPage","identifier":"content:causality-project-muon","name":"MUON","url":"https://causality.in/muon/"},{"@id":"https://causality.in/muon/computation-state-and-learning/#article","identifier":"content:muon-docs","name":"Computation, state and learning","url":"https://causality.in/muon/computation-state-and-learning/"},{"@id":"https://causality.in/muon/mentions/","@type":"CollectionPage","identifier":"content:muon-mentions","name":"MUON mentions","url":"https://causality.in/muon/mentions/"},{"@id":"https://github.com/getHarshOnline/MUON/blob/main/paper/MUON.tex","@type":"ScholarlyArticle","about":{"@id":"https://causality.in/muon/#entity"},"name":"MUON: Micro-Unit Operating Network","url":"https://github.com/getHarshOnline/MUON/blob/main/paper/MUON.tex"},{"@id":"https://docs.causality.in/muon/overview","@type":"WebPage","name":"MUON","url":"https://docs.causality.in/muon/overview"}]}],"copyrightHolder":[{"@id":"https://rawthoughts.in/#organization"}],"creativeWorkStatus":"published","description":"Follow a road notice through an immediate answer, later recall, learning and a proposed change to the unit.","headline":"How experience can change a unit","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:muon-how-experience-changes-a-unit","inLanguage":"en","isPartOf":[{"@id":"https://causality.in/muon/","@type":"CollectionPage","identifier":"content:causality-project-muon","name":"MUON","url":"https://causality.in/muon/"}],"keywords":["MUON","surprise-driven learning","temporal updates","parameter learning","structural hypotheses"],"mainEntityOfPage":{"@id":"https://causality.in/muon/how-experience-changes-a-unit/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/muon/"},"name":"MUON","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/muon/how-experience-changes-a-unit/"},"name":"How experience can change a unit","position":2}],"numberOfItems":2}],"name":"How experience can change a unit","url":"https://causality.in/muon/how-experience-changes-a-unit/"},"name":"How experience can change a unit","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.causality.in/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"How experience can change a unit\nAt noon a road notice should change the next route. At four the road might reopen. A useful unit has to use the first notice when it matters and stop relying on it once conditions change. MUON studies four ways a proposed unit might respond, from updating its current state to trying a different structure.\nRemembering a closure is different from learning a rule\nAsk for the same route with and without the noon notice. If the route changes when it should, the earlier observation has affected this answer. Sending the question to a different expert helps only if that expert’s computation can use the notice. The unit guide compares two ways the notice could reach the calculation.\nStoring the observation solves another part of the problem: making it available later. It still needs to be retrieved at the right time and used well. Keeping a closure after the road reopens could make the answer worse. The useful question is what retaining it contributes to later work, including the cost of keeping and retrieving it.\nLearning across episodes changes how the unit behaves on future tasks. Repeated errors might be a reason to update its parameters so it handles similar notices differently later. If the unit’s structure cannot connect a notice to the affected route, changing parameters may not be enough, and a different structure becomes a candidate to test.\nChange\tWhat changes\tHow to tell whether it helps\t\nTemporal update\tThe state used for the current computation\tCheck whether an earlier cue changes the later answer appropriately\t\nRetention choice\tWhich observations remain available\tCompare later performance and storage or retrieval cost\t\nParameter learning\tLearned behaviour across episodes\tCheck lasting improvement and effects on existing capabilities\t\nStructural hypothesis\tThe unit’s proposed sparse organisation\tCompare the candidate with the existing structure on the failure it should address\t\nUse a separate comparison for each change. Saving the noon notice can help an afternoon request even if the model’s parameters stay the same. To test learning, try new cases after the update and check whether the unit still handles the ones it already got right.\nSurprise can direct attention without explaining the cause\nAn observation that differs from a prediction may deserve attention. The disagreement could come from noise, changed conditions, too few resources or a poor representation. Its size alone cannot distinguish those causes.\nMUON gives surprise three possible jobs: adjust a learning rate, contribute to a retention score, or put forward a structural hypothesis, a different structure to be tested on its own. Learning rates and scores would have finite limits. The store would choose what to retain, and a proposed structure would not replace the current one until it had been tested.\nMUON’s two candidate surprise signals, a gradient and a distributional divergence, need interpretation before they can do any of this. A gradient describes how an error score changes when a component’s representation changes; its magnitude is one possible measure of sensitivity. A distributional divergence measures a difference between probability distributions, such as predicted activity with and without earlier context. The two measures answer different questions and can have very different numerical scales. Adding their raw values could let the larger-numbered one dominate for no useful reason.\nThe design therefore calls for calibrating each signal to a finite value on a common scale between zero and one. The calibration must specify its reference data, weights and limits, including what happens outside the conditions used to set it. Otherwise a signal that had only changed its numerical scale could look as if it had become more important.\nThe surprise inquiry develops these mechanisms and their limits. Computation, state and learning places them within the broader unit design; the developer manual explains the interface that would let a surrounding system use such a unit.\n","url":"https://causality.in/muon/how-experience-changes-a-unit/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
   
 
   
@@ -524,7 +524,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
 
 
   
@@ -722,6 +722,27 @@
 >About</a><p class="frame__destination-description">How Causality connects changing descriptions, learning within a unit and learning among units, with experiments that test what helps.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.causality.in&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -763,7 +784,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -840,8 +861,215 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  
+  <div class="reading-subject"><dt>About</dt> <dd><ul><li><a href="https:&#x2F;&#x2F;causality.in&#x2F;muon&#x2F;" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-project-muon"
+ data-gazette-destination-relationships="collection"
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>MUON</a></li></ul></dd></div>
+  
+  
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=MUON" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>MUON</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=surprise-driven%20learning" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>surprise-driven learning</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=temporal%20updates" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>temporal updates</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=parameter%20learning" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>parameter learning</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=structural%20hypotheses" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>structural hypotheses</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1130,213 +1358,22 @@
   </span>
 </div>
 
-      
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
-      
+    </div>
+    <div class="reading-tail">
+    
 
 
 
 
+    
 
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  
-  <div class="reading-subject"><dt>About</dt> <dd><ul><li><a href="https:&#x2F;&#x2F;causality.in&#x2F;muon&#x2F;" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-project-muon"
- data-gazette-destination-relationships="collection"
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->MUON</a></li></ul></dd></div>
-  
-  
-</dl>
-
-
-
-      
-
-
-      
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=MUON" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->MUON</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=surprise-driven%20learning" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->surprise-driven learning</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=temporal%20updates" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->temporal updates</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=parameter%20learning" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->parameter learning</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=structural%20hypotheses" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->structural hypotheses</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
+    
+    
+    
+    
+    </div>
+    </article>
+    
 
 
 
@@ -1361,8 +1398,8 @@
 
 <div class="reading-resources">
 
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="How experience can change a unit" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="How experience can change a unit" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
   <ul>
   
     <li class="reading-card card-surface">
@@ -1532,21 +1569,7 @@
 </div>
 
 
-      </aside>
-      
     </div>
-    
-
-
-
-
-    
-
-    
-    
-    
-    
-    </article>
     
     
     
@@ -1555,10 +1578,10 @@
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -1760,6 +1783,8 @@
         
           
             
+          
+        
           
         
           

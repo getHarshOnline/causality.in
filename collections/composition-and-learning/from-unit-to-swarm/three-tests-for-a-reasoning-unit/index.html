@@ -68,7 +68,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -430,7 +430,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/three-tests-for-a-reasoning-unit/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-10-28"},"description":"A replacement model returns a valid reply but fails the caller\u0027s task; the shared boundary gives three different things to investigate.","headline":"Three tests for a reasoning unit","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:muon-a-shared-interface-is-not-an-equal-model","image":[{"@type":"ImageObject","caption":"Requirements, capabilities, estimated demand, capacity and availability remain distinct; the reservation is the step that allocates resources. Checkpoint, restore and shutdown contribute records alongside inference.\n","contentUrl":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/three-tests-for-a-reasoning-unit/unit-slot-and-dataflow.svg","description":"The MUON slot compares caller requirements and filler capabilities, estimates demand, reserves a lease or refuses, then records inference and lifecycle events in a host-owned store."}],"inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/","@type":"CollectionPage","identifier":"journey:causality-from-unit-to-swarm","name":"From unit to swarm","url":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/"}],"keywords":["reasoning-unit contracts","task adequacy","model substitution","swarm cost accounting","four-arm comparison"],"mainEntityOfPage":{"@id":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/three-tests-for-a-reasoning-unit/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/composition-and-learning/"},"name":"Composition and learning","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/"},"name":"From unit to swarm","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/three-tests-for-a-reasoning-unit/"},"name":"Three tests for a reasoning unit","position":3}],"numberOfItems":3}],"name":"Three tests for a reasoning unit","relatedLink":["https://causality.in/collections/composition-and-learning/from-unit-to-swarm/emergence-needs-a-comparison/","https://causality.in/collections/composition-and-learning/quantum-comparison/"],"url":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/three-tests-for-a-reasoning-unit/"},"name":"Three tests for a reasoning unit","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"Three tests for a reasoning unit\nReplace the model behind an interface and the caller still receives a valid reply. On a harder task, the answer fails; under load, the successful answer arrives too late. What did the shared interface let us preserve? It made the replacement possible, but a valid reply is only part of what the caller needs. The new model also has to do the task within the available time and resources.\nMUON starts with a unit slot, the fixed place a model fills. The slot covers how it answers requests, what state it declares, the ordered records it writes, how it uses resources and how it is started, checkpointed, restored and shut down. Behind that boundary, its longer-term micro-transformer design asks how temporal processing, routed computation and distributed records could form a small reasoning unit. The interface lets those internals change without making their differences disappear.\nThe native unit is intended to be a local building block of an intelligence, not only a wrapper around a larger model. Its smallness makes organisation among units necessary: useful computation, experience and specialisation must combine through HENA rather than be assumed to exist inside every part. The contract is meant to let units work together while each unit\u0027s architecture develops.\nThe state a unit carries from earlier inputs can contribute in two quite different ways. A unit holds several routed computations, its experts. The state can choose which expert runs, or it can carry information into the prediction itself. When a cue arrives well before the request that needs it, those two paths need separate tests: knowing which computation to select is not the same as preserving the cue that computation needs. A direct path from that state to the output, compared with a control in which the state only routes, would expose the distinction; MUON\u0027s guide follows that comparison through a road notice. Whether several dependent transformations share one routing choice is another design decision, separate from the question of whether the final unit fits its caller.\nOne request through MUON\u0027s unit slot\nThe slot as drafted makes a request inspectable before the model runs. The caller declares its requirements: input shape, streaming, deadline, state and replay needs. A capability report identifies the exact model, tokenizer and backend and describes what the filler supports. Its estimate of this request\u0027s demand is then compared with fixed capacity and current availability. Those are five different things: what the caller needs, what the filler can do, what this request is expected to use, how much capacity there is in total and how much of it is free right now.\nOnly an atomic reservation gives the request a live allocation. Two callers may both see enough free capacity; admitting both on that observation alone would overspend it. A lease binds the allocation and its lifetime. Expiry or a failed reservation leads to a typed refusal, rather than an inference that silently consumes another caller\u0027s budget.\nAfter admission, inference produces an output and may change the declared state. Ordered records connect input, output and resource events within an episode, step and sequence. A checkpoint saves the state according to its opaque, summary or typed descriptor, and restoring it must give back what that descriptor promised. Shutdown also belongs to the lifecycle and leaves a final record. A stock filler has to implement this dataflow before its benchmark result counts as a MUON-slot result; MUON\u0027s page says how far that work has come.\nThe MUON slot compares caller requirements and filler capabilities, estimates demand, reserves a lease or refuses, then records inference and lifecycle events in a host-owned store.\nRequirements, capabilities, estimated demand, capacity and availability remain distinct; the reservation is the step that allocates resources. Checkpoint, restore and shutdown contribute records alongside inference.\nHow a record is written and where it is kept are separate too. A host can keep its own units\u0027 records, written so that they mean the same thing everywhere, without calling a separate research evaluator. That permits different local memory designs to be compared through a common record boundary, rather than requiring every unit to surrender its history to one central service.\nThree claims, three questions\nConformance asks whether the component honours the contract. Does it really stream when it says it does? Does its checkpoint restore the declared state? Does it refuse work it cannot reserve resources for, rather than silently truncating it?\nTask adequacy asks whether it meets a floor for a particular workload. Correct message shape does not answer that question. Nor does an accurate model identifier.\nSubstitution asks whether one component can replace another in a named context, under specified observations, tasks and tolerances. Two units might both exceed an accuracy floor but differ so much in latency or error distribution that only one fits a caller\u0027s needs. Opacity hides internals; it does not hide capability or erase differences.\nCount the work around the model\nConsider a hypothetical workload with a total compute allowance of 100 units. Ten small agents use six units each. Their router uses fifteen, memory and verification use ten, and failed attempts consume another fifteen. That uses the full hundred. Reporting only the sixty units spent inside agents makes the swarm look cheaper by excluding forty units of its own work. The same accounting has to apply to the single stronger model, which also needs orchestration and verification. Count rejected proposals in both systems.\nWork in the hypothetical composition\tCompute units\t\nTen units, six each\t60\t\nRouting\t15\t\nMemory and verification\t10\t\nFailed attempts\t15\t\nWhole answer\t100\t\nThe intended experiment has four arms: many identical units, one stronger unit, a mixture of units and a no-swarm control. Compare them on the same tasks, with the same capability floor and resource ceilings. Compute, latency, energy and communication may still move in different directions; keeping those costs visible would show what one arrangement saves and what it spends in exchange.\nA losing thesis can leave a useful architecture\nIf the many-small-unit arm loses after coordination is charged, the strongest admissible filler can still serve the slot. The interface remains useful even if the swarm thesis fails, because its contract lets the experiment change implementations without rewriting success criteria to protect a preferred result. Stock models would come first, as the working controls; a proposed micro-transformer unit would have to earn its place after them. Conversely, a swarm victory on one task would establish a reason to use that composition there, not a universal replacement for larger models.\nThe same discipline applies to a quantum counterpart. Keeping the outer contract lets the quantum unit and its classical counterpart be compared at the same boundary; whether they behave alike, or the quantum one does better, is what the comparison has to show. An interface is the beginning of a fair test, not its conclusion.\n","url":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/three-tests-for-a-reasoning-unit/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/three-tests-for-a-reasoning-unit/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-10-28"},"description":"A replacement model returns a valid reply but fails the caller\u0027s task; the shared boundary gives three different things to investigate.","headline":"Three tests for a reasoning unit","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:muon-a-shared-interface-is-not-an-equal-model","image":[{"@type":"ImageObject","caption":"Requirements, capabilities, estimated demand, capacity and availability remain distinct; the reservation is the step that allocates resources. Checkpoint, restore and shutdown contribute records alongside inference.\n","contentUrl":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/three-tests-for-a-reasoning-unit/unit-slot-and-dataflow.svg","description":"The MUON slot compares caller requirements and filler capabilities, estimates demand, reserves a lease or refuses, then records inference and lifecycle events in a host-owned store."}],"inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/","@type":"CollectionPage","identifier":"journey:causality-from-unit-to-swarm","name":"From unit to swarm","url":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/"}],"keywords":["reasoning-unit contracts","task adequacy","model substitution","swarm cost accounting","four-arm comparison"],"mainEntityOfPage":{"@id":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/three-tests-for-a-reasoning-unit/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/composition-and-learning/"},"name":"Composition and learning","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/"},"name":"From unit to swarm","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/three-tests-for-a-reasoning-unit/"},"name":"Three tests for a reasoning unit","position":3}],"numberOfItems":3}],"name":"Three tests for a reasoning unit","relatedLink":["https://causality.in/collections/composition-and-learning/from-unit-to-swarm/emergence-needs-a-comparison/","https://causality.in/collections/composition-and-learning/quantum-comparison/"],"url":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/three-tests-for-a-reasoning-unit/"},"name":"Three tests for a reasoning unit","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.causality.in/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"Three tests for a reasoning unit\nReplace the model behind an interface and the caller still receives a valid reply. On a harder task, the answer fails; under load, the successful answer arrives too late. What did the shared interface let us preserve? It made the replacement possible, but a valid reply is only part of what the caller needs. The new model also has to do the task within the available time and resources.\nMUON starts with a unit slot, the fixed place a model fills. The slot covers how it answers requests, what state it declares, the ordered records it writes, how it uses resources and how it is started, checkpointed, restored and shut down. Behind that boundary, its longer-term micro-transformer design asks how temporal processing, routed computation and distributed records could form a small reasoning unit. The interface lets those internals change without making their differences disappear.\nThe native unit is intended to be a local building block of an intelligence, not only a wrapper around a larger model. Its smallness makes organisation among units necessary: useful computation, experience and specialisation must combine through HENA rather than be assumed to exist inside every part. The contract is meant to let units work together while each unit\u0027s architecture develops.\nThe state a unit carries from earlier inputs can contribute in two quite different ways. A unit holds several routed computations, its experts. The state can choose which expert runs, or it can carry information into the prediction itself. When a cue arrives well before the request that needs it, those two paths need separate tests: knowing which computation to select is not the same as preserving the cue that computation needs. A direct path from that state to the output, compared with a control in which the state only routes, would expose the distinction; MUON\u0027s guide follows that comparison through a road notice. Whether several dependent transformations share one routing choice is another design decision, separate from the question of whether the final unit fits its caller.\nOne request through MUON\u0027s unit slot\nThe slot as drafted makes a request inspectable before the model runs. The caller declares its requirements: input shape, streaming, deadline, state and replay needs. A capability report identifies the exact model, tokenizer and backend and describes what the filler supports. Its estimate of this request\u0027s demand is then compared with fixed capacity and current availability. Those are five different things: what the caller needs, what the filler can do, what this request is expected to use, how much capacity there is in total and how much of it is free right now.\nOnly an atomic reservation gives the request a live allocation. Two callers may both see enough free capacity; admitting both on that observation alone would overspend it. A lease binds the allocation and its lifetime. Expiry or a failed reservation leads to a typed refusal, rather than an inference that silently consumes another caller\u0027s budget.\nAfter admission, inference produces an output and may change the declared state. Ordered records connect input, output and resource events within an episode, step and sequence. A checkpoint saves the state according to its opaque, summary or typed descriptor, and restoring it must give back what that descriptor promised. Shutdown also belongs to the lifecycle and leaves a final record. A stock filler has to implement this dataflow before its benchmark result counts as a MUON-slot result; MUON\u0027s page says how far that work has come.\nThe MUON slot compares caller requirements and filler capabilities, estimates demand, reserves a lease or refuses, then records inference and lifecycle events in a host-owned store.\nRequirements, capabilities, estimated demand, capacity and availability remain distinct; the reservation is the step that allocates resources. Checkpoint, restore and shutdown contribute records alongside inference.\nHow a record is written and where it is kept are separate too. A host can keep its own units\u0027 records, written so that they mean the same thing everywhere, without calling a separate research evaluator. That permits different local memory designs to be compared through a common record boundary, rather than requiring every unit to surrender its history to one central service.\nThree claims, three questions\nConformance asks whether the component honours the contract. Does it really stream when it says it does? Does its checkpoint restore the declared state? Does it refuse work it cannot reserve resources for, rather than silently truncating it?\nTask adequacy asks whether it meets a floor for a particular workload. Correct message shape does not answer that question. Nor does an accurate model identifier.\nSubstitution asks whether one component can replace another in a named context, under specified observations, tasks and tolerances. Two units might both exceed an accuracy floor but differ so much in latency or error distribution that only one fits a caller\u0027s needs. Opacity hides internals; it does not hide capability or erase differences.\nCount the work around the model\nConsider a hypothetical workload with a total compute allowance of 100 units. Ten small agents use six units each. Their router uses fifteen, memory and verification use ten, and failed attempts consume another fifteen. That uses the full hundred. Reporting only the sixty units spent inside agents makes the swarm look cheaper by excluding forty units of its own work. The same accounting has to apply to the single stronger model, which also needs orchestration and verification. Count rejected proposals in both systems.\nWork in the hypothetical composition\tCompute units\t\nTen units, six each\t60\t\nRouting\t15\t\nMemory and verification\t10\t\nFailed attempts\t15\t\nWhole answer\t100\t\nThe intended experiment has four arms: many identical units, one stronger unit, a mixture of units and a no-swarm control. Compare them on the same tasks, with the same capability floor and resource ceilings. Compute, latency, energy and communication may still move in different directions; keeping those costs visible would show what one arrangement saves and what it spends in exchange.\nA losing thesis can leave a useful architecture\nIf the many-small-unit arm loses after coordination is charged, the strongest admissible filler can still serve the slot. The interface remains useful even if the swarm thesis fails, because its contract lets the experiment change implementations without rewriting success criteria to protect a preferred result. Stock models would come first, as the working controls; a proposed micro-transformer unit would have to earn its place after them. Conversely, a swarm victory on one task would establish a reason to use that composition there, not a universal replacement for larger models.\nThe same discipline applies to a quantum counterpart. Keeping the outer contract lets the quantum unit and its classical counterpart be compared at the same boundary; whether they behave alike, or the quantum one does better, is what the comparison has to show. An interface is the beginning of a fair test, not its conclusion.\n","url":"https://causality.in/collections/composition-and-learning/from-unit-to-swarm/three-tests-for-a-reasoning-unit/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
   
 
   
@@ -528,7 +528,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
 
 
   
@@ -726,6 +726,27 @@
 >About</a><p class="frame__destination-description">How Causality connects changing descriptions, learning within a unit and learning among units, with experiments that test what helps.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.causality.in&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -767,7 +788,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -877,8 +898,217 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  <div class="reading-byline"><dt>By</dt> <dd>
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="cross-site"
+ data-relationship="crossing"
+
+ data-gazette-destination-site="site:getharsh"
+ data-gazette-destination-content="content:getharsh-about"
+
+
+ data-gazette-destination-theme="theme:chronicle"
+ 
+
+
+ rel="author"
+
+
+
+ aria-describedby=" crossing-description"
+>Harsh Joshi</a>
+</dd></div>
+  
+  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-10-28">28 October 2026</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=reasoning-unit%20contracts" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>reasoning-unit contracts</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=task%20adequacy" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>task adequacy</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=model%20substitution" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>model substitution</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=swarm%20cost%20accounting" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>swarm cost accounting</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=four-arm%20comparison" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>four-arm comparison</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1271,215 +1501,22 @@
   </span>
 </div>
 
-      
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
-      
+    </div>
+    <div class="reading-tail">
+    
 
 
 
 
+    
 
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="cross-site"
- data-relationship="crossing"
-
- data-gazette-destination-site="site:getharsh"
- data-gazette-destination-content="content:getharsh-about"
-
-
- data-gazette-destination-theme="theme:chronicle"
- 
-
-
- rel="author"
-
-
-
- aria-describedby=" crossing-description"
->Harsh Joshi</a>
-</dd></div>
-  
-  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-10-28">28 October 2026</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
-</dl>
-
-
-
-      
-
-
-      
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=reasoning-unit%20contracts" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->reasoning-unit contracts</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=task%20adequacy" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->task adequacy</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=model%20substitution" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->model substitution</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=swarm%20cost%20accounting" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->swarm cost accounting</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=four-arm%20comparison" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->four-arm comparison</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
+    
+    
+    
+    
+    </div>
+    </article>
+    
 
 
 
@@ -1507,8 +1544,8 @@
 
 <div class="reading-resources">
 
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="Three tests for a reasoning unit" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="Three tests for a reasoning unit" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
   <ul>
   
     <li class="reading-card card-surface">
@@ -1678,21 +1715,7 @@
 </div>
 
 
-      </aside>
-      
     </div>
-    
-
-
-
-
-    
-
-    
-    
-    
-    
-    </article>
     
     
     
@@ -1701,10 +1724,10 @@
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -1915,6 +1938,8 @@
         
           
             
+          
+        
           
         
           

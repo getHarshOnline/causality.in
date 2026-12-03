@@ -68,7 +68,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -436,7 +436,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-10-01"},"description":"Rotating three bits makes another feature visible and spends part of the observer\u0027s remaining investigation.","headline":"What can you distinguish with one more move?","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-budgeted-questions","image":[{"@type":"ImageObject","caption":"Read the tree from left to right. The first column uses no rotation and reveals a; one rotation reveals b, and a second reveals c. The edge label is the newly read bit. The resulting two, four and eight classes divide the same eight states.\n","contentUrl":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/observation-tree.svg","description":"Successive reads reveal a, then b, then c, dividing the same eight states into two, four and eight classes; each question mark denotes an unread coordinate."}],"inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/","@type":"CollectionPage","identifier":"journey:causality-from-summary-to-repair","name":"From summary to repair","url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/"}],"keywords":["observation budgets","three-bit rotation","residual budget","accessible distinctions","observation protocols"],"mainEntityOfPage":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/"},"name":"Changing descriptions","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/"},"name":"From summary to repair","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/"},"name":"What can you distinguish with one more move?","position":3}],"numberOfItems":3}],"name":"What can you distinguish with one more move?","relatedLink":["https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/","https://causality.in/blog/future-without-retrocausation/"],"url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/"},"name":"What can you distinguish with one more move?","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"What can you distinguish with one more move?\nWhat does looking again add? An object may reveal nothing new from the same position, but one allowed move can bring another feature into view. Two states indistinguishable at a glance can separate during a short investigation. The observer\u0027s resources now belong inside the description of what it can know: the next view costs something, and paying for it changes which views remain possible.\nConsider three bits (a,b,c). The observer can read only the first position. It can also rotate the state to (b,c,a), paying one unit per rotation. Reading is free in this toy model, and doing nothing is allowed.\nWith each affordable rotation, another coordinate becomes observable:\nSuccessive reads reveal a, then b, then c, dividing the same eight states into two, four and eight classes; each question mark denotes an unread coordinate.\nRead the tree from left to right. The first column uses no rotation and reveals a; one rotation reveals b, and a second reveals c. The edge label is the newly read bit. The resulting two, four and eight classes divide the same eight states.\nThe state space did not grow. The accessible question family grew. At budget one, states 000 and 001 remain indistinguishable even though their third bits differ. After one rotation, the third bit sits one more paid move away.\nSpending the budget changes what remains possible\nSuppose two states agree on every observation reachable with budget two. After one rotation they must still agree on every observation reachable with the remaining budget one. Any such observation can be prefixed with the rotation to form a question already covered by the original budget.\nWrite x\\sim_B y when all observations affordable with budget B agree. If an action u costs k\\leq B, then the residual-budget law is\n\nx\\sim_B y\\quad\\Longrightarrow\\quad u(x)\\sim_{B-k}u(y).\n\nA separating continuation of cost at most B-k would, when prefixed by u, separate the original states within budget B. That contradicts the premise. Reusing the full original budget after the move would smuggle in an extra resource allocation.\nThe example assumes deterministic total actions, state-independent non-negative costs and a declared set of observations. If an action sometimes fails, costs depend on the state or measurements disturb it, those features have to enter the model.\nAccessibility is different from retention\nThe observer might have access to the full three-bit state but currently lack the budget to inspect it. The bits are hidden from that observer\u0027s present protocol, not erased. Alternatively, a store might have retained only a and discarded b and c. Rotating that one-bit summary does not recreate the original state.\nAn archive or a fresh measurement could make the missing bits available. Its storage, access permission, transfer and latency are part of the repair. The distinction between “I have not looked” and “I no longer have it” is as important for a retrieval system as it is for this finite model.\nMore resources do not necessarily mean one scalar\nThree-bit rotation uses one simple cost. Real investigations may be limited by memory, compute, bandwidth, trials and elapsed time. A procedure using less memory but more communication is not automatically cheaper. A larger allowance can bring another query within reach, but only if its source remains accessible.\nA useful comparison first names which resources can substitute for one another, which are hard ceilings and which measurements actually require them. Otherwise an observer that seems to tell more states apart may only be counting its costs in another unit.\nThe broader MONAD question asks how descriptions remain adequate as their admissible questions change. This example makes one part tractable: future questions can be indexed by a finite cost, and spending that cost changes the remaining comparison. The observer\u0027s representation is now tied to a protocol with an allowance to spend, where before a single glance stood for the whole investigation. Choosing among those reads introduces repair cost: an affordable first question may leave an expensive distinction unresolved.\n","url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-10-01"},"description":"Rotating three bits makes another feature visible and spends part of the observer\u0027s remaining investigation.","headline":"What can you distinguish with one more move?","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-budgeted-questions","image":[{"@type":"ImageObject","caption":"Read the tree from left to right. The first column uses no rotation and reveals a; one rotation reveals b, and a second reveals c. The edge label is the newly read bit. The resulting two, four and eight classes divide the same eight states.\n","contentUrl":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/observation-tree.svg","description":"Successive reads reveal a, then b, then c, dividing the same eight states into two, four and eight classes; each question mark denotes an unread coordinate."}],"inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/","@type":"CollectionPage","identifier":"journey:causality-from-summary-to-repair","name":"From summary to repair","url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/"}],"keywords":["observation budgets","three-bit rotation","residual budget","accessible distinctions","observation protocols"],"mainEntityOfPage":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/"},"name":"Changing descriptions","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/"},"name":"From summary to repair","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/"},"name":"What can you distinguish with one more move?","position":3}],"numberOfItems":3}],"name":"What can you distinguish with one more move?","relatedLink":["https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/","https://causality.in/blog/future-without-retrocausation/"],"url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/"},"name":"What can you distinguish with one more move?","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.causality.in/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"What can you distinguish with one more move?\nWhat does looking again add? An object may reveal nothing new from the same position, but one allowed move can bring another feature into view. Two states indistinguishable at a glance can separate during a short investigation. The observer\u0027s resources now belong inside the description of what it can know: the next view costs something, and paying for it changes which views remain possible.\nConsider three bits (a,b,c). The observer can read only the first position. It can also rotate the state to (b,c,a), paying one unit per rotation. Reading is free in this toy model, and doing nothing is allowed.\nWith each affordable rotation, another coordinate becomes observable:\nSuccessive reads reveal a, then b, then c, dividing the same eight states into two, four and eight classes; each question mark denotes an unread coordinate.\nRead the tree from left to right. The first column uses no rotation and reveals a; one rotation reveals b, and a second reveals c. The edge label is the newly read bit. The resulting two, four and eight classes divide the same eight states.\nThe state space did not grow. The accessible question family grew. At budget one, states 000 and 001 remain indistinguishable even though their third bits differ. After one rotation, the third bit sits one more paid move away.\nSpending the budget changes what remains possible\nSuppose two states agree on every observation reachable with budget two. After one rotation they must still agree on every observation reachable with the remaining budget one. Any such observation can be prefixed with the rotation to form a question already covered by the original budget.\nWrite x\\sim_B y when all observations affordable with budget B agree. If an action u costs k\\leq B, then the residual-budget law is\n\nx\\sim_B y\\quad\\Longrightarrow\\quad u(x)\\sim_{B-k}u(y).\n\nA separating continuation of cost at most B-k would, when prefixed by u, separate the original states within budget B. That contradicts the premise. Reusing the full original budget after the move would smuggle in an extra resource allocation.\nThe example assumes deterministic total actions, state-independent non-negative costs and a declared set of observations. If an action sometimes fails, costs depend on the state or measurements disturb it, those features have to enter the model.\nAccessibility is different from retention\nThe observer might have access to the full three-bit state but currently lack the budget to inspect it. The bits are hidden from that observer\u0027s present protocol, not erased. Alternatively, a store might have retained only a and discarded b and c. Rotating that one-bit summary does not recreate the original state.\nAn archive or a fresh measurement could make the missing bits available. Its storage, access permission, transfer and latency are part of the repair. The distinction between “I have not looked” and “I no longer have it” is as important for a retrieval system as it is for this finite model.\nMore resources do not necessarily mean one scalar\nThree-bit rotation uses one simple cost. Real investigations may be limited by memory, compute, bandwidth, trials and elapsed time. A procedure using less memory but more communication is not automatically cheaper. A larger allowance can bring another query within reach, but only if its source remains accessible.\nA useful comparison first names which resources can substitute for one another, which are hard ceilings and which measurements actually require them. Otherwise an observer that seems to tell more states apart may only be counting its costs in another unit.\nThe broader MONAD question asks how descriptions remain adequate as their admissible questions change. This example makes one part tractable: future questions can be indexed by a finite cost, and spending that cost changes the remaining comparison. The observer\u0027s representation is now tied to a protocol with an allowance to spend, where before a single glance stood for the whole investigation. Choosing among those reads introduces repair cost: an affordable first question may leave an expensive distinction unresolved.\n","url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
   
 
   
@@ -534,7 +534,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
 
 
   
@@ -732,6 +732,27 @@
 >About</a><p class="frame__destination-description">How Causality connects changing descriptions, learning within a unit and learning among units, with experiments that test what helps.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.causality.in&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -773,7 +794,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -883,8 +904,217 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  <div class="reading-byline"><dt>By</dt> <dd>
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="cross-site"
+ data-relationship="crossing"
+
+ data-gazette-destination-site="site:getharsh"
+ data-gazette-destination-content="content:getharsh-about"
+
+
+ data-gazette-destination-theme="theme:chronicle"
+ 
+
+
+ rel="author"
+
+
+
+ aria-describedby=" crossing-description"
+>Harsh Joshi</a>
+</dd></div>
+  
+  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-10-01">1 October 2026</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=observation%20budgets" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>observation budgets</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=three-bit%20rotation" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>three-bit rotation</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=residual%20budget" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>residual budget</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=accessible%20distinctions" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>accessible distinctions</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=observation%20protocols" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>observation protocols</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1234,215 +1464,47 @@ x\sim_B y\quad\Longrightarrow\quad u(x)\sim_{B-k}u(y).
   </span>
 </div>
 
+    </div>
+    <div class="reading-tail">
+    
+
+
+
+
+    
+
+    
+    
+    
+    
       
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
+    
+    <aside class="reading-apparatus">
       
-
-
-
-
-
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="cross-site"
- data-relationship="crossing"
-
- data-gazette-destination-site="site:getharsh"
- data-gazette-destination-content="content:getharsh-about"
-
-
- data-gazette-destination-theme="theme:chronicle"
- 
-
-
- rel="author"
-
-
-
- aria-describedby=" crossing-description"
->Harsh Joshi</a>
-</dd></div>
-  
-  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-10-01">1 October 2026</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
-</dl>
-
-
-
       
-
-
+      <details class="reading-notes" id="article-notes">
+        <summary>Notes</summary>
+        <div class="reading-notes__body"><h2 id="gazette-notes-the-residual-budget-argument">The residual-budget argument</h2>
+<p>Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math> be a finite state space. Each admitted action <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math> is a total deterministic map <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>a</mi></msub><mo>:</mo><mi>X</mi><mo>→</mo><mi>X</mi></mrow><annotation encoding="application/x-tex">T_a:X\to X</annotation></semantics></math> with a state-independent cost <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c(a)\geq0</annotation></semantics></math>. A word <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi></mrow><annotation encoding="application/x-tex">w</annotation></semantics></math> is a finite sequence of actions, <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>w</mi></msub></mrow><annotation encoding="application/x-tex">T_w</annotation></semantics></math> applies them in sequence, and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo stretchy="false">(</mo><mi>w</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">c(w)</annotation></semantics></math> is the sum of their costs. Include the empty word, with identity action and zero cost. Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">P</annotation></semantics></math> be the set of observations the observer may make, its probes.</p>
+<p>For a budget <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\geq0</annotation></semantics></math>, define</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>x</mi><msub><mo>∼</mo><mi>b</mi></msub><mi>y</mi><mspace width="1em"/><mo>⟺</mo><mspace width="1em"/><mi>p</mi><mo stretchy="false">(</mo><msub><mi>T</mi><mi>w</mi></msub><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mi>p</mi><mo stretchy="false">(</mo><msub><mi>T</mi><mi>w</mi></msub><mi>y</mi><mo stretchy="false">)</mo><mtext> for every </mtext><mi>p</mi><mo>∈</mo><mi>P</mi><mtext> and </mtext><mi>w</mi><mtext> with </mtext><mi>c</mi><mo stretchy="false">(</mo><mi>w</mi><mo stretchy="false">)</mo><mo>≤</mo><mi>b</mi><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">x\sim_b y\quad\Longleftrightarrow\quad p(T_wx)=p(T_wy)\text{ for every }p\in P\text{ and }w\text{ with }c(w)\leq b.</annotation></semantics></math></p>
+<p>This is an equivalence relation: it is agreement on a family of functions. If <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>b</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo>≤</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">b&#x27;\leq b</annotation></semantics></math>, then <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><msub><mo>∼</mo><mi>b</mi></msub><mi>y</mi></mrow><annotation encoding="application/x-tex">x\sim_b y</annotation></semantics></math> implies <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><msub><mo>∼</mo><msup><mi>b</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup></msub><mi>y</mi></mrow><annotation encoding="application/x-tex">x\sim_{b&#x27;}y</annotation></semantics></math>, because every word admitted by the smaller budget is also admitted by the larger one.</p>
+<p>Now apply an action <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math> with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo><mo>≤</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">c(a)\leq b</annotation></semantics></math>. Any word <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi></mrow><annotation encoding="application/x-tex">w</annotation></semantics></math> affordable afterwards has <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo stretchy="false">(</mo><mi>w</mi><mo stretchy="false">)</mo><mo>≤</mo><mi>b</mi><mo>−</mo><mi>c</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">c(w)\leq b-c(a)</annotation></semantics></math>. Applying <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math> first and then <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi></mrow><annotation encoding="application/x-tex">w</annotation></semantics></math> costs at most <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math>, so the original equivalence gives</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>p</mi><mo stretchy="false">(</mo><msub><mi>T</mi><mi>w</mi></msub><mo stretchy="false">(</mo><msub><mi>T</mi><mi>a</mi></msub><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo>=</mo><mi>p</mi><mo stretchy="false">(</mo><msub><mi>T</mi><mi>w</mi></msub><mo stretchy="false">(</mo><msub><mi>T</mi><mi>a</mi></msub><mi>y</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">p(T_w(T_ax))=p(T_w(T_ay)).</annotation></semantics></math></p>
+<p>Thus <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>a</mi></msub><mi>x</mi><msub><mo>∼</mo><mrow><mi>b</mi><mo>−</mo><mi>c</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo></mrow></msub><msub><mi>T</mi><mi>a</mi></msub><mi>y</mi></mrow><annotation encoding="application/x-tex">T_ax\sim_{b-c(a)}T_ay</annotation></semantics></math>. If <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>b</mi></msub></mrow><annotation encoding="application/x-tex">q_b</annotation></semantics></math> maps a state to its equivalence class, this defines a well-defined map between two different quotients:</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>T</mi><mo>ˉ</mo></mover><mrow><mi>a</mi><mo separator="true">,</mo><mi>b</mi></mrow></msub><mo stretchy="false">(</mo><mo stretchy="false">[</mo><mi>x</mi><msub><mo stretchy="false">]</mo><mi>b</mi></msub><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">[</mo><msub><mi>T</mi><mi>a</mi></msub><mi>x</mi><msub><mo stretchy="false">]</mo><mrow><mi>b</mi><mo>−</mo><mi>c</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo></mrow></msub><mo separator="true">,</mo><mspace width="2em"/><msub><mi>q</mi><mrow><mi>b</mi><mo>−</mo><mi>c</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo></mrow></msub><mo>∘</mo><msub><mi>T</mi><mi>a</mi></msub><mo>=</mo><msub><mover accent="true"><mi>T</mi><mo>ˉ</mo></mover><mrow><mi>a</mi><mo separator="true">,</mo><mi>b</mi></mrow></msub><mo>∘</mo><msub><mi>q</mi><mi>b</mi></msub><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\bar T_{a,b}([x]_b)=[T_ax]_{b-c(a)},\qquad q_{b-c(a)}\circ T_a=\bar T_{a,b}\circ q_b.</annotation></semantics></math></p>
+<p>The change of quotient is essential. In the rotation example, <code>000</code> and <code>001</code> agree at budget one: both expose <code>a=0</code> and <code>b=0</code>. Rotate them to <code>000</code> and <code>010</code>. At a fresh budget one, the states differ because the next rotation exposes the original third bit. At the correct remaining budget zero, both still expose zero. Keeping budget one on the right side would grant a second paid rotation.</p>
+<p>State-dependent costs require a model that carries the remaining resource state. Partial actions also require an explicit account of admission and failure. The proof above uses totality and a common cost bound to ensure that the same prefixed word is available in both states; it cannot simply discard those hypotheses.</p>
+</div>
+      </details>
       
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=observation%20budgets" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->observation budgets</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=three-bit%20rotation" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->three-bit rotation</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=residual%20budget" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->residual budget</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=accessible%20distinctions" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->accessible distinctions</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=observation%20protocols" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->observation protocols</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
+    </aside>
+    
+    
+    
+    </div>
+    </article>
+    
 
 
 
@@ -1470,8 +1532,8 @@ x\sim_B y\quad\Longrightarrow\quad u(x)\sim_{B-k}u(y).
 
 <div class="reading-resources">
 
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="What can you distinguish with one more move?" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="What can you distinguish with one more move?" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
   <ul>
   
     <li class="reading-card card-surface">
@@ -1577,46 +1639,7 @@ x\sim_B y\quad\Longrightarrow\quad u(x)\sim_{B-k}u(y).
 </div>
 
 
-      </aside>
-      
     </div>
-    
-
-
-
-
-    
-
-    
-    
-    
-    
-      
-    
-    <aside class="reading-apparatus">
-      
-      
-      <details class="reading-notes" id="article-notes">
-        <summary>Notes</summary>
-        <div class="reading-notes__body"><h2 id="gazette-notes-the-residual-budget-argument">The residual-budget argument</h2>
-<p>Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math> be a finite state space. Each admitted action <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math> is a total deterministic map <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>a</mi></msub><mo>:</mo><mi>X</mi><mo>→</mo><mi>X</mi></mrow><annotation encoding="application/x-tex">T_a:X\to X</annotation></semantics></math> with a state-independent cost <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c(a)\geq0</annotation></semantics></math>. A word <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi></mrow><annotation encoding="application/x-tex">w</annotation></semantics></math> is a finite sequence of actions, <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>w</mi></msub></mrow><annotation encoding="application/x-tex">T_w</annotation></semantics></math> applies them in sequence, and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo stretchy="false">(</mo><mi>w</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">c(w)</annotation></semantics></math> is the sum of their costs. Include the empty word, with identity action and zero cost. Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">P</annotation></semantics></math> be the set of observations the observer may make, its probes.</p>
-<p>For a budget <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\geq0</annotation></semantics></math>, define</p>
-<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>x</mi><msub><mo>∼</mo><mi>b</mi></msub><mi>y</mi><mspace width="1em"/><mo>⟺</mo><mspace width="1em"/><mi>p</mi><mo stretchy="false">(</mo><msub><mi>T</mi><mi>w</mi></msub><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mi>p</mi><mo stretchy="false">(</mo><msub><mi>T</mi><mi>w</mi></msub><mi>y</mi><mo stretchy="false">)</mo><mtext> for every </mtext><mi>p</mi><mo>∈</mo><mi>P</mi><mtext> and </mtext><mi>w</mi><mtext> with </mtext><mi>c</mi><mo stretchy="false">(</mo><mi>w</mi><mo stretchy="false">)</mo><mo>≤</mo><mi>b</mi><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">x\sim_b y\quad\Longleftrightarrow\quad p(T_wx)=p(T_wy)\text{ for every }p\in P\text{ and }w\text{ with }c(w)\leq b.</annotation></semantics></math></p>
-<p>This is an equivalence relation: it is agreement on a family of functions. If <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>b</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo>≤</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">b&#x27;\leq b</annotation></semantics></math>, then <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><msub><mo>∼</mo><mi>b</mi></msub><mi>y</mi></mrow><annotation encoding="application/x-tex">x\sim_b y</annotation></semantics></math> implies <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><msub><mo>∼</mo><msup><mi>b</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup></msub><mi>y</mi></mrow><annotation encoding="application/x-tex">x\sim_{b&#x27;}y</annotation></semantics></math>, because every word admitted by the smaller budget is also admitted by the larger one.</p>
-<p>Now apply an action <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math> with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo><mo>≤</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">c(a)\leq b</annotation></semantics></math>. Any word <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi></mrow><annotation encoding="application/x-tex">w</annotation></semantics></math> affordable afterwards has <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo stretchy="false">(</mo><mi>w</mi><mo stretchy="false">)</mo><mo>≤</mo><mi>b</mi><mo>−</mo><mi>c</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">c(w)\leq b-c(a)</annotation></semantics></math>. Applying <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math> first and then <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi></mrow><annotation encoding="application/x-tex">w</annotation></semantics></math> costs at most <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math>, so the original equivalence gives</p>
-<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>p</mi><mo stretchy="false">(</mo><msub><mi>T</mi><mi>w</mi></msub><mo stretchy="false">(</mo><msub><mi>T</mi><mi>a</mi></msub><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo>=</mo><mi>p</mi><mo stretchy="false">(</mo><msub><mi>T</mi><mi>w</mi></msub><mo stretchy="false">(</mo><msub><mi>T</mi><mi>a</mi></msub><mi>y</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">p(T_w(T_ax))=p(T_w(T_ay)).</annotation></semantics></math></p>
-<p>Thus <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>a</mi></msub><mi>x</mi><msub><mo>∼</mo><mrow><mi>b</mi><mo>−</mo><mi>c</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo></mrow></msub><msub><mi>T</mi><mi>a</mi></msub><mi>y</mi></mrow><annotation encoding="application/x-tex">T_ax\sim_{b-c(a)}T_ay</annotation></semantics></math>. If <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>b</mi></msub></mrow><annotation encoding="application/x-tex">q_b</annotation></semantics></math> maps a state to its equivalence class, this defines a well-defined map between two different quotients:</p>
-<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>T</mi><mo>ˉ</mo></mover><mrow><mi>a</mi><mo separator="true">,</mo><mi>b</mi></mrow></msub><mo stretchy="false">(</mo><mo stretchy="false">[</mo><mi>x</mi><msub><mo stretchy="false">]</mo><mi>b</mi></msub><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">[</mo><msub><mi>T</mi><mi>a</mi></msub><mi>x</mi><msub><mo stretchy="false">]</mo><mrow><mi>b</mi><mo>−</mo><mi>c</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo></mrow></msub><mo separator="true">,</mo><mspace width="2em"/><msub><mi>q</mi><mrow><mi>b</mi><mo>−</mo><mi>c</mi><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo></mrow></msub><mo>∘</mo><msub><mi>T</mi><mi>a</mi></msub><mo>=</mo><msub><mover accent="true"><mi>T</mi><mo>ˉ</mo></mover><mrow><mi>a</mi><mo separator="true">,</mo><mi>b</mi></mrow></msub><mo>∘</mo><msub><mi>q</mi><mi>b</mi></msub><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\bar T_{a,b}([x]_b)=[T_ax]_{b-c(a)},\qquad q_{b-c(a)}\circ T_a=\bar T_{a,b}\circ q_b.</annotation></semantics></math></p>
-<p>The change of quotient is essential. In the rotation example, <code>000</code> and <code>001</code> agree at budget one: both expose <code>a=0</code> and <code>b=0</code>. Rotate them to <code>000</code> and <code>010</code>. At a fresh budget one, the states differ because the next rotation exposes the original third bit. At the correct remaining budget zero, both still expose zero. Keeping budget one on the right side would grant a second paid rotation.</p>
-<p>State-dependent costs require a model that carries the remaining resource state. Partial actions also require an explicit account of admission and failure. The proof above uses totality and a common cost bound to ensure that the same prefixed word is available in both states; it cannot simply discard those hypotheses.</p>
-</div>
-      </details>
-      
-    </aside>
-    
-    
-    
-    </article>
     
     
     
@@ -1625,10 +1648,10 @@ x\sim_B y\quad\Longrightarrow\quad u(x)\sim_{B-k}u(y).
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -1842,6 +1865,8 @@ x\sim_B y\quad\Longrightarrow\quad u(x)\sim_{B-k}u(y).
         
           
             
+          
+        
           
         
           

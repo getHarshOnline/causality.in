@@ -68,7 +68,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -426,7 +426,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-10-01"},"description":"Yesterday\u0027s summary answered every question we asked. A new question reveals the distinction it chose not to keep.","headline":"Compression is a promise about questions","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-compression-is-a-promise","inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/","@type":"CollectionPage","identifier":"journey:causality-from-summary-to-repair","name":"From summary to repair","url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/"}],"keywords":["sufficient summaries","question factorisation","information loss","supplement alphabet","future query families"],"mainEntityOfPage":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/"},"name":"Changing descriptions","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/"},"name":"From summary to repair","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/"},"name":"Compression is a promise about questions","position":3}],"numberOfItems":3}],"name":"Compression is a promise about questions","relatedLink":["https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/","https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/","https://causality.in/monad/what-a-summary-preserves/"],"url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/"},"name":"Compression is a promise about questions","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"Compression is a promise about questions\nYesterday\u0027s summary answered every question we asked of it. Today we need one more answer, and the summary gives two different situations the same name. It has not necessarily become inaccurate. Its earlier success concealed a choice about which differences were worth keeping. Can we locate that choice precisely enough to know what the new question needs?\nTake four states, represented by two bits. Suppose the only question is whether the first bit is one. The summary q(a,b)=a answers it perfectly:\nOriginal state\tSummary q\tFirst-bit answer\tSecond-bit answer\t\n00\t0\t0\t0\t\n01\t0\t0\t1\t\n10\t1\t1\t0\t\n11\t1\t1\t1\t\nIt keeps two classes, \\{00,01\\} and \\{10,11\\}, instead of four states. Nothing relevant to the first question has been lost. The final column shows exactly what the summary cannot recover.\nNow ask whether the second bit is one. The old summary cannot answer. Both 00 and 01 became 0, but their answers differ. There is no function of that single retained bit which returns both answers correctly. More computation, a more persuasive explanation and a larger language model cannot repair this exact ambiguity from the same input alone.\nThe question family defines the summary\nWrite a question as a function f on the original states. It can be answered from a summary q when some function g satisfies\n\nf=g\\circ q.\n\nFor a surjective summary, this is equivalent to f being constant on every group of states that q merged. Necessity follows because equal summaries give g the same input. For sufficiency, choose any representative of a summary class and return its answer; constancy makes the choice irrelevant. This is the small proof behind the promise.\nThe second bit existed before anybody asked about it. Making it relevant changed the question family, not the state space. A richer language capable of representing previously unavailable objects would pose a further problem; the two-bit example isolates the simpler change so that its consequence can be calculated exactly.\nAn agent\u0027s notes have the same vulnerability. They can be excellent for the task that produced them and inadequate for a new task. Understanding which answers they preserve lets the agent recognise that inadequacy before it turns an ambiguous record into a confident response. The missing distinction points towards what another read or measurement would need to supply.\nA publication gives this a practical form. A listing can keep an article\u0027s title, description and address while leaving out its argument. That is enough to choose something to read. It is not enough to check a proof: two revisions can keep the same listing while one changes the crucial step. Gazette keeps the authored article as the source and derives the listing from it, so the reader can follow the address to the reasoning. The short description serves discovery; the retained article makes a deeper question answerable. If only the listing survived, no amount of searching those three fields would recover the missing step.\nRepair needs an information source\nSeveral repairs are possible, and they have different costs. Retaining the original two bits preserves both answers directly; a supplement containing the second bit restores just the missing distinction. Measuring the original object again can supply that bit if the object still exists and the measurement is permitted. Without one of these sources, declining to answer keeps an unresolved question apart from a guess presented as reconstruction.\nIn this example, preserving the ability to answer both coordinate questions requires distinguishing all four states. A binary supplement with two values suffices because each old summary class contains two states. This is a finite alphabet count, not a coding theorem about an arbitrary stream, and it assumes the supplement\u0027s encoder had access to the original state.\nThe question sits near established mathematics of abstraction. Cousot and Cousot\u0027s abstract interpretation studies computation through abstractions; matching a changing-question account against it exactly would show which existing constructions carry over and where new work begins.\nAn exact supplement and a noisy observation make different promises. A report can be informative while leaving both original states possible. Repeated measurements may reduce a decision\u0027s error, but improving the chance of being right is not the same as restoring the answer in every state.\nThe future cannot be unrestricted for free\nIf every possible question separating every pair of states must remain answerable, a sufficient summary cannot merge any two states. Perfect future safety then removes nontrivial compression. A useful system must choose a restricted family, tolerate an explicit approximation, retain a repair source or accept that some later questions will remain unanswered.\nThe two-bit construction gives the changing-description problem a small but useful starting point: a summary\u0027s failure can be identified as a particular unanswered question, and a repair can be specified by the distinction it must restore. With budgeted continuations, the future family also depends on what the observer can afford to do next. The summary and the remaining access together determine which promise can still be kept.\n","url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-10-01"},"description":"Yesterday\u0027s summary answered every question we asked. A new question reveals the distinction it chose not to keep.","headline":"Compression is a promise about questions","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-compression-is-a-promise","inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/","@type":"CollectionPage","identifier":"journey:causality-from-summary-to-repair","name":"From summary to repair","url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/"}],"keywords":["sufficient summaries","question factorisation","information loss","supplement alphabet","future query families"],"mainEntityOfPage":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/"},"name":"Changing descriptions","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/"},"name":"From summary to repair","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/"},"name":"Compression is a promise about questions","position":3}],"numberOfItems":3}],"name":"Compression is a promise about questions","relatedLink":["https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/","https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/","https://causality.in/monad/what-a-summary-preserves/"],"url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/"},"name":"Compression is a promise about questions","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.causality.in/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"Compression is a promise about questions\nYesterday\u0027s summary answered every question we asked of it. Today we need one more answer, and the summary gives two different situations the same name. It has not necessarily become inaccurate. Its earlier success concealed a choice about which differences were worth keeping. Can we locate that choice precisely enough to know what the new question needs?\nTake four states, represented by two bits. Suppose the only question is whether the first bit is one. The summary q(a,b)=a answers it perfectly:\nOriginal state\tSummary q\tFirst-bit answer\tSecond-bit answer\t\n00\t0\t0\t0\t\n01\t0\t0\t1\t\n10\t1\t1\t0\t\n11\t1\t1\t1\t\nIt keeps two classes, \\{00,01\\} and \\{10,11\\}, instead of four states. Nothing relevant to the first question has been lost. The final column shows exactly what the summary cannot recover.\nNow ask whether the second bit is one. The old summary cannot answer. Both 00 and 01 became 0, but their answers differ. There is no function of that single retained bit which returns both answers correctly. More computation, a more persuasive explanation and a larger language model cannot repair this exact ambiguity from the same input alone.\nThe question family defines the summary\nWrite a question as a function f on the original states. It can be answered from a summary q when some function g satisfies\n\nf=g\\circ q.\n\nFor a surjective summary, this is equivalent to f being constant on every group of states that q merged. Necessity follows because equal summaries give g the same input. For sufficiency, choose any representative of a summary class and return its answer; constancy makes the choice irrelevant. This is the small proof behind the promise.\nThe second bit existed before anybody asked about it. Making it relevant changed the question family, not the state space. A richer language capable of representing previously unavailable objects would pose a further problem; the two-bit example isolates the simpler change so that its consequence can be calculated exactly.\nAn agent\u0027s notes have the same vulnerability. They can be excellent for the task that produced them and inadequate for a new task. Understanding which answers they preserve lets the agent recognise that inadequacy before it turns an ambiguous record into a confident response. The missing distinction points towards what another read or measurement would need to supply.\nA publication gives this a practical form. A listing can keep an article\u0027s title, description and address while leaving out its argument. That is enough to choose something to read. It is not enough to check a proof: two revisions can keep the same listing while one changes the crucial step. Gazette keeps the authored article as the source and derives the listing from it, so the reader can follow the address to the reasoning. The short description serves discovery; the retained article makes a deeper question answerable. If only the listing survived, no amount of searching those three fields would recover the missing step.\nRepair needs an information source\nSeveral repairs are possible, and they have different costs. Retaining the original two bits preserves both answers directly; a supplement containing the second bit restores just the missing distinction. Measuring the original object again can supply that bit if the object still exists and the measurement is permitted. Without one of these sources, declining to answer keeps an unresolved question apart from a guess presented as reconstruction.\nIn this example, preserving the ability to answer both coordinate questions requires distinguishing all four states. A binary supplement with two values suffices because each old summary class contains two states. This is a finite alphabet count, not a coding theorem about an arbitrary stream, and it assumes the supplement\u0027s encoder had access to the original state.\nThe question sits near established mathematics of abstraction. Cousot and Cousot\u0027s abstract interpretation studies computation through abstractions; matching a changing-question account against it exactly would show which existing constructions carry over and where new work begins.\nAn exact supplement and a noisy observation make different promises. A report can be informative while leaving both original states possible. Repeated measurements may reduce a decision\u0027s error, but improving the chance of being right is not the same as restoring the answer in every state.\nThe future cannot be unrestricted for free\nIf every possible question separating every pair of states must remain answerable, a sufficient summary cannot merge any two states. Perfect future safety then removes nontrivial compression. A useful system must choose a restricted family, tolerate an explicit approximation, retain a repair source or accept that some later questions will remain unanswered.\nThe two-bit construction gives the changing-description problem a small but useful starting point: a summary\u0027s failure can be identified as a particular unanswered question, and a repair can be specified by the distinction it must restore. With budgeted continuations, the future family also depends on what the observer can afford to do next. The summary and the remaining access together determine which promise can still be kept.\n","url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
   
 
   
@@ -524,7 +524,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
 
 
   
@@ -722,6 +722,27 @@
 >About</a><p class="frame__destination-description">How Causality connects changing descriptions, learning within a unit and learning among units, with experiments that test what helps.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.causality.in&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -763,7 +784,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -873,8 +894,217 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  <div class="reading-byline"><dt>By</dt> <dd>
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="cross-site"
+ data-relationship="crossing"
+
+ data-gazette-destination-site="site:getharsh"
+ data-gazette-destination-content="content:getharsh-about"
+
+
+ data-gazette-destination-theme="theme:chronicle"
+ 
+
+
+ rel="author"
+
+
+
+ aria-describedby=" crossing-description"
+>Harsh Joshi</a>
+</dd></div>
+  
+  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-10-01">1 October 2026</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=sufficient%20summaries" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>sufficient summaries</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=question%20factorisation" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>question factorisation</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=information%20loss" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>information loss</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=supplement%20alphabet" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>supplement alphabet</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=future%20query%20families" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>future query families</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1198,215 +1428,88 @@ f=g\circ q.
   </span>
 </div>
 
+    </div>
+    <div class="reading-tail">
+    
+
+
+
+
+    
+
+    
+    
+    
+    
       
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
+    
+    <aside class="reading-apparatus">
       
-
-
-
-
-
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="cross-site"
- data-relationship="crossing"
-
- data-gazette-destination-site="site:getharsh"
- data-gazette-destination-content="content:getharsh-about"
-
-
- data-gazette-destination-theme="theme:chronicle"
- 
-
-
- rel="author"
-
-
-
- aria-describedby=" crossing-description"
->Harsh Joshi</a>
-</dd></div>
-  
-  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-10-01">1 October 2026</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
-</dl>
-
-
-
       
-
-
+      <details class="reading-notes" id="article-notes">
+        <summary>Notes</summary>
+        <div class="reading-notes__body"><h2 id="gazette-notes-the-missing-distinctions-inside-a-summary-class">The missing distinctions inside a summary class</h2>
+<p>The essay's factorisation criterion identifies which answers survive a summary. For a family of questions, the relevant distinction is their joint answer signature, not necessarily the complete original state.</p>
+<p>For a finite family of questions <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi></mrow><annotation encoding="application/x-tex">F</annotation></semantics></math>, collect their answers into one signature:</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>s</mi><mi>F</mi></msub><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><msub><mo stretchy="false">)</mo><mrow><mi>f</mi><mo>∈</mo><mi>F</mi></mrow></msub><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">s_F(x)=(f(x))_{f\in F}.</annotation></semantics></math></p>
+<p>The coarsest sufficient summary identifies exactly the states with the same signature. A summary sufficient for <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi></mrow><annotation encoding="application/x-tex">F</annotation></semantics></math> must distinguish different signatures, but it need not distinguish states on which every question in <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi></mrow><annotation encoding="application/x-tex">F</annotation></semantics></math> agrees. Enlarging <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi></mrow><annotation encoding="application/x-tex">F</annotation></semantics></math> can split these classes without changing <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math>.</p>
+<h3 id="gazette-notes-one-record-two-possible-exchanges">One record, two possible exchanges</h3>
+<p>Imagine two requests, A and B, sent at times 0 and 1, followed by replies X and Y at times 2 and 3. The replies' contents do not identify their requests.</p>
+<div data-gazette-table>
+<table>
+<thead>
+<tr>
+<th>Retained event times</th>
+<th>History <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">h_1</annotation></semantics></math></th>
+<th>History <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">h_2</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A at 0; B at 1; X at 2; Y at 3</td>
+<td>X answers A; Y answers B</td>
+<td>X answers B; Y answers A</td>
+</tr>
+<tr>
+<td>Did X answer A?</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The timestamp-only record is identical in both histories, while the answer to the relation question differs.</p>
+<p>Write the retained record as <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">q(h)</annotation></semantics></math> and the answer to that question as <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">f(h)</annotation></semantics></math>. Here</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>q</mi><mo stretchy="false">(</mo><msub><mi>h</mi><mn>1</mn></msub><mo stretchy="false">)</mo><mo>=</mo><mi>q</mi><mo stretchy="false">(</mo><msub><mi>h</mi><mn>2</mn></msub><mo stretchy="false">)</mo><mo separator="true">,</mo><mspace width="2em"/><mi>f</mi><mo stretchy="false">(</mo><msub><mi>h</mi><mn>1</mn></msub><mo stretchy="false">)</mo><mo mathvariant="normal">≠</mo><mi>f</mi><mo stretchy="false">(</mo><msub><mi>h</mi><mn>2</mn></msub><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">
+q(h_1)=q(h_2),\qquad f(h_1)\ne f(h_2).
+</annotation></semantics></math></p>
+<p>No function of the retained timestamps alone can recover the answer for both histories. Increasing timestamp precision does not supply the missing reply relation. Adding a trustworthy relation can distinguish the histories without changing the measured intervals. In the essay's terms, the reply relation does not factor through the timestamp summary.</p>
+<div class="markdown-alert markdown-alert-note">
+<p class="markdown-alert-title">Note</p>
+<p><strong>Drawing who answered whom cannot supply a fact the record omitted.</strong> The relation must come from somewhere: a protocol's reply identifier, retained contents that resolve the association, or an explicitly uncertain interpretation. A clearer picture can reveal what we need to learn before it can represent the exchange correctly.</p>
+</div>
+<h3 id="gazette-notes-the-size-of-a-supplement">The size of a supplement</h3>
+<p>Suppose the old summary <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>:</mo><mi>X</mi><mo>→</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">q:X\to Y</annotation></semantics></math> is retained and an encoder, with access to <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math>, may also retain a supplement <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">z(x)</annotation></semantics></math> from a finite alphabet <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi></mrow><annotation encoding="application/x-tex">Z</annotation></semantics></math>. To recover the complete original state, the pair <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>q</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo separator="true">,</mo><mi>z</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(q(x),z(x))</annotation></semantics></math> must be injective. Within any one fibre of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi></mrow><annotation encoding="application/x-tex">q</annotation></semantics></math>, the set of states sharing a summary value (the essay's summary class), different states therefore need different supplement symbols. Consequently</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>Z</mi><mi mathvariant="normal">∣</mi><mo>≥</mo><munder><mrow><mi>max</mi><mo>⁡</mo></mrow><mrow><mi>y</mi><mo>∈</mo><mi>Y</mi></mrow></munder><mi mathvariant="normal">∣</mi><msup><mi>q</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mi mathvariant="normal">∣</mi><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">|Z|\geq\max_{y\in Y}|q^{-1}(y)|.</annotation></semantics></math></p>
+<p>For finite <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math>, that bound is attained: enumerate each fibre and reuse the same supplement labels across fibres. The retained value of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi></mrow><annotation encoding="application/x-tex">q</annotation></semantics></math> identifies the fibre, so labels need only be unique within it. A fixed-length binary supplement needs <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math> bits where <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mi>k</mi></msup></mrow><annotation encoding="application/x-tex">2^k</annotation></semantics></math> reaches the largest fibre size.</p>
+<p>For example, suppose seven original states have been grouped into fibres of sizes two and five. Five supplement symbols suffice to recover the original state: the two-state fibre uses labels 0 and 1, and the five-state fibre uses labels 0 through 4. The summary says which fibre those labels describe. Fewer than five symbols force a collision in the larger fibre. A fixed-length binary supplement therefore needs three bits, even though no fibre has eight states.</p>
+<p>Recovering the full state is a stronger demand than answering one additional question <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math>. For that narrower demand, states in the same fibre that give the same answer may share a supplement symbol. The minimum alphabet size becomes</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><munder><mrow><mi>max</mi><mo>⁡</mo></mrow><mrow><mi>y</mi><mo>∈</mo><mi>Y</mi></mrow></munder><mi mathvariant="normal">∣</mi><mo stretchy="false">{</mo><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>:</mo><mi>q</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mi>y</mi><mo stretchy="false">}</mo><mi mathvariant="normal">∣</mi><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\max_{y\in Y}|\{f(x):q(x)=y\}|.</annotation></semantics></math></p>
+<p>If the new question is binary and both answers occur in each of those fibres, two symbols now suffice. Within a fibre, all states answering zero share one label and all states answering one share the other. For several new questions, replace <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math> by their joint signature. The maximum number of distinct signatures within a fibre determines the supplement alphabet. Adding each question's separate requirement can overcount, because their answers may be related.</p>
+<div class="markdown-alert markdown-alert-note">
+<p class="markdown-alert-title">Note</p>
+<p><strong>What the count measures.</strong> This is an exact finite alphabet count. It prices neither the acquisition of the original state nor a variable-length code under a probability law. If the encoder never had access to the distinction, allocating a larger alphabet cannot encode it.</p>
+</div>
+</div>
+      </details>
       
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=sufficient%20summaries" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->sufficient summaries</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=question%20factorisation" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->question factorisation</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=information%20loss" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->information loss</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=supplement%20alphabet" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->supplement alphabet</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=future%20query%20families" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->future query families</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
+    </aside>
+    
+    
+    
+    </div>
+    </article>
+    
 
 
 
@@ -1434,8 +1537,8 @@ f=g\circ q.
 
 <div class="reading-resources">
 
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="Compression is a promise about questions" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="Compression is a promise about questions" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
   <ul>
   
     <li class="reading-card card-surface">
@@ -1573,87 +1676,7 @@ f=g\circ q.
 </div>
 
 
-      </aside>
-      
     </div>
-    
-
-
-
-
-    
-
-    
-    
-    
-    
-      
-    
-    <aside class="reading-apparatus">
-      
-      
-      <details class="reading-notes" id="article-notes">
-        <summary>Notes</summary>
-        <div class="reading-notes__body"><h2 id="gazette-notes-the-missing-distinctions-inside-a-summary-class">The missing distinctions inside a summary class</h2>
-<p>The essay's factorisation criterion identifies which answers survive a summary. For a family of questions, the relevant distinction is their joint answer signature, not necessarily the complete original state.</p>
-<p>For a finite family of questions <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi></mrow><annotation encoding="application/x-tex">F</annotation></semantics></math>, collect their answers into one signature:</p>
-<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>s</mi><mi>F</mi></msub><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><msub><mo stretchy="false">)</mo><mrow><mi>f</mi><mo>∈</mo><mi>F</mi></mrow></msub><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">s_F(x)=(f(x))_{f\in F}.</annotation></semantics></math></p>
-<p>The coarsest sufficient summary identifies exactly the states with the same signature. A summary sufficient for <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi></mrow><annotation encoding="application/x-tex">F</annotation></semantics></math> must distinguish different signatures, but it need not distinguish states on which every question in <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi></mrow><annotation encoding="application/x-tex">F</annotation></semantics></math> agrees. Enlarging <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi></mrow><annotation encoding="application/x-tex">F</annotation></semantics></math> can split these classes without changing <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math>.</p>
-<h3 id="gazette-notes-one-record-two-possible-exchanges">One record, two possible exchanges</h3>
-<p>Imagine two requests, A and B, sent at times 0 and 1, followed by replies X and Y at times 2 and 3. The replies' contents do not identify their requests.</p>
-<div data-gazette-table>
-<table>
-<thead>
-<tr>
-<th>Retained event times</th>
-<th>History <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">h_1</annotation></semantics></math></th>
-<th>History <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">h_2</annotation></semantics></math></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>A at 0; B at 1; X at 2; Y at 3</td>
-<td>X answers A; Y answers B</td>
-<td>X answers B; Y answers A</td>
-</tr>
-<tr>
-<td>Did X answer A?</td>
-<td>Yes</td>
-<td>No</td>
-</tr>
-</tbody>
-</table>
-</div>
-<p>The timestamp-only record is identical in both histories, while the answer to the relation question differs.</p>
-<p>Write the retained record as <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">q(h)</annotation></semantics></math> and the answer to that question as <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">f(h)</annotation></semantics></math>. Here</p>
-<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>q</mi><mo stretchy="false">(</mo><msub><mi>h</mi><mn>1</mn></msub><mo stretchy="false">)</mo><mo>=</mo><mi>q</mi><mo stretchy="false">(</mo><msub><mi>h</mi><mn>2</mn></msub><mo stretchy="false">)</mo><mo separator="true">,</mo><mspace width="2em"/><mi>f</mi><mo stretchy="false">(</mo><msub><mi>h</mi><mn>1</mn></msub><mo stretchy="false">)</mo><mo mathvariant="normal">≠</mo><mi>f</mi><mo stretchy="false">(</mo><msub><mi>h</mi><mn>2</mn></msub><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">
-q(h_1)=q(h_2),\qquad f(h_1)\ne f(h_2).
-</annotation></semantics></math></p>
-<p>No function of the retained timestamps alone can recover the answer for both histories. Increasing timestamp precision does not supply the missing reply relation. Adding a trustworthy relation can distinguish the histories without changing the measured intervals. In the essay's terms, the reply relation does not factor through the timestamp summary.</p>
-<div class="markdown-alert markdown-alert-note">
-<p class="markdown-alert-title">Note</p>
-<p><strong>Drawing who answered whom cannot supply a fact the record omitted.</strong> The relation must come from somewhere: a protocol's reply identifier, retained contents that resolve the association, or an explicitly uncertain interpretation. A clearer picture can reveal what we need to learn before it can represent the exchange correctly.</p>
-</div>
-<h3 id="gazette-notes-the-size-of-a-supplement">The size of a supplement</h3>
-<p>Suppose the old summary <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>:</mo><mi>X</mi><mo>→</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">q:X\to Y</annotation></semantics></math> is retained and an encoder, with access to <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math>, may also retain a supplement <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">z(x)</annotation></semantics></math> from a finite alphabet <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi></mrow><annotation encoding="application/x-tex">Z</annotation></semantics></math>. To recover the complete original state, the pair <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>q</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo separator="true">,</mo><mi>z</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(q(x),z(x))</annotation></semantics></math> must be injective. Within any one fibre of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi></mrow><annotation encoding="application/x-tex">q</annotation></semantics></math>, the set of states sharing a summary value (the essay's summary class), different states therefore need different supplement symbols. Consequently</p>
-<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>Z</mi><mi mathvariant="normal">∣</mi><mo>≥</mo><munder><mrow><mi>max</mi><mo>⁡</mo></mrow><mrow><mi>y</mi><mo>∈</mo><mi>Y</mi></mrow></munder><mi mathvariant="normal">∣</mi><msup><mi>q</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mi mathvariant="normal">∣</mi><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">|Z|\geq\max_{y\in Y}|q^{-1}(y)|.</annotation></semantics></math></p>
-<p>For finite <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math>, that bound is attained: enumerate each fibre and reuse the same supplement labels across fibres. The retained value of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi></mrow><annotation encoding="application/x-tex">q</annotation></semantics></math> identifies the fibre, so labels need only be unique within it. A fixed-length binary supplement needs <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math> bits where <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mi>k</mi></msup></mrow><annotation encoding="application/x-tex">2^k</annotation></semantics></math> reaches the largest fibre size.</p>
-<p>For example, suppose seven original states have been grouped into fibres of sizes two and five. Five supplement symbols suffice to recover the original state: the two-state fibre uses labels 0 and 1, and the five-state fibre uses labels 0 through 4. The summary says which fibre those labels describe. Fewer than five symbols force a collision in the larger fibre. A fixed-length binary supplement therefore needs three bits, even though no fibre has eight states.</p>
-<p>Recovering the full state is a stronger demand than answering one additional question <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math>. For that narrower demand, states in the same fibre that give the same answer may share a supplement symbol. The minimum alphabet size becomes</p>
-<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><munder><mrow><mi>max</mi><mo>⁡</mo></mrow><mrow><mi>y</mi><mo>∈</mo><mi>Y</mi></mrow></munder><mi mathvariant="normal">∣</mi><mo stretchy="false">{</mo><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>:</mo><mi>q</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mi>y</mi><mo stretchy="false">}</mo><mi mathvariant="normal">∣</mi><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\max_{y\in Y}|\{f(x):q(x)=y\}|.</annotation></semantics></math></p>
-<p>If the new question is binary and both answers occur in each of those fibres, two symbols now suffice. Within a fibre, all states answering zero share one label and all states answering one share the other. For several new questions, replace <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math> by their joint signature. The maximum number of distinct signatures within a fibre determines the supplement alphabet. Adding each question's separate requirement can overcount, because their answers may be related.</p>
-<div class="markdown-alert markdown-alert-note">
-<p class="markdown-alert-title">Note</p>
-<p><strong>What the count measures.</strong> This is an exact finite alphabet count. It prices neither the acquisition of the original state nor a variable-length code under a probability law. If the encoder never had access to the distinction, allocating a larger alphabet cannot encode it.</p>
-</div>
-</div>
-      </details>
-      
-    </aside>
-    
-    
-    
-    </article>
     
     
     
@@ -1662,10 +1685,10 @@ q(h_1)=q(h_2),\qquad f(h_1)\ne f(h_2).
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -1870,6 +1893,8 @@ q(h_1)=q(h_2),\qquad f(h_1)\ne f(h_2).
         
           
             
+          
+        
           
         
           

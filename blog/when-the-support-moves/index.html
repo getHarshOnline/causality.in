@@ -68,7 +68,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -430,7 +430,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/blog/when-the-support-moves/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-10-15"},"description":"A measurement beyond the old endpoint changes what one sample can establish; an exact test follows the consequence.","headline":"When the support moves","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-when-the-support-moves","image":[{"@type":"ImageObject","caption":"All three curves use \\theta=10 and the exact error q_n/2. The alternatives differ: a fixed gap of 0.1, a local gap of 10/n, and a gap of 10/\\sqrt n. At n=100 the first two compare the same endpoints and meet. Beyond that point, only one keeps moving the alternative closer.\n","contentUrl":"https://causality.in/blog/when-the-support-moves/fixed-and-local-alternatives.svg","description":"Exact test error tends to zero for a fixed endpoint gap and for a gap of 10 divided by square root n, but approaches about 0.184 for a gap of 10 divided by n."}],"inLanguage":"en","keywords":["uniform-endpoint testing","moving support","two-hypothesis test","1/n scale","square-root scale","local alternatives"],"mainEntityOfPage":{"@id":"https://causality.in/blog/when-the-support-moves/","@type":"WebPage","name":"When the support moves","relatedLink":["https://causality.in/blog/when-effects-cancel/","https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/"],"url":"https://causality.in/blog/when-the-support-moves/"},"name":"When the support moves","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"When the support moves\n“With more samples, we can detect smaller changes.” But how much smaller? Suppose an instrument produces independent measurements uniformly between zero and an endpoint θ. Another setting moves that endpoint slightly. Most readings could have come from either setting; one reading beyond the old endpoint could not. That sharp edge gives another sample an opportunity unlike the one it has in a smooth shift of an average.\nWe can calculate what the opportunity is worth. Let the original law be uniform on [0, θ], with θ positive, and compare it with a uniform law on a slightly longer interval. The endpoint changes which observations are possible. Following that change through a two-hypothesis test gives a detection scale that sample count alone would not tell us.\nA single observation can rule out one hypothesis\nCall the original endpoint \\theta and the alternative endpoint \\theta+\\delta, with \\delta\u003e0. If any observation exceeds \\theta, it is impossible under the original law. If every observation lies below \\theta, both laws remain possible.\nUnder the alternative, one observation lies below \\theta with probability \\theta/(\\theta+\\delta). For n independent observations, the probability that all remain below it is\n\nq_n=\\left(\\frac{\\theta}{\\theta+\\delta}\\right)^n.\n\nThe support boundary is doing the work. Yibi Huang\u0027s parameter-estimation lecture uses the uniform-endpoint family to show why a sample maximum constrains which endpoints have nonzero likelihood. Here we use that same boundary for a two-hypothesis test rather than estimate an unrestricted endpoint.\nThe optimal balanced test has an exact error\nGive the two hypotheses equal prior probability and charge the same loss for either wrong answer. On the common region, the original law has the greater joint density: \\theta^{-n} rather than (\\theta+\\delta)^{-n}. Outside it, only the alternative can occur.\nThe optimal decision is therefore original when all observations are at most \\theta, alternative otherwise. It never mistakes the original law for the alternative. Under the alternative, it is wrong with probability q_n. Averaging over the equal priors gives total error q_n/2.\nThis is the exact error of the declared test. It is not an empirical error estimate or a guarantee for an unknown population. Different priors or unequal losses would change the decision threshold.\nAn inverse-sample change remains detectable\nNow let the alternative depend on sample count: set \\delta=h/n, for fixed h\u003e0. Then\n\nq_n=\\left(1+\\frac{h}{n\\theta}\\right)^{-n}\\longrightarrow e^{-h/\\theta},\n\\qquad \\text{balanced error}\\longrightarrow\\frac12e^{-h/\\theta}.\n\nThe limit lies strictly between zero and one half. Thus an endpoint difference on the 1/n scale retains nontrivial discrimination in this model.\nFor an arithmetic illustration, choose θ and h both equal to ten. With one hundred observations, the alternative endpoint is 10.1 and the error is about 0.185. As n grows, the error approaches e⁻¹/2, about 0.184, while the endpoint difference shrinks.\nAt a larger difference h/\\sqrt n, the same test\u0027s error instead tends to zero. The square-root scale is therefore not the smallest scale that retains discrimination here. That does not disprove square-root conclusions in models whose assumptions justify them. It disproves their unrestricted use across different experiments.\nKeep local and fixed alternatives separate\nIf δ is fixed while n grows, q_n decays exponentially. If δ changes with n, a different limiting problem is being asked. A theorem for fixed alternatives cannot be silently transferred to the second comparison.\nExact test error tends to zero for a fixed endpoint gap and for a gap of 10 divided by square root n, but approaches about 0.184 for a gap of 10 divided by n.\nAll three curves use \\theta=10 and the exact error q_n/2. The alternatives differ: a fixed gap of 0.1, a local gap of 10/n, and a gap of 10/\\sqrt n. At n=100 the first two compare the same endpoints and meet. Beyond that point, only one keeps moving the alternative closer.\nDependence, measurement noise, a different distribution family or a different decision can change the information in each observation. A noisy instrument may erase the sharp boundary that makes this calculation possible.\nMONAD\u0027s formal testing work includes this moving-support counterexample. Its particular resource consequence comes from the sharp boundary: each sample has an opportunity to enter a region the original hypothesis cannot produce. Changing that opportunity changes what another sample is worth. Sample count tells us something through the observation model, and the model\u0027s support belongs in any statement of the detection rate.\n","url":"https://causality.in/blog/when-the-support-moves/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/blog/when-the-support-moves/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-10-15"},"description":"A measurement beyond the old endpoint changes what one sample can establish; an exact test follows the consequence.","headline":"When the support moves","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-when-the-support-moves","image":[{"@type":"ImageObject","caption":"All three curves use \\theta=10 and the exact error q_n/2. The alternatives differ: a fixed gap of 0.1, a local gap of 10/n, and a gap of 10/\\sqrt n. At n=100 the first two compare the same endpoints and meet. Beyond that point, only one keeps moving the alternative closer.\n","contentUrl":"https://causality.in/blog/when-the-support-moves/fixed-and-local-alternatives.svg","description":"Exact test error tends to zero for a fixed endpoint gap and for a gap of 10 divided by square root n, but approaches about 0.184 for a gap of 10 divided by n."}],"inLanguage":"en","keywords":["uniform-endpoint testing","moving support","two-hypothesis test","1/n scale","square-root scale","local alternatives"],"mainEntityOfPage":{"@id":"https://causality.in/blog/when-the-support-moves/","@type":"WebPage","name":"When the support moves","relatedLink":["https://causality.in/blog/when-effects-cancel/","https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/"],"url":"https://causality.in/blog/when-the-support-moves/"},"name":"When the support moves","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.causality.in/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"When the support moves\n“With more samples, we can detect smaller changes.” But how much smaller? Suppose an instrument produces independent measurements uniformly between zero and an endpoint θ. Another setting moves that endpoint slightly. Most readings could have come from either setting; one reading beyond the old endpoint could not. That sharp edge gives another sample an opportunity unlike the one it has in a smooth shift of an average.\nWe can calculate what the opportunity is worth. Let the original law be uniform on [0, θ], with θ positive, and compare it with a uniform law on a slightly longer interval. The endpoint changes which observations are possible. Following that change through a two-hypothesis test gives a detection scale that sample count alone would not tell us.\nA single observation can rule out one hypothesis\nCall the original endpoint \\theta and the alternative endpoint \\theta+\\delta, with \\delta\u003e0. If any observation exceeds \\theta, it is impossible under the original law. If every observation lies below \\theta, both laws remain possible.\nUnder the alternative, one observation lies below \\theta with probability \\theta/(\\theta+\\delta). For n independent observations, the probability that all remain below it is\n\nq_n=\\left(\\frac{\\theta}{\\theta+\\delta}\\right)^n.\n\nThe support boundary is doing the work. Yibi Huang\u0027s parameter-estimation lecture uses the uniform-endpoint family to show why a sample maximum constrains which endpoints have nonzero likelihood. Here we use that same boundary for a two-hypothesis test rather than estimate an unrestricted endpoint.\nThe optimal balanced test has an exact error\nGive the two hypotheses equal prior probability and charge the same loss for either wrong answer. On the common region, the original law has the greater joint density: \\theta^{-n} rather than (\\theta+\\delta)^{-n}. Outside it, only the alternative can occur.\nThe optimal decision is therefore original when all observations are at most \\theta, alternative otherwise. It never mistakes the original law for the alternative. Under the alternative, it is wrong with probability q_n. Averaging over the equal priors gives total error q_n/2.\nThis is the exact error of the declared test. It is not an empirical error estimate or a guarantee for an unknown population. Different priors or unequal losses would change the decision threshold.\nAn inverse-sample change remains detectable\nNow let the alternative depend on sample count: set \\delta=h/n, for fixed h\u003e0. Then\n\nq_n=\\left(1+\\frac{h}{n\\theta}\\right)^{-n}\\longrightarrow e^{-h/\\theta},\n\\qquad \\text{balanced error}\\longrightarrow\\frac12e^{-h/\\theta}.\n\nThe limit lies strictly between zero and one half. Thus an endpoint difference on the 1/n scale retains nontrivial discrimination in this model.\nFor an arithmetic illustration, choose θ and h both equal to ten. With one hundred observations, the alternative endpoint is 10.1 and the error is about 0.185. As n grows, the error approaches e⁻¹/2, about 0.184, while the endpoint difference shrinks.\nAt a larger difference h/\\sqrt n, the same test\u0027s error instead tends to zero. The square-root scale is therefore not the smallest scale that retains discrimination here. That does not disprove square-root conclusions in models whose assumptions justify them. It disproves their unrestricted use across different experiments.\nKeep local and fixed alternatives separate\nIf δ is fixed while n grows, q_n decays exponentially. If δ changes with n, a different limiting problem is being asked. A theorem for fixed alternatives cannot be silently transferred to the second comparison.\nExact test error tends to zero for a fixed endpoint gap and for a gap of 10 divided by square root n, but approaches about 0.184 for a gap of 10 divided by n.\nAll three curves use \\theta=10 and the exact error q_n/2. The alternatives differ: a fixed gap of 0.1, a local gap of 10/n, and a gap of 10/\\sqrt n. At n=100 the first two compare the same endpoints and meet. Beyond that point, only one keeps moving the alternative closer.\nDependence, measurement noise, a different distribution family or a different decision can change the information in each observation. A noisy instrument may erase the sharp boundary that makes this calculation possible.\nMONAD\u0027s formal testing work includes this moving-support counterexample. Its particular resource consequence comes from the sharp boundary: each sample has an opportunity to enter a region the original hypothesis cannot produce. Changing that opportunity changes what another sample is worth. Sample count tells us something through the observation model, and the model\u0027s support belongs in any statement of the detection rate.\n","url":"https://causality.in/blog/when-the-support-moves/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
   
 
   
@@ -528,7 +528,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
 
 
   
@@ -726,6 +726,27 @@
 >About</a><p class="frame__destination-description">How Causality connects changing descriptions, learning within a unit and learning among units, with experiments that test what helps.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.causality.in&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -767,7 +788,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -812,8 +833,245 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  <div class="reading-byline"><dt>By</dt> <dd>
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="cross-site"
+ data-relationship="crossing"
+
+ data-gazette-destination-site="site:getharsh"
+ data-gazette-destination-content="content:getharsh-about"
+
+
+ data-gazette-destination-theme="theme:chronicle"
+ 
+
+
+ rel="author"
+
+
+
+ aria-describedby=" crossing-description"
+>Harsh Joshi</a>
+</dd></div>
+  
+  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-10-15">15 October 2026</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>6</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=uniform-endpoint%20testing" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>uniform-endpoint testing</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=moving%20support" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>moving support</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=two-hypothesis%20test" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>two-hypothesis test</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=1%2Fn%20scale" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>1&#x2F;n scale</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=square-root%20scale" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>square-root scale</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=local%20alternatives" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>local alternatives</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1050,243 +1308,52 @@ q_n=\left(1+\frac{h}{n\theta}\right)^{-n}\longrightarrow e^{-h/\theta},
   </span>
 </div>
 
+    </div>
+    <div class="reading-tail">
+    
+
+
+
+
+    
+
+    
+    
+    
+    
       
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
+    
+    <aside class="reading-apparatus">
       
-
-
-
-
-
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="cross-site"
- data-relationship="crossing"
-
- data-gazette-destination-site="site:getharsh"
- data-gazette-destination-content="content:getharsh-about"
-
-
- data-gazette-destination-theme="theme:chronicle"
- 
-
-
- rel="author"
-
-
-
- aria-describedby=" crossing-description"
->Harsh Joshi</a>
-</dd></div>
-  
-  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-10-15">15 October 2026</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
-</dl>
-
-
-
       
-
-
+      <details class="reading-notes" id="article-notes">
+        <summary>Notes</summary>
+        <div class="reading-notes__body"><h2 id="gazette-notes-testing-two-uniform-endpoints">Testing two uniform endpoints</h2>
+<p>Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">P</annotation></semantics></math> be uniform on <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mi>θ</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[0,\theta]</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math> uniform on <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mi>θ</mi><mo>+</mo><mi>δ</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[0,\theta+\delta]</annotation></semantics></math>, with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo separator="true">,</mo><mi>δ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\theta,\delta&gt;0</annotation></semantics></math>. Observe <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math> independent samples. On the common region <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mi>θ</mi><msup><mo stretchy="false">]</mo><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">A=[0,\theta]^n</annotation></semantics></math>, their joint densities are</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>f</mi><mi>P</mi></msub><mo>=</mo><msup><mi>θ</mi><mrow><mo>−</mo><mi>n</mi></mrow></msup><mo separator="true">,</mo><mspace width="2em"/><msub><mi>f</mi><mi>Q</mi></msub><mo>=</mo><mo stretchy="false">(</mo><mi>θ</mi><mo>+</mo><mi>δ</mi><msup><mo stretchy="false">)</mo><mrow><mo>−</mo><mi>n</mi></mrow></msup><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">f_P=\theta^{-n},\qquad f_Q=(\theta+\delta)^{-n}.</annotation></semantics></math></p>
+<p>Outside <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>, only <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math> has positive density. The probability of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> under <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math> is</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>q</mi><mi>n</mi></msub><mo>=</mo><msup><mrow><mo fence="true">(</mo><mfrac><mi>θ</mi><mrow><mi>θ</mi><mo>+</mo><mi>δ</mi></mrow></mfrac><mo fence="true">)</mo></mrow><mi>n</mi></msup><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">q_n=\left(\frac{\theta}{\theta+\delta}\right)^n.</annotation></semantics></math></p>
+<p>With equal priors and unit loss for either mistake, selecting <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">P</annotation></semantics></math> on <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math> outside it minimises error pointwise. The resulting risk is <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>n</mi></msub><mi mathvariant="normal">/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">q_n/2</annotation></semantics></math>: the rule never errs under <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">P</annotation></semantics></math>, and errs under <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math> exactly on <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>.</p>
+<p>The same overlap calculation gives the normalised total-variation distance</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">TV</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mi>P</mi><mrow><mo>⊗</mo><mi>n</mi></mrow></msup><mo separator="true">,</mo><msup><mi>Q</mi><mrow><mo>⊗</mo><mi>n</mi></mrow></msup><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><msub><mi>q</mi><mi>n</mi></msub><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\operatorname{TV}(P^{\otimes n},Q^{\otimes n})=1-q_n.</annotation></semantics></math></p>
+<p>Indeed, the overlap integral <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∫</mo><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><msub><mi>f</mi><mi>P</mi></msub><mo separator="true">,</mo><msub><mi>f</mi><mi>Q</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\int\min(f_P,f_Q)</annotation></semantics></math> equals <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">q_n</annotation></semantics></math>, since the smaller density on <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> is the constant <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math> density and there is no overlap outside <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>.</p>
+<h3 id="gazette-notes-unequal-priors-change-the-decision">Unequal priors change the decision</h3>
+<p>Let the priors be <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math> for <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">P</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math> for <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math>, with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a+b=1</annotation></semantics></math>. On <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>, compare <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msub><mi>f</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">af_P</annotation></semantics></math> with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><msub><mi>f</mi><mi>Q</mi></msub></mrow><annotation encoding="application/x-tex">bf_Q</annotation></semantics></math>; outside it, choose <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math>. The optimal risk is</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mi>n</mi></msub><mo>=</mo><mo>∫</mo><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><msub><mi>f</mi><mi>P</mi></msub><mo separator="true">,</mo><mi>b</mi><msub><mi>f</mi><mi>Q</mi></msub><mo stretchy="false">)</mo><mo>=</mo><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><msub><mi>q</mi><mi>n</mi></msub><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">R_n=\int\min(af_P,bf_Q)=\min(a,bq_n).</annotation></semantics></math></p>
+<p>If <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&lt;</mo><mi>b</mi><msub><mi>q</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">a&lt;bq_n</annotation></semantics></math>, even a sample entirely within the smaller interval does not outweigh the prior preference for <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math>, and always selecting <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math> attains risk <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math>. Otherwise the support-boundary rule attains risk <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><msub><mi>q</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">bq_n</annotation></semantics></math>.</p>
+<p>For a local alternative <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mi>h</mi><mi mathvariant="normal">/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">\delta=h/n</annotation></semantics></math> with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h&gt;0</annotation></semantics></math> fixed,</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>q</mi><mi>n</mi></msub><mo>=</mo><msup><mrow><mo fence="true">(</mo><mn>1</mn><mo>+</mo><mfrac><mi>h</mi><mrow><mi>n</mi><mi>θ</mi></mrow></mfrac><mo fence="true">)</mo></mrow><mrow><mo>−</mo><mi>n</mi></mrow></msup><mo>⟶</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>h</mi><mi mathvariant="normal">/</mi><mi>θ</mi></mrow></msup><mo separator="true">,</mo><mspace width="2em"/><msub><mi>R</mi><mi>n</mi></msub><mo>⟶</mo><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><msup><mi>e</mi><mrow><mo>−</mo><mi>h</mi><mi mathvariant="normal">/</mi><mi>θ</mi></mrow></msup><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">q_n=\left(1+\frac{h}{n\theta}\right)^{-n}\longrightarrow e^{-h/\theta},\qquad R_n\longrightarrow\min(a,be^{-h/\theta}).</annotation></semantics></math></p>
+<p>These are exact comparisons for known endpoints and independent uniform samples. They show why this experiment retains discrimination at an inverse-sample scale. Adding measurement noise, estimating the original endpoint or changing the distribution family produces another testing problem rather than an automatic extension of this calculation.</p>
+</div>
+      </details>
       
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>6</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=uniform-endpoint%20testing" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->uniform-endpoint testing</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=moving%20support" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->moving support</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=two-hypothesis%20test" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->two-hypothesis test</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=1%2Fn%20scale" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->1&#x2F;n scale</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=square-root%20scale" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->square-root scale</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=local%20alternatives" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->local alternatives</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
+    </aside>
+    
+    
+    
+    </div>
+    </article>
+    
 
 
 
@@ -1309,8 +1376,8 @@ q_n=\left(1+\frac{h}{n\theta}\right)^{-n}\longrightarrow e^{-h/\theta},
 
 <div class="reading-resources">
 
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="When the support moves" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="When the support moves" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
   <ul>
   
     <li class="reading-card card-surface">
@@ -1448,51 +1515,7 @@ q_n=\left(1+\frac{h}{n\theta}\right)^{-n}\longrightarrow e^{-h/\theta},
 </div>
 
 
-      </aside>
-      
     </div>
-    
-
-
-
-
-    
-
-    
-    
-    
-    
-      
-    
-    <aside class="reading-apparatus">
-      
-      
-      <details class="reading-notes" id="article-notes">
-        <summary>Notes</summary>
-        <div class="reading-notes__body"><h2 id="gazette-notes-testing-two-uniform-endpoints">Testing two uniform endpoints</h2>
-<p>Let <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">P</annotation></semantics></math> be uniform on <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mi>θ</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[0,\theta]</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math> uniform on <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mi>θ</mi><mo>+</mo><mi>δ</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[0,\theta+\delta]</annotation></semantics></math>, with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo separator="true">,</mo><mi>δ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\theta,\delta&gt;0</annotation></semantics></math>. Observe <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math> independent samples. On the common region <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mi>θ</mi><msup><mo stretchy="false">]</mo><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">A=[0,\theta]^n</annotation></semantics></math>, their joint densities are</p>
-<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>f</mi><mi>P</mi></msub><mo>=</mo><msup><mi>θ</mi><mrow><mo>−</mo><mi>n</mi></mrow></msup><mo separator="true">,</mo><mspace width="2em"/><msub><mi>f</mi><mi>Q</mi></msub><mo>=</mo><mo stretchy="false">(</mo><mi>θ</mi><mo>+</mo><mi>δ</mi><msup><mo stretchy="false">)</mo><mrow><mo>−</mo><mi>n</mi></mrow></msup><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">f_P=\theta^{-n},\qquad f_Q=(\theta+\delta)^{-n}.</annotation></semantics></math></p>
-<p>Outside <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>, only <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math> has positive density. The probability of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> under <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math> is</p>
-<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>q</mi><mi>n</mi></msub><mo>=</mo><msup><mrow><mo fence="true">(</mo><mfrac><mi>θ</mi><mrow><mi>θ</mi><mo>+</mo><mi>δ</mi></mrow></mfrac><mo fence="true">)</mo></mrow><mi>n</mi></msup><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">q_n=\left(\frac{\theta}{\theta+\delta}\right)^n.</annotation></semantics></math></p>
-<p>With equal priors and unit loss for either mistake, selecting <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">P</annotation></semantics></math> on <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math> outside it minimises error pointwise. The resulting risk is <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>n</mi></msub><mi mathvariant="normal">/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">q_n/2</annotation></semantics></math>: the rule never errs under <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">P</annotation></semantics></math>, and errs under <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math> exactly on <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>.</p>
-<p>The same overlap calculation gives the normalised total-variation distance</p>
-<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">TV</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mi>P</mi><mrow><mo>⊗</mo><mi>n</mi></mrow></msup><mo separator="true">,</mo><msup><mi>Q</mi><mrow><mo>⊗</mo><mi>n</mi></mrow></msup><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><msub><mi>q</mi><mi>n</mi></msub><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\operatorname{TV}(P^{\otimes n},Q^{\otimes n})=1-q_n.</annotation></semantics></math></p>
-<p>Indeed, the overlap integral <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∫</mo><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><msub><mi>f</mi><mi>P</mi></msub><mo separator="true">,</mo><msub><mi>f</mi><mi>Q</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\int\min(f_P,f_Q)</annotation></semantics></math> equals <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">q_n</annotation></semantics></math>, since the smaller density on <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> is the constant <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math> density and there is no overlap outside <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>.</p>
-<h3 id="gazette-notes-unequal-priors-change-the-decision">Unequal priors change the decision</h3>
-<p>Let the priors be <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math> for <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">P</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math> for <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math>, with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a+b=1</annotation></semantics></math>. On <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math>, compare <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msub><mi>f</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">af_P</annotation></semantics></math> with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><msub><mi>f</mi><mi>Q</mi></msub></mrow><annotation encoding="application/x-tex">bf_Q</annotation></semantics></math>; outside it, choose <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math>. The optimal risk is</p>
-<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mi>n</mi></msub><mo>=</mo><mo>∫</mo><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><msub><mi>f</mi><mi>P</mi></msub><mo separator="true">,</mo><mi>b</mi><msub><mi>f</mi><mi>Q</mi></msub><mo stretchy="false">)</mo><mo>=</mo><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><msub><mi>q</mi><mi>n</mi></msub><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">R_n=\int\min(af_P,bf_Q)=\min(a,bq_n).</annotation></semantics></math></p>
-<p>If <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&lt;</mo><mi>b</mi><msub><mi>q</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">a&lt;bq_n</annotation></semantics></math>, even a sample entirely within the smaller interval does not outweigh the prior preference for <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math>, and always selecting <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math> attains risk <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math>. Otherwise the support-boundary rule attains risk <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><msub><mi>q</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">bq_n</annotation></semantics></math>.</p>
-<p>For a local alternative <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mi>h</mi><mi mathvariant="normal">/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">\delta=h/n</annotation></semantics></math> with <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h&gt;0</annotation></semantics></math> fixed,</p>
-<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>q</mi><mi>n</mi></msub><mo>=</mo><msup><mrow><mo fence="true">(</mo><mn>1</mn><mo>+</mo><mfrac><mi>h</mi><mrow><mi>n</mi><mi>θ</mi></mrow></mfrac><mo fence="true">)</mo></mrow><mrow><mo>−</mo><mi>n</mi></mrow></msup><mo>⟶</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>h</mi><mi mathvariant="normal">/</mi><mi>θ</mi></mrow></msup><mo separator="true">,</mo><mspace width="2em"/><msub><mi>R</mi><mi>n</mi></msub><mo>⟶</mo><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><msup><mi>e</mi><mrow><mo>−</mo><mi>h</mi><mi mathvariant="normal">/</mi><mi>θ</mi></mrow></msup><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">q_n=\left(1+\frac{h}{n\theta}\right)^{-n}\longrightarrow e^{-h/\theta},\qquad R_n\longrightarrow\min(a,be^{-h/\theta}).</annotation></semantics></math></p>
-<p>These are exact comparisons for known endpoints and independent uniform samples. They show why this experiment retains discrimination at an inverse-sample scale. Adding measurement noise, estimating the original endpoint or changing the distribution family produces another testing problem rather than an automatic extension of this calculation.</p>
-</div>
-      </details>
-      
-    </aside>
-    
-    
-    
-    </article>
     
     
     
@@ -1501,10 +1524,10 @@ q_n=\left(1+\frac{h}{n\theta}\right)^{-n}\longrightarrow e^{-h/\theta},
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -1718,6 +1741,8 @@ q_n=\left(1+\frac{h}{n\theta}\right)^{-n}\longrightarrow e^{-h/\theta},
         
           
             
+          
+        
           
         
           

@@ -71,25 +71,7 @@ In this illustrative two-bit model, a records availability and b records fit. Bo
 - [Descriptions and repair](https://causality.in/monad/descriptions-and-repair/)
 - [What a summary preserves](https://causality.in/monad/what-a-summary-preserves/)
 
-<a id="questions-about-monad"></a>
-
-## Questions about MONAD
-
-**What does MONAD let researchers do?**
-
-State which distinctions a description must preserve, examine a change or compression of it, and reason about the information and cost needed to repair one that falls short. The Lean library makes parts of that mathematics exact, and the Rust kernel brings its types and numerical operations into research code.
-
-**Is MONAD only about AI?**
-
-MONAD is a pure mathematical programme, and AI is one source of its examples. Adaptive models, changing scientific descriptions and other systems supply examples and tests; they do not define its axioms.
-
-**How does the stock-and-fit example relate to the larger aim?**
-
-It shows a summary preserving availability while losing the distinction needed for repair. Moving from that fixed example to descriptions whose objects, questions and rules can change is the broader research task.
-
-**Do I need software to follow MONAD?**
-
-You can read the worked example without software. [Descriptions and repair](https://causality.in/monad/descriptions-and-repair/) then follows the same question into the Lean library and the Rust kernel.
+<section class="faq" itemscope="" itemtype="https://schema.org/FAQPage"><h2 id="questions-about-monad">Questions about MONAD</h2>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>What does MONAD let researchers do?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>State which distinctions a description must preserve, examine a change or compression of it, and reason about the information and cost needed to repair one that falls short. The Lean library makes parts of that mathematics exact, and the Rust kernel brings its types and numerical operations into research code.</p>&#10;</div></div>&#10;</details>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>Is MONAD only about AI?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>MONAD is a pure mathematical programme, and AI is one source of its examples. Adaptive models, changing scientific descriptions and other systems supply examples and tests; they do not define its axioms.</p>&#10;</div></div>&#10;</details>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>How does the stock-and-fit example relate to the larger aim?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>It shows a summary preserving availability while losing the distinction needed for repair. Moving from that fixed example to descriptions whose objects, questions and rules can change is the broader research task.</p>&#10;</div></div>&#10;</details>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>Do I need software to follow MONAD?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>You can read the worked example without software. <a href="https://causality.in/monad/descriptions-and-repair/" data-gazette-link="content:causality-project-monad#link-3" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:monad-docs" data-gazette-destination-site="site:causality" data-gazette-destination-relationships="collection-member" data-gazette-destination-theme="theme:lattice">Descriptions and repair</a> then follows the same question into the Lean library and the Rust kernel.</p>&#10;</div></div>&#10;</details>&#10;</section>
 
 
 Source code for [MONAD](https://github.com/getHarshOnline/MONAD) is credited to [Harsh Joshi](https://getharsh.in/about/).

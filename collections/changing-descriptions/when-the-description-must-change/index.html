@@ -68,7 +68,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -426,7 +426,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/changing-descriptions/when-the-description-must-change/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-09-24"},"description":"A perfect estimate cannot supply a relation its language never represented. What would make that inadequacy visible?","headline":"When the description must change","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-when-the-description-must-change","inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/changing-descriptions/","@type":"CollectionPage","identifier":"collection:causality-changing-descriptions","name":"Changing descriptions","url":"https://causality.in/collections/changing-descriptions/"}],"keywords":["changing description languages","representational adequacy","path-dependent relevance","permitted continuations","abstract interpretation"],"mainEntityOfPage":{"@id":"https://causality.in/collections/changing-descriptions/when-the-description-must-change/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/"},"name":"Changing descriptions","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/when-the-description-must-change/"},"name":"When the description must change","position":2}],"numberOfItems":2}],"name":"When the description must change","relatedLink":["https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/","https://causality.in/collections/composition-and-learning/what-should-a-surprise-change/"],"url":"https://causality.in/collections/changing-descriptions/when-the-description-must-change/"},"name":"When the description must change","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"When the description must change\nSuppose a model estimates every quantity available to it perfectly. We still cannot decide what to do. The missing answer concerns a relation its language never represented, so a better estimate has nowhere to put it. That failure asks more than another inaccurate prediction does: how can a system recognise that it needs another kind of description, rather than another value inside this one?\nThat is the larger question behind MONAD. Compression is one entry into it, because a summary makes an explicit choice about which distinctions survive. The programme asks how to follow that choice through changes in questions, allowed continuations and the description itself. It begins with sets and functions rather than assuming that every needed distinction is a coordinate in a vector space.\nA correct answer to the smaller question\nConsider a small inventory system with two bits: a says whether a replacement part is available; b says whether it is compatible with a particular machine. A dashboard preserves only a. If the question is “is anything in stock?”, that is sufficient. A perfect predictor of a cannot answer “can this machine be repaired?” when repair requires both a and b. States 10 and 11 have the same dashboard answer and different repair answers.\nThere are several materially different ways this problem can arise. The compatibility information might still be in an accessible original record, so the dashboard hid it. The original might have been discarded, making repair impossible from the retained material. Compatibility might have existed in the old carrier, the things the description represents, but never been an admitted question, one the summary was asked to keep answerable. Or the carrier might represent only stock counts, with no objects for machines, interfaces or compatibility relations at all. Asking for a new column in that last case actually asks for a different description of the situation. These failures should not all be called information loss.\nThe mathematical test is elementary and useful. Let q:X\\to S be the summary and f:X\\to Y a required question. The summary answers it exactly when there is a function g:S\\to Y such that\n\nf=g\\circ q.\n\nIf f distinguishes two states that q identifies, no such g exists. That is the fixed-context promise of compression. Failure to factor establishes what this summary cannot answer; it does not yet tell us whether the remedy is another query, a refined summary or a richer carrier.\nRelevance belongs to a path\nTwo machines can have the same current stock and compatibility status but different maintenance histories. Suppose an overheating event leaves a required inspection before a replacement may be used. An inspection flag i now matters:\nDescription\tWhat it can decide\tWhat is still absent\t\nStock bit a\tA part is available\tCompatibility and inspection history\t\nPair (a,b)\tA compatible part is available\tWhether an inspection is still required\t\nTriple (a,b,i)\tRepair is allowed under this inspection rule\tWhich other historical consequences matter\t\nMachine–part compatibility relation\tCompatibility across several machines and parts\tThe rule for extending this relation as interfaces change\t\nThe last row is not just another flag on the original dashboard. It introduces objects and a relation that a stock-only carrier did not express. Choosing which historical consequences deserve flags is also a modelling question, not an automatic consequence of adding storage.\nPermitted continuations matter as well. A distinction irrelevant to a routine inspection may become decisive after an admitted upgrade. If a future question can separate states that the present summary merges, preservation must account for that possibility or state the limitation. “Future” here means the continuations considered in the problem, not tomorrow transmitting information into today. Restricting those continuations, allowing revision, retaining a recovery source or accepting a tolerance makes compression useful. Requiring exact answers to every separating future question would force an injective summary and leave no nontrivial collapse.\nThis joins four ambitions: adding distinctions when the language is too small, compressing with the meaningful continuations in mind, keeping track of what is preserved and what can be recovered, and following which distinctions matter along a path. Each limits the others. A path cannot make a distinction relevant and then permit the account of preservation to ignore that the current representation cannot express it. The response may be refinement, a larger context or an explicit unresolved question; silently improving the score inside the old frame is not a response to that failure.\nCarrying an old answer into a new description\nA change of carrier needs a way to compare the two descriptions. Let e:X\\to X\u0027 transport an old state into a new carrier, and let f\u0027:X\u0027\\to Y be a new question. On transported old states, the question is f\u0027\\circ e. An old summary q:X\\to S preserves that answer precisely when some g:S\\to Y satisfies\n\nf\u0027\\circ e=g\\circ q.\n\nThe obstruction is still concrete: find x,y with q(x)=q(y) but f\u0027(e(x))\\ne f\u0027(e(y)). This detects where the old summary fails to carry the new question, relative to the chosen transport. It neither constructs e nor justifies why those are the right states to compare.\nFor the two-bit inventory carrier, adding an inspection flag gives X\u0027=X\\times\\{0,1\\}. If a recorded history supplies the flag through h:X\\to\\{0,1\\}, then e(x)=(x,h(x)) is a particular transport. But if the old state contains no history from which to determine inspection, h is missing information, not a function we can recover by notation. Two extended states (x,0) and (x,1) have the same old projection and can give different repair answers. The added coordinate needs a source.\nIntroducing machines, parts and their compatibility relation goes further. A stock count does not specify which machine an item fits. There may be several richer descriptions above the same old count, with no preferred one. Here a relation between descriptions may be more appropriate than a single chosen map; answers and permitted continuations also need their own transport. Agreement after relabelling an answer is different from discovering a new distinction. The fixed-map criterion makes one comparison exact. The larger choice of carriers, relations and changing question families is the work still in front.\nWhen the rules of change become objects\nA system can change a state, change the language describing that state, or change which transformations its descriptions permit. The third step makes the rules of change part of what the theory must describe. MONAD’s longer-term goal is recursive: transformations at one level become objects at another. The same problem then recurs: what does this higher-level description preserve, what can it no longer distinguish, and what would justify changing it?\nThat is more than adding another variable to an inventory record. It asks how a system can change what it is able to represent while its earlier judgments stay checkable, or are explicitly marked as no longer carrying over. The theory does not become its own unrestricted judge: each level needs a stated comparison and a reason for what it admits.\nWho supplied the questions?\nA preservation theorem is relative to its contract: the questions it promises to keep answerable. It may establish that every admitted question survives and still leave out the question a person needed. This is why the origin and justification of the contract are part of the programme, alongside the mathematics of keeping it. A change to a description can propose a new question; it cannot establish the question\u0027s relevance simply by making itself answer it. The earlier search for a vocabulary began with that attraction to another way of seeing. The formal question gives the attraction a particular demand: which distinction became expressible, and what can we now do with it?\nThere is a further ambiguity even when a representation reconstructs every observation: which factors did it recover? Different latent coordinates can explain the same observed distribution. A preservation contract needs a reason to call one coordinate compatibility, inspection or something else; reconstruction by itself cannot provide that meaning.\nAbstract interpretation supplies established ways to reason about sound approximation and completeness relative to properties of a system. MONAD\u0027s question begins where that machinery\u0027s fixed context ends: how do such precisely understood constructions behave when the carrier, question family and permitted changes themselves become objects of change? Where an existing construction already answers the question, the useful outcome is to show the exact correspondence and claim no new theory.\nThe challenge is to make inadequacy visible before it becomes a confident answer. A residual can prompt the question, but surprise alone cannot distinguish noise from a missing variable or a language that has become too small. A calculus of changing descriptions would have to say what changed, where the new information came from, what earlier judgments still mean and which questions now demand another representation.\n","url":"https://causality.in/collections/changing-descriptions/when-the-description-must-change/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/changing-descriptions/when-the-description-must-change/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-09-24"},"description":"A perfect estimate cannot supply a relation its language never represented. What would make that inadequacy visible?","headline":"When the description must change","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-when-the-description-must-change","inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/changing-descriptions/","@type":"CollectionPage","identifier":"collection:causality-changing-descriptions","name":"Changing descriptions","url":"https://causality.in/collections/changing-descriptions/"}],"keywords":["changing description languages","representational adequacy","path-dependent relevance","permitted continuations","abstract interpretation"],"mainEntityOfPage":{"@id":"https://causality.in/collections/changing-descriptions/when-the-description-must-change/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/"},"name":"Changing descriptions","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/when-the-description-must-change/"},"name":"When the description must change","position":2}],"numberOfItems":2}],"name":"When the description must change","relatedLink":["https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/","https://causality.in/collections/composition-and-learning/what-should-a-surprise-change/"],"url":"https://causality.in/collections/changing-descriptions/when-the-description-must-change/"},"name":"When the description must change","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.causality.in/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"When the description must change\nSuppose a model estimates every quantity available to it perfectly. We still cannot decide what to do. The missing answer concerns a relation its language never represented, so a better estimate has nowhere to put it. That failure asks more than another inaccurate prediction does: how can a system recognise that it needs another kind of description, rather than another value inside this one?\nThat is the larger question behind MONAD. Compression is one entry into it, because a summary makes an explicit choice about which distinctions survive. The programme asks how to follow that choice through changes in questions, allowed continuations and the description itself. It begins with sets and functions rather than assuming that every needed distinction is a coordinate in a vector space.\nA correct answer to the smaller question\nConsider a small inventory system with two bits: a says whether a replacement part is available; b says whether it is compatible with a particular machine. A dashboard preserves only a. If the question is “is anything in stock?”, that is sufficient. A perfect predictor of a cannot answer “can this machine be repaired?” when repair requires both a and b. States 10 and 11 have the same dashboard answer and different repair answers.\nThere are several materially different ways this problem can arise. The compatibility information might still be in an accessible original record, so the dashboard hid it. The original might have been discarded, making repair impossible from the retained material. Compatibility might have existed in the old carrier, the things the description represents, but never been an admitted question, one the summary was asked to keep answerable. Or the carrier might represent only stock counts, with no objects for machines, interfaces or compatibility relations at all. Asking for a new column in that last case actually asks for a different description of the situation. These failures should not all be called information loss.\nThe mathematical test is elementary and useful. Let q:X\\to S be the summary and f:X\\to Y a required question. The summary answers it exactly when there is a function g:S\\to Y such that\n\nf=g\\circ q.\n\nIf f distinguishes two states that q identifies, no such g exists. That is the fixed-context promise of compression. Failure to factor establishes what this summary cannot answer; it does not yet tell us whether the remedy is another query, a refined summary or a richer carrier.\nRelevance belongs to a path\nTwo machines can have the same current stock and compatibility status but different maintenance histories. Suppose an overheating event leaves a required inspection before a replacement may be used. An inspection flag i now matters:\nDescription\tWhat it can decide\tWhat is still absent\t\nStock bit a\tA part is available\tCompatibility and inspection history\t\nPair (a,b)\tA compatible part is available\tWhether an inspection is still required\t\nTriple (a,b,i)\tRepair is allowed under this inspection rule\tWhich other historical consequences matter\t\nMachine–part compatibility relation\tCompatibility across several machines and parts\tThe rule for extending this relation as interfaces change\t\nThe last row is not just another flag on the original dashboard. It introduces objects and a relation that a stock-only carrier did not express. Choosing which historical consequences deserve flags is also a modelling question, not an automatic consequence of adding storage.\nPermitted continuations matter as well. A distinction irrelevant to a routine inspection may become decisive after an admitted upgrade. If a future question can separate states that the present summary merges, preservation must account for that possibility or state the limitation. “Future” here means the continuations considered in the problem, not tomorrow transmitting information into today. Restricting those continuations, allowing revision, retaining a recovery source or accepting a tolerance makes compression useful. Requiring exact answers to every separating future question would force an injective summary and leave no nontrivial collapse.\nThis joins four ambitions: adding distinctions when the language is too small, compressing with the meaningful continuations in mind, keeping track of what is preserved and what can be recovered, and following which distinctions matter along a path. Each limits the others. A path cannot make a distinction relevant and then permit the account of preservation to ignore that the current representation cannot express it. The response may be refinement, a larger context or an explicit unresolved question; silently improving the score inside the old frame is not a response to that failure.\nCarrying an old answer into a new description\nA change of carrier needs a way to compare the two descriptions. Let e:X\\to X\u0027 transport an old state into a new carrier, and let f\u0027:X\u0027\\to Y be a new question. On transported old states, the question is f\u0027\\circ e. An old summary q:X\\to S preserves that answer precisely when some g:S\\to Y satisfies\n\nf\u0027\\circ e=g\\circ q.\n\nThe obstruction is still concrete: find x,y with q(x)=q(y) but f\u0027(e(x))\\ne f\u0027(e(y)). This detects where the old summary fails to carry the new question, relative to the chosen transport. It neither constructs e nor justifies why those are the right states to compare.\nFor the two-bit inventory carrier, adding an inspection flag gives X\u0027=X\\times\\{0,1\\}. If a recorded history supplies the flag through h:X\\to\\{0,1\\}, then e(x)=(x,h(x)) is a particular transport. But if the old state contains no history from which to determine inspection, h is missing information, not a function we can recover by notation. Two extended states (x,0) and (x,1) have the same old projection and can give different repair answers. The added coordinate needs a source.\nIntroducing machines, parts and their compatibility relation goes further. A stock count does not specify which machine an item fits. There may be several richer descriptions above the same old count, with no preferred one. Here a relation between descriptions may be more appropriate than a single chosen map; answers and permitted continuations also need their own transport. Agreement after relabelling an answer is different from discovering a new distinction. The fixed-map criterion makes one comparison exact. The larger choice of carriers, relations and changing question families is the work still in front.\nWhen the rules of change become objects\nA system can change a state, change the language describing that state, or change which transformations its descriptions permit. The third step makes the rules of change part of what the theory must describe. MONAD’s longer-term goal is recursive: transformations at one level become objects at another. The same problem then recurs: what does this higher-level description preserve, what can it no longer distinguish, and what would justify changing it?\nThat is more than adding another variable to an inventory record. It asks how a system can change what it is able to represent while its earlier judgments stay checkable, or are explicitly marked as no longer carrying over. The theory does not become its own unrestricted judge: each level needs a stated comparison and a reason for what it admits.\nWho supplied the questions?\nA preservation theorem is relative to its contract: the questions it promises to keep answerable. It may establish that every admitted question survives and still leave out the question a person needed. This is why the origin and justification of the contract are part of the programme, alongside the mathematics of keeping it. A change to a description can propose a new question; it cannot establish the question\u0027s relevance simply by making itself answer it. The earlier search for a vocabulary began with that attraction to another way of seeing. The formal question gives the attraction a particular demand: which distinction became expressible, and what can we now do with it?\nThere is a further ambiguity even when a representation reconstructs every observation: which factors did it recover? Different latent coordinates can explain the same observed distribution. A preservation contract needs a reason to call one coordinate compatibility, inspection or something else; reconstruction by itself cannot provide that meaning.\nAbstract interpretation supplies established ways to reason about sound approximation and completeness relative to properties of a system. MONAD\u0027s question begins where that machinery\u0027s fixed context ends: how do such precisely understood constructions behave when the carrier, question family and permitted changes themselves become objects of change? Where an existing construction already answers the question, the useful outcome is to show the exact correspondence and claim no new theory.\nThe challenge is to make inadequacy visible before it becomes a confident answer. A residual can prompt the question, but surprise alone cannot distinguish noise from a missing variable or a language that has become too small. A calculus of changing descriptions would have to say what changed, where the new information came from, what earlier judgments still mean and which questions now demand another representation.\n","url":"https://causality.in/collections/changing-descriptions/when-the-description-must-change/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
   
 
   
@@ -524,7 +524,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
 
 
   
@@ -722,6 +722,27 @@
 >About</a><p class="frame__destination-description">How Causality connects changing descriptions, learning within a unit and learning among units, with experiments that test what helps.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.causality.in&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -763,7 +784,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -843,8 +864,217 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  <div class="reading-byline"><dt>By</dt> <dd>
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="cross-site"
+ data-relationship="crossing"
+
+ data-gazette-destination-site="site:getharsh"
+ data-gazette-destination-content="content:getharsh-about"
+
+
+ data-gazette-destination-theme="theme:chronicle"
+ 
+
+
+ rel="author"
+
+
+
+ aria-describedby=" crossing-description"
+>Harsh Joshi</a>
+</dd></div>
+  
+  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-09-24">24 September 2026</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=changing%20description%20languages" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>changing description languages</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=representational%20adequacy" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>representational adequacy</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=path-dependent%20relevance" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>path-dependent relevance</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=permitted%20continuations" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>permitted continuations</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=abstract%20interpretation" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>abstract interpretation</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1240,215 +1470,22 @@ f&#x27;\circ e=g\circ q.
   </span>
 </div>
 
-      
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
-      
+    </div>
+    <div class="reading-tail">
+    
 
 
 
 
+    
 
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="cross-site"
- data-relationship="crossing"
-
- data-gazette-destination-site="site:getharsh"
- data-gazette-destination-content="content:getharsh-about"
-
-
- data-gazette-destination-theme="theme:chronicle"
- 
-
-
- rel="author"
-
-
-
- aria-describedby=" crossing-description"
->Harsh Joshi</a>
-</dd></div>
-  
-  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-09-24">24 September 2026</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
-</dl>
-
-
-
-      
-
-
-      
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=changing%20description%20languages" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->changing description languages</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=representational%20adequacy" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->representational adequacy</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=path-dependent%20relevance" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->path-dependent relevance</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=permitted%20continuations" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->permitted continuations</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=abstract%20interpretation" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->abstract interpretation</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
+    
+    
+    
+    
+    </div>
+    </article>
+    
 
 
 
@@ -1473,8 +1510,8 @@ f&#x27;\circ e=g\circ q.
 
 <div class="reading-resources">
 
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="When the description must change" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="When the description must change" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
   <ul>
   
     <li class="reading-card card-surface">
@@ -1644,21 +1681,7 @@ f&#x27;\circ e=g\circ q.
 </div>
 
 
-      </aside>
-      
     </div>
-    
-
-
-
-
-    
-
-    
-    
-    
-    
-    </article>
     
     
     
@@ -1667,10 +1690,10 @@ f&#x27;\circ e=g\circ q.
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -1872,6 +1895,8 @@ f&#x27;\circ e=g\circ q.
         
           
             
+          
+        
           
         
           

@@ -69,22 +69,4 @@ Follow each contribution through the units, channels and memory, counting prepar
 
 - [Quantum collective computation](https://causality.in/q-hena/quantum-collective-computation/)
 
-<a id="questions-about-q-hena"></a>
-
-## Questions about Q-HENA
-
-**How do Q-MUON and Q-HENA differ?**
-
-Q-MUON’s design concerns one quantum unit. Q-HENA’s design concerns how a group routes work, communicates, remembers and organises itself.
-
-**Why retain both HENA and Q-HENA?**
-
-They investigate collective intelligence on different substrates. HENA remains the classical architecture; Q-HENA explores what quantum channels, state and memory change without discarding the classical work. Q-HENA has not demonstrated a quantum advantage.
-
-**Why does recovery matter to the architecture?**
-
-Units can restore an exact state, return to behaviour that looks the same under the declared observations, or restart. The collective has to keep the relationships its task needs across those differences, including any preparation and work that must be repeated.
-
-**Where should I start with Q-HENA?**
-
-[Quantum collective computation](https://causality.in/q-hena/quantum-collective-computation/) follows a joint operation between two units and what changes when one must restart. Developers can check the Rust crate in the [Q-HENA repository](https://github.com/getHarshOnline/Q-HENA). Quantum swarm coordination is not implemented yet, so today the crate only re-exports its dependencies.
+<section class="faq" itemscope="" itemtype="https://schema.org/FAQPage"><h2 id="questions-about-q-hena">Questions about Q-HENA</h2>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>How do Q-MUON and Q-HENA differ?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>Q-MUON’s design concerns one quantum unit. Q-HENA’s design concerns how a group routes work, communicates, remembers and organises itself.</p>&#10;</div></div>&#10;</details>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>Why retain both HENA and Q-HENA?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>They investigate collective intelligence on different substrates. HENA remains the classical architecture; Q-HENA explores what quantum channels, state and memory change without discarding the classical work. Q-HENA has not demonstrated a quantum advantage.</p>&#10;</div></div>&#10;</details>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>Why does recovery matter to the architecture?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p>Units can restore an exact state, return to behaviour that looks the same under the declared observations, or restart. The collective has to keep the relationships its task needs across those differences, including any preparation and work that must be repeated.</p>&#10;</div></div>&#10;</details>&#10;<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question">&#10;<summary itemprop="name"><h3>Where should I start with Q-HENA?</h3></summary>&#10;<div class="faq-item__answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><div class="prose-flow" itemprop="text"><p><a href="https://causality.in/q-hena/quantum-collective-computation/" data-gazette-link="content:causality-project-q-hena#link-5" data-gazette-destination-kind="internal-native" data-gazette-destination-content="content:q-hena-docs" data-gazette-destination-site="site:causality" data-gazette-destination-relationships="collection-member" data-gazette-destination-theme="theme:lattice">Quantum collective computation</a> follows a joint operation between two units and what changes when one must restart. Developers can check the Rust crate in the <a href="https://github.com/getHarshOnline/Q-HENA" data-gazette-link="content:causality-project-q-hena#link-6" data-gazette-destination-kind="external">Q-HENA repository</a>. Quantum swarm coordination is not implemented yet, so today the crate only re-exports its dependencies.</p>&#10;</div></div>&#10;</details>&#10;</section>

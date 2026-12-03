@@ -68,7 +68,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -426,7 +426,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/one-experiment-through-another/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-10-09"},"description":"A common simulator transfers a decision rule between observation laws. Its error controls the change in bounded loss.","headline":"When one experiment can stand in for another","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-one-experiment-through-another","inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/","@type":"CollectionPage","identifier":"collection:causality-preservation-under-uncertainty","name":"Preservation under uncertainty","url":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/"}],"keywords":["comparison of experiments","Le Cam deficiency","simulation deficiency","common-kernel simulation","bounded-loss risk transfer"],"mainEntityOfPage":{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/one-experiment-through-another/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/"},"name":"Changing descriptions","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/"},"name":"Preservation under uncertainty","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/one-experiment-through-another/"},"name":"When one experiment can stand in for another","position":3}],"numberOfItems":3}],"name":"When one experiment can stand in for another","relatedLink":["https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/"],"url":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/one-experiment-through-another/"},"name":"When one experiment can stand in for another","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"When one experiment can stand in for another\nA decision rule expects observations from one experiment, but we can run another. To reuse the rule, we need a way to turn the available observations into the kind it expects. Matching an average output is too weak: the transformation has to work across the unknown conditions the decision is meant to distinguish.\nOne transformation across the unknown conditions\nComparing observations from two experiments introduces another promise. Let E_\\theta and F_\\theta be their observation laws under an unknown condition \\theta. A simulator K processes an observation from E to resemble one from F. It must be the same Markov kernel for every condition: a simulator given the hidden answer could manufacture precisely the evidence a decision needs.\nSuppose its uniform error is\n\n\\sup_\\theta\\operatorname{TV}(KE_\\theta,F_\\theta)\\leq\\delta.\n\nAny decision rule D designed for F can then run after K on E. With a loss in [0,1], its expected loss changes by at most \\delta in each condition. The reason is concrete: the decision and its loss together are another bounded test of the simulated law. The guarantee is about using that rule through that simulator; the two experiments themselves may differ.\nTake two stipulated binary sensors for a condition \\theta\\in\\{0,1\\}. The first reports the correct bit with probability 0.9; the second with probability 0.8. Flip the first report independently with probability 1/8. Its probability of remaining correct becomes\n\n0.9(1-1/8)+0.1(1/8)=0.8.\n\nThis one kernel simulates the second sensor exactly in both conditions. A decision rule expecting the second sensor therefore has exactly its old risk after the simulation. If the target instead reports correctly with probability 0.82, the same simulated output is within total variation 0.02 of it in either condition. Guessing the reported bit has risk 0.2 after simulation and 0.18 under the target: a difference of 0.02, meeting the bound.\nThe smallest attainable error raises a further mathematical question. Simulation deficiency is the infimum of the uniform errors over common kernels. It follows the deficiency Lucien Le Cam introduced for comparing statistical experiments. An infimum need not have a minimising kernel, so the general transfer uses a kernel within a positive tolerance of it rather than assuming an exact best simulator exists. MONAD formalises that forward guarantee. The converse, building an affordable simulator from a small decision difference, needs its own account of feasibility and resource cost.\nComposing simulators also spends an error allowance\nSuppose K simulates F from E within uniform total variation \\delta_1, and L simulates G from F within \\delta_2. Their composition obeys\n\n\\operatorname{TV}(LKE_\\theta,G_\\theta)\n\\leq \\operatorname{TV}(LKE_\\theta,LF_\\theta)+\\operatorname{TV}(LF_\\theta,G_\\theta)\n\\leq\\delta_1+\\delta_2.\n\nThe second inequality uses contraction of total variation under the same Markov kernel L. It does not let the two tolerances collapse into one. Accumulated drift asks why overlapping neighbourhoods fail to give exact classes; simulation asks whether a single admissible transformation can carry evidence into another decision problem. Keeping both the transformation and its error explicit makes the forward promise useful.\n","url":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/one-experiment-through-another/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/one-experiment-through-another/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-10-09"},"description":"A common simulator transfers a decision rule between observation laws. Its error controls the change in bounded loss.","headline":"When one experiment can stand in for another","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-one-experiment-through-another","inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/","@type":"CollectionPage","identifier":"collection:causality-preservation-under-uncertainty","name":"Preservation under uncertainty","url":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/"}],"keywords":["comparison of experiments","Le Cam deficiency","simulation deficiency","common-kernel simulation","bounded-loss risk transfer"],"mainEntityOfPage":{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/one-experiment-through-another/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/"},"name":"Changing descriptions","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/"},"name":"Preservation under uncertainty","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/one-experiment-through-another/"},"name":"When one experiment can stand in for another","position":3}],"numberOfItems":3}],"name":"When one experiment can stand in for another","relatedLink":["https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/how-tolerances-accumulate/"],"url":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/one-experiment-through-another/"},"name":"When one experiment can stand in for another","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.causality.in/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"When one experiment can stand in for another\nA decision rule expects observations from one experiment, but we can run another. To reuse the rule, we need a way to turn the available observations into the kind it expects. Matching an average output is too weak: the transformation has to work across the unknown conditions the decision is meant to distinguish.\nOne transformation across the unknown conditions\nComparing observations from two experiments introduces another promise. Let E_\\theta and F_\\theta be their observation laws under an unknown condition \\theta. A simulator K processes an observation from E to resemble one from F. It must be the same Markov kernel for every condition: a simulator given the hidden answer could manufacture precisely the evidence a decision needs.\nSuppose its uniform error is\n\n\\sup_\\theta\\operatorname{TV}(KE_\\theta,F_\\theta)\\leq\\delta.\n\nAny decision rule D designed for F can then run after K on E. With a loss in [0,1], its expected loss changes by at most \\delta in each condition. The reason is concrete: the decision and its loss together are another bounded test of the simulated law. The guarantee is about using that rule through that simulator; the two experiments themselves may differ.\nTake two stipulated binary sensors for a condition \\theta\\in\\{0,1\\}. The first reports the correct bit with probability 0.9; the second with probability 0.8. Flip the first report independently with probability 1/8. Its probability of remaining correct becomes\n\n0.9(1-1/8)+0.1(1/8)=0.8.\n\nThis one kernel simulates the second sensor exactly in both conditions. A decision rule expecting the second sensor therefore has exactly its old risk after the simulation. If the target instead reports correctly with probability 0.82, the same simulated output is within total variation 0.02 of it in either condition. Guessing the reported bit has risk 0.2 after simulation and 0.18 under the target: a difference of 0.02, meeting the bound.\nThe smallest attainable error raises a further mathematical question. Simulation deficiency is the infimum of the uniform errors over common kernels. It follows the deficiency Lucien Le Cam introduced for comparing statistical experiments. An infimum need not have a minimising kernel, so the general transfer uses a kernel within a positive tolerance of it rather than assuming an exact best simulator exists. MONAD formalises that forward guarantee. The converse, building an affordable simulator from a small decision difference, needs its own account of feasibility and resource cost.\nComposing simulators also spends an error allowance\nSuppose K simulates F from E within uniform total variation \\delta_1, and L simulates G from F within \\delta_2. Their composition obeys\n\n\\operatorname{TV}(LKE_\\theta,G_\\theta)\n\\leq \\operatorname{TV}(LKE_\\theta,LF_\\theta)+\\operatorname{TV}(LF_\\theta,G_\\theta)\n\\leq\\delta_1+\\delta_2.\n\nThe second inequality uses contraction of total variation under the same Markov kernel L. It does not let the two tolerances collapse into one. Accumulated drift asks why overlapping neighbourhoods fail to give exact classes; simulation asks whether a single admissible transformation can carry evidence into another decision problem. Keeping both the transformation and its error explicit makes the forward promise useful.\n","url":"https://causality.in/collections/changing-descriptions/preservation-under-uncertainty/one-experiment-through-another/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
   
 
   
@@ -524,7 +524,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
 
 
   
@@ -722,6 +722,27 @@
 >About</a><p class="frame__destination-description">How Causality connects changing descriptions, learning within a unit and learning among units, with experiments that test what helps.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.causality.in&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -763,7 +784,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -873,8 +894,217 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  <div class="reading-byline"><dt>By</dt> <dd>
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="cross-site"
+ data-relationship="crossing"
+
+ data-gazette-destination-site="site:getharsh"
+ data-gazette-destination-content="content:getharsh-about"
+
+
+ data-gazette-destination-theme="theme:chronicle"
+ 
+
+
+ rel="author"
+
+
+
+ aria-describedby=" crossing-description"
+>Harsh Joshi</a>
+</dd></div>
+  
+  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-10-09">9 October 2026</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=comparison%20of%20experiments" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>comparison of experiments</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=Le%20Cam%20deficiency" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>Le Cam deficiency</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=simulation%20deficiency" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>simulation deficiency</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=common-kernel%20simulation" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>common-kernel simulation</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=bounded-loss%20risk%20transfer" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>bounded-loss risk transfer</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1127,215 +1357,22 @@
   </span>
 </div>
 
-      
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
-      
+    </div>
+    <div class="reading-tail">
+    
 
 
 
 
+    
 
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="cross-site"
- data-relationship="crossing"
-
- data-gazette-destination-site="site:getharsh"
- data-gazette-destination-content="content:getharsh-about"
-
-
- data-gazette-destination-theme="theme:chronicle"
- 
-
-
- rel="author"
-
-
-
- aria-describedby=" crossing-description"
->Harsh Joshi</a>
-</dd></div>
-  
-  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-10-09">9 October 2026</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
-</dl>
-
-
-
-      
-
-
-      
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=comparison%20of%20experiments" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->comparison of experiments</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=Le%20Cam%20deficiency" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->Le Cam deficiency</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=simulation%20deficiency" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->simulation deficiency</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=common-kernel%20simulation" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->common-kernel simulation</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=bounded-loss%20risk%20transfer" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->bounded-loss risk transfer</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
+    
+    
+    
+    
+    </div>
+    </article>
+    
 
 
 
@@ -1356,8 +1393,8 @@
 
 <div class="reading-resources">
 
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="When one experiment can stand in for another" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="When one experiment can stand in for another" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
   <ul>
   
     <li class="reading-card card-surface">
@@ -1463,21 +1500,7 @@
 </div>
 
 
-      </aside>
-      
     </div>
-    
-
-
-
-
-    
-
-    
-    
-    
-    
-    </article>
     
     
     
@@ -1486,10 +1509,10 @@
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -1691,6 +1714,8 @@
         
           
             
+          
+        
           
         
           

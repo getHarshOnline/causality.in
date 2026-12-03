@@ -68,7 +68,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -426,7 +426,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-11-17"},"description":"A retention policy beats learned utility and loses to no memory: four questions examine what the completed benchmark supports.","headline":"Four questions behind a benchmark result","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:reckon-four-questions-for-an-evaluation","inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/","@type":"CollectionPage","identifier":"journey:causality-from-observation-to-evaluation","name":"From observation to evaluation","url":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/"}],"keywords":["benchmark repeatability","evaluator independence","causal grounding","test coverage","multiple comparisons"],"mainEntityOfPage":{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/evidence-and-evaluation/"},"name":"What does the measurement establish?","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/"},"name":"From observation to evaluation","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/"},"name":"Four questions behind a benchmark result","position":3}],"numberOfItems":3}],"name":"Four questions behind a benchmark result","relatedLink":["https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/causal-inference-primer/","https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/ema-vs-bayesian-updates/"],"url":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/"},"name":"Four questions behind a benchmark result","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"Four questions behind a benchmark result\nMeasured retention improved a classifier\u0027s accuracy by 2.448 percentage points over learned utility. It also lost 1.580 points against no memory. Measured retention is the policy that ranks a memory record partly by what happens when that record is removed; learned utility ranks it by a score updated from credited outcomes. Both comparisons came from the same completed Reckon experiment, and both declared intervals excluded zero. Calling the candidate “better” without naming its comparator would hide the more useful result: measurement improved one policy while a simpler control still did better.\nReckon\u0027s planned evaluation contract keeps four questions apart: repeatability, independence, grounding and coverage. They are not ingredients to average into a prettier score. Each asks what the others cannot answer.\nCan the result be repeated?\nA single favourable run cannot show how an improvement varies. Reckon\u0027s Tutor confirmation, run on a simulated student with six misunderstood concepts, fixed 256 fresh seeds before anyone looked at their outcomes, with each seed contributing a mean over five carried-memory episodes. Measured retention beat utility at two slots in fifty seeds, tied in 180 and lost in 26. Its average gain was 0.339 percentage points, with a declared 97.5% interval of 0.037–0.640 points. The average and paired trace carry different parts of the result.\nRepeated runs tell you something only when you also know what changed between them: the seed, the runtime, the model, the configuration. Replaying the same seed checks reproduction; fresh seeds test variation within the declared generator. Even deterministic reproduction answers only part of the question: a leaking test can reproduce its mistake perfectly. Repeating a result shows the procedure is steady; whether it measures the right thing is another question. The complete memory comparison gives the protocols, other controls, uncertainty and measurement cost.\nWho made the answer and who judged it?\nIf the same model generated a candidate, produced its preferred rubric and judged its output, agreement may reflect shared assumptions. Separate code, data, models or human review can reduce particular dependencies, but the actual overlap determines which independence matters. A second evaluator sharing the training examples may not supply an independent test of generalisation; a separate model with the same source assumptions may repeat the same blind spot. Opening another chat changes the session without necessarily changing either dependency. Independence has to concern the particular failure the comparison is meant to expose.\nThe distinction also applies when an agent improves its own procedure. Feedback can help propose an edit, validation can select it, and a held-out comparison can examine the selected result. Reusing the last comparison as search feedback changes its role. Pale\u0027s procedure-and-model example develops that separation around SkillOpt and a four-arm comparison; the procedure that wins validation still has to face cases it did not help select.\nWhat supports the interpretation?\nRemoving a memory record changes an outcome. That is an intervention contrast within the tested system. Calling it causal requires stating the treatment and the control, the unit that was assigned, the estimand (the effect being estimated), the identification assumptions that let the design reveal that effect, and the contamination checks between the arms. Ablation alone does not provide all of them.\nA measured contrast and a proxy such as gradient magnitude contribute different information. The proxy can help choose what to examine; normalising it into the same numeric range does not make it evidence of the mechanism.\nWhat was not tested?\nA candidate may improve the declared workload while omitting refusal cases, long inputs, resource exhaustion or recovery after interruption. An omitted case supplies no result. Tests cut short by a budget limit are particularly revealing: the comparison\u0027s coverage has become entangled with the resources needed to complete it.\nMany comparisons also change the statistical problem. At a nominal five-percent false-positive rate, one hundred independent tests under the null would produce five false positives in expectation. Declaring a multiple-testing policy is part of the experiment; choosing only the favourable pairs afterwards changes the meaning of the reported evidence.\nA worked report for the memory comparison\nThe Tutor result makes the four questions concrete. The workload asks six questions in a session about six initially misunderstood concepts, with two- and four-slot memory conditions. Each seed\u0027s five episodes carry memory forward; the independent analysis unit is the seed mean, not each of the 1,280 main episodes in a policy row and certainly not every probe.\nRepeatability names the fixed generator, retention formula, source and runtime, all 256 seeds, and the complete paired differences. At four slots, measured retention gains 0.755 percentage points over utility, with a 97.5% interval of 0.421–1.089. Both slot comparisons use the declared two-test correction. Their intervals are positive but lie below five points, which was only the effect the sample was sized to detect. That planning assumption is not an acceptance threshold for a useful system.\nIndependence distinguishes the confirmation\u0027s fresh seeds from the exploratory cases used to develop the comparison. Starting students and response randomness are paired independently of action choices, so a changed hint decision does not silently give one policy a different random stream. The outcome is scored by the simulation\u0027s cleared misconceptions, rather than by a language model judging its own teaching. These choices address particular dependencies; they do not make a small simulation representative of every learner.\nGrounding keeps the question narrow: does this implemented retention mixture improve the declared Tutor outcome over utility? Its record-removal probes copy memory into fresh episodes that use first-in-first-out (FIFO) retention as the reference, instead of continuing the live student\u0027s state. The gain belongs to the policy as a whole, so it does not give the causal contribution of each record that received credit. And because the ranking mixes utility with positive measured effects, the experiment cannot say which of the two produced the gain.\nCoverage includes all nine policies and both limited budgets, including null and adverse outcomes. It does not include arbitrary students, larger curricula, different continuation rules or a common total-compute allowance. The measured arms consume 5,790,720 extra probe episodes. At two slots, measured retention\u0027s inclusive time is about 2,087 seconds against utility\u0027s 0.772; at four, about 4,254 against 0.846. These are the recorded machine times, with probe time already inside the totals. An accuracy comparison that omits that price has left out part of what the candidate did.\nEach of the four points to a different next question. Fresh cases examine variation; a different reference intervention examines attribution; a changed curriculum examines transfer; a common compute allowance examines practical value. Combining the four into one quality score would make those distinctions harder to see.\nWhat the difference supports\nThe laboratory\u0027s memory update is itself a subject for this kind of comparison. Its score may be cheap and responsive; whether that response helps retention is another question. Repeatability, independence, grounding and coverage each name a different doubt about the answer.\nA small positive difference can survive this examination while its adoption case remains weak. A negative comparison can reveal a simpler way to do the task. An evaluation earns its value by keeping those answers visible, with the question and cost that give each one meaning.\n","url":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-11-17"},"description":"A retention policy beats learned utility and loses to no memory: four questions examine what the completed benchmark supports.","headline":"Four questions behind a benchmark result","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:reckon-four-questions-for-an-evaluation","inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/","@type":"CollectionPage","identifier":"journey:causality-from-observation-to-evaluation","name":"From observation to evaluation","url":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/"}],"keywords":["benchmark repeatability","evaluator independence","causal grounding","test coverage","multiple comparisons"],"mainEntityOfPage":{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/evidence-and-evaluation/"},"name":"What does the measurement establish?","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/"},"name":"From observation to evaluation","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/"},"name":"Four questions behind a benchmark result","position":3}],"numberOfItems":3}],"name":"Four questions behind a benchmark result","relatedLink":["https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/causal-inference-primer/","https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/ema-vs-bayesian-updates/"],"url":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/"},"name":"Four questions behind a benchmark result","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.causality.in/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"Four questions behind a benchmark result\nMeasured retention improved a classifier\u0027s accuracy by 2.448 percentage points over learned utility. It also lost 1.580 points against no memory. Measured retention is the policy that ranks a memory record partly by what happens when that record is removed; learned utility ranks it by a score updated from credited outcomes. Both comparisons came from the same completed Reckon experiment, and both declared intervals excluded zero. Calling the candidate “better” without naming its comparator would hide the more useful result: measurement improved one policy while a simpler control still did better.\nReckon\u0027s planned evaluation contract keeps four questions apart: repeatability, independence, grounding and coverage. They are not ingredients to average into a prettier score. Each asks what the others cannot answer.\nCan the result be repeated?\nA single favourable run cannot show how an improvement varies. Reckon\u0027s Tutor confirmation, run on a simulated student with six misunderstood concepts, fixed 256 fresh seeds before anyone looked at their outcomes, with each seed contributing a mean over five carried-memory episodes. Measured retention beat utility at two slots in fifty seeds, tied in 180 and lost in 26. Its average gain was 0.339 percentage points, with a declared 97.5% interval of 0.037–0.640 points. The average and paired trace carry different parts of the result.\nRepeated runs tell you something only when you also know what changed between them: the seed, the runtime, the model, the configuration. Replaying the same seed checks reproduction; fresh seeds test variation within the declared generator. Even deterministic reproduction answers only part of the question: a leaking test can reproduce its mistake perfectly. Repeating a result shows the procedure is steady; whether it measures the right thing is another question. The complete memory comparison gives the protocols, other controls, uncertainty and measurement cost.\nWho made the answer and who judged it?\nIf the same model generated a candidate, produced its preferred rubric and judged its output, agreement may reflect shared assumptions. Separate code, data, models or human review can reduce particular dependencies, but the actual overlap determines which independence matters. A second evaluator sharing the training examples may not supply an independent test of generalisation; a separate model with the same source assumptions may repeat the same blind spot. Opening another chat changes the session without necessarily changing either dependency. Independence has to concern the particular failure the comparison is meant to expose.\nThe distinction also applies when an agent improves its own procedure. Feedback can help propose an edit, validation can select it, and a held-out comparison can examine the selected result. Reusing the last comparison as search feedback changes its role. Pale\u0027s procedure-and-model example develops that separation around SkillOpt and a four-arm comparison; the procedure that wins validation still has to face cases it did not help select.\nWhat supports the interpretation?\nRemoving a memory record changes an outcome. That is an intervention contrast within the tested system. Calling it causal requires stating the treatment and the control, the unit that was assigned, the estimand (the effect being estimated), the identification assumptions that let the design reveal that effect, and the contamination checks between the arms. Ablation alone does not provide all of them.\nA measured contrast and a proxy such as gradient magnitude contribute different information. The proxy can help choose what to examine; normalising it into the same numeric range does not make it evidence of the mechanism.\nWhat was not tested?\nA candidate may improve the declared workload while omitting refusal cases, long inputs, resource exhaustion or recovery after interruption. An omitted case supplies no result. Tests cut short by a budget limit are particularly revealing: the comparison\u0027s coverage has become entangled with the resources needed to complete it.\nMany comparisons also change the statistical problem. At a nominal five-percent false-positive rate, one hundred independent tests under the null would produce five false positives in expectation. Declaring a multiple-testing policy is part of the experiment; choosing only the favourable pairs afterwards changes the meaning of the reported evidence.\nA worked report for the memory comparison\nThe Tutor result makes the four questions concrete. The workload asks six questions in a session about six initially misunderstood concepts, with two- and four-slot memory conditions. Each seed\u0027s five episodes carry memory forward; the independent analysis unit is the seed mean, not each of the 1,280 main episodes in a policy row and certainly not every probe.\nRepeatability names the fixed generator, retention formula, source and runtime, all 256 seeds, and the complete paired differences. At four slots, measured retention gains 0.755 percentage points over utility, with a 97.5% interval of 0.421–1.089. Both slot comparisons use the declared two-test correction. Their intervals are positive but lie below five points, which was only the effect the sample was sized to detect. That planning assumption is not an acceptance threshold for a useful system.\nIndependence distinguishes the confirmation\u0027s fresh seeds from the exploratory cases used to develop the comparison. Starting students and response randomness are paired independently of action choices, so a changed hint decision does not silently give one policy a different random stream. The outcome is scored by the simulation\u0027s cleared misconceptions, rather than by a language model judging its own teaching. These choices address particular dependencies; they do not make a small simulation representative of every learner.\nGrounding keeps the question narrow: does this implemented retention mixture improve the declared Tutor outcome over utility? Its record-removal probes copy memory into fresh episodes that use first-in-first-out (FIFO) retention as the reference, instead of continuing the live student\u0027s state. The gain belongs to the policy as a whole, so it does not give the causal contribution of each record that received credit. And because the ranking mixes utility with positive measured effects, the experiment cannot say which of the two produced the gain.\nCoverage includes all nine policies and both limited budgets, including null and adverse outcomes. It does not include arbitrary students, larger curricula, different continuation rules or a common total-compute allowance. The measured arms consume 5,790,720 extra probe episodes. At two slots, measured retention\u0027s inclusive time is about 2,087 seconds against utility\u0027s 0.772; at four, about 4,254 against 0.846. These are the recorded machine times, with probe time already inside the totals. An accuracy comparison that omits that price has left out part of what the candidate did.\nEach of the four points to a different next question. Fresh cases examine variation; a different reference intervention examines attribution; a changed curriculum examines transfer; a common compute allowance examines practical value. Combining the four into one quality score would make those distinctions harder to see.\nWhat the difference supports\nThe laboratory\u0027s memory update is itself a subject for this kind of comparison. Its score may be cheap and responsive; whether that response helps retention is another question. Repeatability, independence, grounding and coverage each name a different doubt about the answer.\nA small positive difference can survive this examination while its adoption case remains weak. A negative comparison can reveal a simpler way to do the task. An evaluation earns its value by keeping those answers visible, with the question and cost that give each one meaning.\n","url":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
   
 
   
@@ -524,7 +524,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
 
 
   
@@ -722,6 +722,27 @@
 >About</a><p class="frame__destination-description">How Causality connects changing descriptions, learning within a unit and learning among units, with experiments that test what helps.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.causality.in&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -763,7 +784,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -873,8 +894,217 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  <div class="reading-byline"><dt>By</dt> <dd>
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="cross-site"
+ data-relationship="crossing"
+
+ data-gazette-destination-site="site:getharsh"
+ data-gazette-destination-content="content:getharsh-about"
+
+
+ data-gazette-destination-theme="theme:chronicle"
+ 
+
+
+ rel="author"
+
+
+
+ aria-describedby=" crossing-description"
+>Harsh Joshi</a>
+</dd></div>
+  
+  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-11-17">17 November 2026</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=benchmark%20repeatability" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>benchmark repeatability</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=evaluator%20independence" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>evaluator independence</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=causal%20grounding" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>causal grounding</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=test%20coverage" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>test coverage</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=multiple%20comparisons" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>multiple comparisons</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1265,215 +1495,22 @@
   </span>
 </div>
 
-      
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
-      
+    </div>
+    <div class="reading-tail">
+    
 
 
 
 
+    
 
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="cross-site"
- data-relationship="crossing"
-
- data-gazette-destination-site="site:getharsh"
- data-gazette-destination-content="content:getharsh-about"
-
-
- data-gazette-destination-theme="theme:chronicle"
- 
-
-
- rel="author"
-
-
-
- aria-describedby=" crossing-description"
->Harsh Joshi</a>
-</dd></div>
-  
-  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-11-17">17 November 2026</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
-</dl>
-
-
-
-      
-
-
-      
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=benchmark%20repeatability" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->benchmark repeatability</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=evaluator%20independence" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->evaluator independence</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=causal%20grounding" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->causal grounding</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=test%20coverage" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->test coverage</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=multiple%20comparisons" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->multiple comparisons</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
+    
+    
+    
+    
+    </div>
+    </article>
+    
 
 
 
@@ -1501,8 +1538,8 @@
 
 <div class="reading-resources">
 
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="Four questions behind a benchmark result" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="Four questions behind a benchmark result" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
   <ul>
   
     <li class="reading-card card-surface">
@@ -1608,21 +1645,7 @@
 </div>
 
 
-      </aside>
-      
     </div>
-    
-
-
-
-
-    
-
-    
-    
-    
-    
-    </article>
     
     
     
@@ -1631,10 +1654,10 @@
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -1836,6 +1859,8 @@
         
           
             
+          
+        
           
         
           

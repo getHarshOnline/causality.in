@@ -68,7 +68,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -430,7 +430,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/the-price-of-another-question/#article","@type":"TechArticle","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-10-05"},"description":"A finite query tree finds the cheapest complete repair, rather than the cheapest first read.","headline":"The price of another question","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-the-price-of-another-question","image":[{"@type":"ImageObject","caption":"Each leaf carries the total paid along its path. Removing the second query leaves the cheap-first strategy with a cost-five branch, while a direct complete read still costs four.\n","contentUrl":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/the-price-of-another-question/query-tree.svg","description":"The query tree identifies A for one unit and either B or C for three units."}],"inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/","@type":"CollectionPage","identifier":"journey:causality-from-summary-to-repair","name":"From summary to repair","url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/"}],"keywords":["adaptive query trees","minimum repair cost","Bellman recurrence","nondestructive source access","worst-case cost"],"mainEntityOfPage":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/the-price-of-another-question/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/"},"name":"Changing descriptions","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/"},"name":"From summary to repair","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/the-price-of-another-question/"},"name":"The price of another question","position":3}],"numberOfItems":3}],"name":"The price of another question","relatedLink":["https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/","https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/"],"url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/the-price-of-another-question/"},"name":"The price of another question","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"The price of another question\nA summary can tell us that an answer is missing without supplying the answer. Repair becomes possible only when an available source can still distinguish the states that need different answers. Unlike a distinction erased without a supplement, the original source here remains available, and an observer can ask exact questions of it without changing it. The question is how much access that distinction costs. The available, nondestructive source is essential to the calculation: an experiment whose measurement alters its subject would need another model.\nA cheap first question is not the whole cost\nSuppose the hidden state is one of A, B or C. The retained summary is identical in all three cases, so identifying the state requires another read. Three source queries are available in this toy model: asking “Is it A?” costs one unit, asking “Is it B?” costs two, and reading the complete identity costs four.\nAsk the first question. If its answer is yes, stop. Otherwise ask the second:\nThe query tree identifies A for one unit and either B or C for three units.\nEach leaf carries the total paid along its path. Removing the second query leaves the cheap-first strategy with a cost-five branch, while a direct complete read still costs four.\nThe tree\u0027s worst-case cost is three, even though one branch finishes after a single read.\nNo tree can guarantee the answer within two. The first query leaves B and C unresolved, and the second alone leaves A and C unresolved. Distinguishing either remaining pair requires paying for another question. The direct identity read costs four. Three is consequently the minimum worst-case cost for this query set.\nNow remove the second query. A cheap-first strategy costs five in its unresolved branch: one for the first question, then four for the full read. Reading the full identity immediately costs four. The cheaper individual query has become the worse first choice.\nOptimise over the questions that actually remain\nLet S be the states still compatible with what is known. If the required answer is constant on S, set V(S)=0: no further query is needed. Otherwise choose an available question, pay its cost, and continue inside the subset compatible with its answer.\nFor finite states, queries and outcomes, the minimum worst-case value has the recurrence\n\nV(S)=\\min_{j\\,\\text{productive on }S}\\left[c_j+\\max_{o:S_{j,o}\\ne\\varnothing}V(S_{j,o})\\right],\n\\qquad S_{j,o}=\\{x\\in S:q_j(x)=o\\},\n\nwhere the minimum considers productive queries: those that actually split S. A query that gives the same answer throughout S can be removed from an exact nondestructive tree without losing information. Each productive branch contains fewer compatible states, providing a finite recursion even when a useful query is free.\nThis is the Bellman principle in the declared query problem. Finding the best tree can still be computationally expensive for a large finite problem.\nUnavailable information cannot be purchased with more reasoning\nIf two compatible states give the same answer to every available query but require different final answers, adaptation cannot help. They follow the same branch after every query and reach the same leaf. No correct tree exists for both.\nConversely, zero repair cost need not mean the answer was stored. A free measurement of an accessible original bit can recover that bit from a constant summary. The read is free only within the declared access model; storage, latency, permission and real instrumentation keep their own costs even when the mathematical query cost is zero.\nWorst-case and expected cost serve different promises\nOur tree costs one for A and three for B or C. With equal probabilities,\n\n\\mathbb E[\\text{cost}]=\\frac{1+3+3}{3}=\\frac73,\n\\qquad\\max_x\\text{cost}(x)=3.\n\nChanging the probabilities changes the expectation without changing that guarantee. A hard deadline may need a worst-case allowance, while a repeated operation may also care about expected expenditure. A method can be cheaper under one promise without being cheaper under the other.\nMONAD\u0027s formal repair branch establishes feasibility and minimum-cost results within exact, available-source query models. The calculation changes what it means to preserve a useful record. A summary may deliberately omit a distinction if an admitted source can recover it at an acceptable cost. That promise belongs to the summary and the access path together. When the source or query set changes, the same retained bytes can support a different answer, a more expensive one, or none at all.\n","url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/the-price-of-another-question/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/the-price-of-another-question/#article","@type":"TechArticle","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-10-05"},"description":"A finite query tree finds the cheapest complete repair, rather than the cheapest first read.","headline":"The price of another question","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-the-price-of-another-question","image":[{"@type":"ImageObject","caption":"Each leaf carries the total paid along its path. Removing the second query leaves the cheap-first strategy with a cost-five branch, while a direct complete read still costs four.\n","contentUrl":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/the-price-of-another-question/query-tree.svg","description":"The query tree identifies A for one unit and either B or C for three units."}],"inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/","@type":"CollectionPage","identifier":"journey:causality-from-summary-to-repair","name":"From summary to repair","url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/"}],"keywords":["adaptive query trees","minimum repair cost","Bellman recurrence","nondestructive source access","worst-case cost"],"mainEntityOfPage":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/the-price-of-another-question/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/"},"name":"Changing descriptions","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/"},"name":"From summary to repair","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/the-price-of-another-question/"},"name":"The price of another question","position":3}],"numberOfItems":3}],"name":"The price of another question","relatedLink":["https://causality.in/collections/changing-descriptions/from-summary-to-repair/budgeted-questions/","https://causality.in/collections/changing-descriptions/from-summary-to-repair/compression-is-a-promise/"],"url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/the-price-of-another-question/"},"name":"The price of another question","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.causality.in/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"The price of another question\nA summary can tell us that an answer is missing without supplying the answer. Repair becomes possible only when an available source can still distinguish the states that need different answers. Unlike a distinction erased without a supplement, the original source here remains available, and an observer can ask exact questions of it without changing it. The question is how much access that distinction costs. The available, nondestructive source is essential to the calculation: an experiment whose measurement alters its subject would need another model.\nA cheap first question is not the whole cost\nSuppose the hidden state is one of A, B or C. The retained summary is identical in all three cases, so identifying the state requires another read. Three source queries are available in this toy model: asking “Is it A?” costs one unit, asking “Is it B?” costs two, and reading the complete identity costs four.\nAsk the first question. If its answer is yes, stop. Otherwise ask the second:\nThe query tree identifies A for one unit and either B or C for three units.\nEach leaf carries the total paid along its path. Removing the second query leaves the cheap-first strategy with a cost-five branch, while a direct complete read still costs four.\nThe tree\u0027s worst-case cost is three, even though one branch finishes after a single read.\nNo tree can guarantee the answer within two. The first query leaves B and C unresolved, and the second alone leaves A and C unresolved. Distinguishing either remaining pair requires paying for another question. The direct identity read costs four. Three is consequently the minimum worst-case cost for this query set.\nNow remove the second query. A cheap-first strategy costs five in its unresolved branch: one for the first question, then four for the full read. Reading the full identity immediately costs four. The cheaper individual query has become the worse first choice.\nOptimise over the questions that actually remain\nLet S be the states still compatible with what is known. If the required answer is constant on S, set V(S)=0: no further query is needed. Otherwise choose an available question, pay its cost, and continue inside the subset compatible with its answer.\nFor finite states, queries and outcomes, the minimum worst-case value has the recurrence\n\nV(S)=\\min_{j\\,\\text{productive on }S}\\left[c_j+\\max_{o:S_{j,o}\\ne\\varnothing}V(S_{j,o})\\right],\n\\qquad S_{j,o}=\\{x\\in S:q_j(x)=o\\},\n\nwhere the minimum considers productive queries: those that actually split S. A query that gives the same answer throughout S can be removed from an exact nondestructive tree without losing information. Each productive branch contains fewer compatible states, providing a finite recursion even when a useful query is free.\nThis is the Bellman principle in the declared query problem. Finding the best tree can still be computationally expensive for a large finite problem.\nUnavailable information cannot be purchased with more reasoning\nIf two compatible states give the same answer to every available query but require different final answers, adaptation cannot help. They follow the same branch after every query and reach the same leaf. No correct tree exists for both.\nConversely, zero repair cost need not mean the answer was stored. A free measurement of an accessible original bit can recover that bit from a constant summary. The read is free only within the declared access model; storage, latency, permission and real instrumentation keep their own costs even when the mathematical query cost is zero.\nWorst-case and expected cost serve different promises\nOur tree costs one for A and three for B or C. With equal probabilities,\n\n\\mathbb E[\\text{cost}]=\\frac{1+3+3}{3}=\\frac73,\n\\qquad\\max_x\\text{cost}(x)=3.\n\nChanging the probabilities changes the expectation without changing that guarantee. A hard deadline may need a worst-case allowance, while a repeated operation may also care about expected expenditure. A method can be cheaper under one promise without being cheaper under the other.\nMONAD\u0027s formal repair branch establishes feasibility and minimum-cost results within exact, available-source query models. The calculation changes what it means to preserve a useful record. A summary may deliberately omit a distinction if an admitted source can recover it at an acceptable cost. That promise belongs to the summary and the access path together. When the source or query set changes, the same retained bytes can support a different answer, a more expensive one, or none at all.\n","url":"https://causality.in/collections/changing-descriptions/from-summary-to-repair/the-price-of-another-question/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
   
 
   
@@ -528,7 +528,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
 
 
   
@@ -726,6 +726,27 @@
 >About</a><p class="frame__destination-description">How Causality connects changing descriptions, learning within a unit and learning among units, with experiments that test what helps.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.causality.in&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -767,7 +788,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -877,8 +898,217 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  <div class="reading-byline"><dt>By</dt> <dd>
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="cross-site"
+ data-relationship="crossing"
+
+ data-gazette-destination-site="site:getharsh"
+ data-gazette-destination-content="content:getharsh-about"
+
+
+ data-gazette-destination-theme="theme:chronicle"
+ 
+
+
+ rel="author"
+
+
+
+ aria-describedby=" crossing-description"
+>Harsh Joshi</a>
+</dd></div>
+  
+  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-10-05">5 October 2026</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=adaptive%20query%20trees" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>adaptive query trees</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=minimum%20repair%20cost" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>minimum repair cost</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=Bellman%20recurrence" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>Bellman recurrence</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=nondestructive%20source%20access" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>nondestructive source access</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=worst-case%20cost" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>worst-case cost</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1223,215 +1453,22 @@ V(S)=\min_{j\,\text{productive on }S}\left[c_j+\max_{o:S_{j,o}\ne\varnothing}V(S
   </span>
 </div>
 
-      
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
-      
+    </div>
+    <div class="reading-tail">
+    
 
 
 
 
+    
 
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="cross-site"
- data-relationship="crossing"
-
- data-gazette-destination-site="site:getharsh"
- data-gazette-destination-content="content:getharsh-about"
-
-
- data-gazette-destination-theme="theme:chronicle"
- 
-
-
- rel="author"
-
-
-
- aria-describedby=" crossing-description"
->Harsh Joshi</a>
-</dd></div>
-  
-  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-10-05">5 October 2026</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
-</dl>
-
-
-
-      
-
-
-      
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=adaptive%20query%20trees" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->adaptive query trees</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=minimum%20repair%20cost" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->minimum repair cost</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=Bellman%20recurrence" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->Bellman recurrence</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=nondestructive%20source%20access" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->nondestructive source access</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=worst-case%20cost" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->worst-case cost</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
+    
+    
+    
+    
+    </div>
+    </article>
+    
 
 
 
@@ -1459,8 +1496,8 @@ V(S)=\min_{j\,\text{productive on }S}\left[c_j+\max_{o:S_{j,o}\ne\varnothing}V(S
 
 <div class="reading-resources">
 
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="The price of another question" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="The price of another question" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
   <ul>
   
     <li class="reading-card card-surface">
@@ -1598,21 +1635,7 @@ V(S)=\min_{j\,\text{productive on }S}\left[c_j+\max_{o:S_{j,o}\ne\varnothing}V(S
 </div>
 
 
-      </aside>
-      
     </div>
-    
-
-
-
-
-    
-
-    
-    
-    
-    
-    </article>
     
     
     
@@ -1621,10 +1644,10 @@ V(S)=\min_{j\,\text{productive on }S}\left[c_j+\max_{o:S_{j,o}\ne\varnothing}V(S
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -1835,6 +1858,8 @@ V(S)=\min_{j\,\text{productive on }S}\left[c_j+\max_{o:S_{j,o}\ne\varnothing}V(S
         
           
             
+          
+        
           
         
           

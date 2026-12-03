@@ -68,7 +68,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -426,7 +426,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/changing-descriptions/which-factors-did-we-recover/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-09-25"},"description":"Independent latent coordinates and perfect reconstruction need not identify the quantities we intended to describe.","headline":"Which factors did we recover?","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-which-factors-did-we-recover","inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/changing-descriptions/","@type":"CollectionPage","identifier":"collection:causality-changing-descriptions","name":"Changing descriptions","url":"https://causality.in/collections/changing-descriptions/"}],"keywords":["latent-factor identification","observation-preserving transformations","disentanglement","controlled interventions","modelling contracts"],"mainEntityOfPage":{"@id":"https://causality.in/collections/changing-descriptions/which-factors-did-we-recover/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/"},"name":"Changing descriptions","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/which-factors-did-we-recover/"},"name":"Which factors did we recover?","position":2}],"numberOfItems":2}],"name":"Which factors did we recover?","relatedLink":["https://causality.in/collections/changing-descriptions/when-the-description-must-change/"],"url":"https://causality.in/collections/changing-descriptions/which-factors-did-we-recover/"},"mentions":[{"@id":"https://causality.in/monad/#entity","@type":"ResearchProject","description":"A calculus for preserving, compressing and changing what a description can express.","http://purl.org/dc/terms/isPartOf":[{"@id":"https://causality.in/#entity"},{"@id":"https://causality.in/#brand"}],"http://purl.org/dc/terms/relation":{"@id":"https://github.com/getHarshOnline/MONAD","@type":"SoftwareSourceCode","about":{"@id":"https://causality.in/monad/#entity"},"author":{"@id":"https://getharsh.in/#person"},"citation":{"@id":"https://github.com/getHarshOnline/MONAD/blob/main/CITATION.cff"},"codeRepository":"https://github.com/getHarshOnline/MONAD","copyrightHolder":{"@id":"https://rawthoughts.in/#organization"},"license":{"@id":"https://github.com/getHarshOnline/MONAD/blob/main/LICENSE"}},"identifier":"project:monad","name":"MONAD","subjectOf":[{"@id":"https://causality.in/monad/","@type":"CollectionPage","identifier":"content:causality-project-monad","name":"MONAD","url":"https://causality.in/monad/"},{"@id":"https://causality.in/monad/descriptions-and-repair/#article","identifier":"content:monad-docs","name":"Descriptions and repair","url":"https://causality.in/monad/descriptions-and-repair/"},{"@id":"https://causality.in/monad/mentions/","@type":"CollectionPage","identifier":"content:monad-mentions","name":"MONAD mentions","url":"https://causality.in/monad/mentions/"},{"@id":"https://github.com/getHarshOnline/MONAD/releases/download/v0.1.0/MONAD.pdf","@type":"ScholarlyArticle","about":{"@id":"https://causality.in/monad/#entity"},"name":"MONAD: Minimal Ontological Notions for Axiomatic Distinction","url":"https://github.com/getHarshOnline/MONAD/releases/download/v0.1.0/MONAD.pdf"},{"@id":"https://docs.causality.in/monad/overview","@type":"WebPage","name":"MONAD","url":"https://docs.causality.in/monad/overview"}]}],"name":"Which factors did we recover?","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"Which factors did we recover?\nA model reconstructs the observations perfectly, and its learned coordinates are independent. We would like to call those coordinates the underlying factors. The fit can be perfect and the difficulty still there: another set of coordinates may satisfy the same observational tests while mixing the quantities we intended to separate.\nThe observed distribution leaves a choice\nEven an unlimited collection of the same kind of observation may leave the intended factors unidentified. Locatello and colleagues\u0027 2019 result concerns latent generative models with more than one factor and a factorised prior admitting a density. They construct invertible, entangling changes of latent coordinates which, with the corresponding change of decoder, preserve the observed distribution. A representation separating the original factors can mix the transformed ones. Identifying the intended factors therefore needs information beyond that observed distribution, such as explicit model and data biases or supervision. The result is specific to that class of models: other representation-learning problems, and MONAD, need their own analysis.\nA finite illustration makes the ambiguity visible without reproducing that continuous construction. Let two independent fair bits be U and V. Describe the same four states either by (U,V) or by (A,B)=(U\\mathbin{\\oplus}V,V), where \\oplus is exclusive-or:\nOriginal coordinates (U,V)\tChanged coordinates (A,B)\tProbability\t\n(0,0)\t(0,0)\t1/4\t\n(0,1)\t(1,1)\t1/4\t\n(1,0)\t(1,0)\t1/4\t\n(1,1)\t(0,1)\t1/4\t\nBoth coordinate pairs are uniform and independent. The inverse U=A\\oplus B, V=B lets a decoder reconstruct exactly the same observations. Independence and reconstruction therefore cannot tell us whether the first coordinate means U or parity. Yet changing V while holding U fixed changes both A and B. An observed, controlled change to the named factor supplies a comparison absent from the four observational frequencies.\nFor a modelling contract, that extra information has a concrete job. A label can associate a coordinate with a named quantity; a restricted model family can encode an assumption about how the quantities combine; an intervention witness can show what changes when one of them is altered. Each may exclude alternatives, under its own conditions. A useful test keeps an observation-preserving alternative beside the preferred account and asks which supplied evidence actually separates them. Choosing the questions after seeing the representation could otherwise make the representation pass a contract whose meaning it helped invent.\nMeaning has to enter somewhere\nThe inventory example behind a change of description names stock, compatibility and inspection because the problem already tells us what those quantities mean. A representation learner does not inherit that interpretation merely by finding three coordinates. The source of the names and relevant interventions is part of the modelling problem.\nThis is a narrower question than whether a description needs another carrier. It can arise with two invertibly related descriptions of exactly the same states. They explain the observations equally well and respond differently to a named intervention. A test of factor recovery therefore has to say what information fixes the intended factors, and whether that information actually excludes the alternative representation.\n","url":"https://causality.in/collections/changing-descriptions/which-factors-did-we-recover/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/changing-descriptions/which-factors-did-we-recover/#article","@type":"Article","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-09-25"},"description":"Independent latent coordinates and perfect reconstruction need not identify the quantities we intended to describe.","headline":"Which factors did we recover?","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:monad-which-factors-did-we-recover","inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/changing-descriptions/","@type":"CollectionPage","identifier":"collection:causality-changing-descriptions","name":"Changing descriptions","url":"https://causality.in/collections/changing-descriptions/"}],"keywords":["latent-factor identification","observation-preserving transformations","disentanglement","controlled interventions","modelling contracts"],"mainEntityOfPage":{"@id":"https://causality.in/collections/changing-descriptions/which-factors-did-we-recover/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/"},"name":"Changing descriptions","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/changing-descriptions/which-factors-did-we-recover/"},"name":"Which factors did we recover?","position":2}],"numberOfItems":2}],"name":"Which factors did we recover?","relatedLink":["https://causality.in/collections/changing-descriptions/when-the-description-must-change/"],"url":"https://causality.in/collections/changing-descriptions/which-factors-did-we-recover/"},"mentions":[{"@id":"https://causality.in/monad/#entity","@type":"ResearchProject","description":"A calculus for preserving, compressing and changing what a description can express.","http://purl.org/dc/terms/isPartOf":[{"@id":"https://causality.in/#entity"},{"@id":"https://causality.in/#brand"}],"http://purl.org/dc/terms/relation":{"@id":"https://github.com/getHarshOnline/MONAD","@type":"SoftwareSourceCode","about":{"@id":"https://causality.in/monad/#entity"},"author":{"@id":"https://getharsh.in/#person"},"citation":{"@id":"https://github.com/getHarshOnline/MONAD/blob/main/CITATION.cff"},"codeRepository":"https://github.com/getHarshOnline/MONAD","copyrightHolder":{"@id":"https://rawthoughts.in/#organization"},"license":{"@id":"https://github.com/getHarshOnline/MONAD/blob/main/LICENSE"}},"identifier":"project:monad","name":"MONAD","subjectOf":[{"@id":"https://causality.in/monad/","@type":"CollectionPage","identifier":"content:causality-project-monad","name":"MONAD","url":"https://causality.in/monad/"},{"@id":"https://causality.in/monad/descriptions-and-repair/#article","identifier":"content:monad-docs","name":"Descriptions and repair","url":"https://causality.in/monad/descriptions-and-repair/"},{"@id":"https://causality.in/monad/mentions/","@type":"CollectionPage","identifier":"content:monad-mentions","name":"MONAD mentions","url":"https://causality.in/monad/mentions/"},{"@id":"https://github.com/getHarshOnline/MONAD/releases/download/v0.1.0/MONAD.pdf","@type":"ScholarlyArticle","about":{"@id":"https://causality.in/monad/#entity"},"name":"MONAD: Minimal Ontological Notions for Axiomatic Distinction","url":"https://github.com/getHarshOnline/MONAD/releases/download/v0.1.0/MONAD.pdf"},{"@id":"https://docs.causality.in/monad/overview","@type":"WebPage","name":"MONAD","url":"https://docs.causality.in/monad/overview"}]}],"name":"Which factors did we recover?","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.causality.in/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"Which factors did we recover?\nA model reconstructs the observations perfectly, and its learned coordinates are independent. We would like to call those coordinates the underlying factors. The fit can be perfect and the difficulty still there: another set of coordinates may satisfy the same observational tests while mixing the quantities we intended to separate.\nThe observed distribution leaves a choice\nEven an unlimited collection of the same kind of observation may leave the intended factors unidentified. Locatello and colleagues\u0027 2019 result concerns latent generative models with more than one factor and a factorised prior admitting a density. They construct invertible, entangling changes of latent coordinates which, with the corresponding change of decoder, preserve the observed distribution. A representation separating the original factors can mix the transformed ones. Identifying the intended factors therefore needs information beyond that observed distribution, such as explicit model and data biases or supervision. The result is specific to that class of models: other representation-learning problems, and MONAD, need their own analysis.\nA finite illustration makes the ambiguity visible without reproducing that continuous construction. Let two independent fair bits be U and V. Describe the same four states either by (U,V) or by (A,B)=(U\\mathbin{\\oplus}V,V), where \\oplus is exclusive-or:\nOriginal coordinates (U,V)\tChanged coordinates (A,B)\tProbability\t\n(0,0)\t(0,0)\t1/4\t\n(0,1)\t(1,1)\t1/4\t\n(1,0)\t(1,0)\t1/4\t\n(1,1)\t(0,1)\t1/4\t\nBoth coordinate pairs are uniform and independent. The inverse U=A\\oplus B, V=B lets a decoder reconstruct exactly the same observations. Independence and reconstruction therefore cannot tell us whether the first coordinate means U or parity. Yet changing V while holding U fixed changes both A and B. An observed, controlled change to the named factor supplies a comparison absent from the four observational frequencies.\nFor a modelling contract, that extra information has a concrete job. A label can associate a coordinate with a named quantity; a restricted model family can encode an assumption about how the quantities combine; an intervention witness can show what changes when one of them is altered. Each may exclude alternatives, under its own conditions. A useful test keeps an observation-preserving alternative beside the preferred account and asks which supplied evidence actually separates them. Choosing the questions after seeing the representation could otherwise make the representation pass a contract whose meaning it helped invent.\nMeaning has to enter somewhere\nThe inventory example behind a change of description names stock, compatibility and inspection because the problem already tells us what those quantities mean. A representation learner does not inherit that interpretation merely by finding three coordinates. The source of the names and relevant interventions is part of the modelling problem.\nThis is a narrower question than whether a description needs another carrier. It can arise with two invertibly related descriptions of exactly the same states. They explain the observations equally well and respond differently to a named intervention. A test of factor recovery therefore has to say what information fixes the intended factors, and whether that information actually excludes the alternative representation.\n","url":"https://causality.in/collections/changing-descriptions/which-factors-did-we-recover/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
   
 
   
@@ -524,7 +524,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
 
 
   
@@ -722,6 +722,27 @@
 >About</a><p class="frame__destination-description">How Causality connects changing descriptions, learning within a unit and learning among units, with experiments that test what helps.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.causality.in&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -763,7 +784,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -843,8 +864,217 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  <div class="reading-byline"><dt>By</dt> <dd>
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="cross-site"
+ data-relationship="crossing"
+
+ data-gazette-destination-site="site:getharsh"
+ data-gazette-destination-content="content:getharsh-about"
+
+
+ data-gazette-destination-theme="theme:chronicle"
+ 
+
+
+ rel="author"
+
+
+
+ aria-describedby=" crossing-description"
+>Harsh Joshi</a>
+</dd></div>
+  
+  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-09-25">25 September 2026</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=latent-factor%20identification" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>latent-factor identification</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=observation-preserving%20transformations" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>observation-preserving transformations</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=disentanglement" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>disentanglement</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=controlled%20interventions" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>controlled interventions</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=modelling%20contracts" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>modelling contracts</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1145,215 +1375,22 @@
   </span>
 </div>
 
-      
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
-      
+    </div>
+    <div class="reading-tail">
+    
 
 
 
 
+    
 
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="cross-site"
- data-relationship="crossing"
-
- data-gazette-destination-site="site:getharsh"
- data-gazette-destination-content="content:getharsh-about"
-
-
- data-gazette-destination-theme="theme:chronicle"
- 
-
-
- rel="author"
-
-
-
- aria-describedby=" crossing-description"
->Harsh Joshi</a>
-</dd></div>
-  
-  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-09-25">25 September 2026</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
-</dl>
-
-
-
-      
-
-
-      
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>5</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=latent-factor%20identification" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->latent-factor identification</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=observation-preserving%20transformations" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->observation-preserving transformations</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=disentanglement" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->disentanglement</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=controlled%20interventions" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->controlled interventions</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=modelling%20contracts" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->modelling contracts</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
+    
+    
+    
+    
+    </div>
+    </article>
+    
 
 
 
@@ -1378,8 +1415,8 @@
 
 <div class="reading-resources">
 
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="Which factors did we recover?" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="Which factors did we recover?" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
   <ul>
   
     <li class="reading-card card-surface">
@@ -1549,21 +1586,7 @@
 </div>
 
 
-      </aside>
-      
     </div>
-    
-
-
-
-
-    
-
-    
-    
-    
-    
-    </article>
     
     
     
@@ -1572,10 +1595,10 @@
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -1777,6 +1800,8 @@
         
           
             
+          
+        
           
         
           

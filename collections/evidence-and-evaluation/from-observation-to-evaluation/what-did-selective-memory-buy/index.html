@@ -68,7 +68,7 @@
 
   
     
-  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon-placeholder.svg">
+  <link rel="icon" href="https:&#x2F;&#x2F;causality.in&#x2F;assets&#x2F;site-icon.png">
     
   
   
@@ -426,7 +426,7 @@
   
 
   
-  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/what-did-selective-memory-buy/#article","@type":"TechArticle","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-11-18"},"description":"Reckon\u0027s completed memory experiments find small gains, a loss against no memory, and a large price for measuring which records to retain.","headline":"What did selective memory buy?","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:reckon-memory-comparison","inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/","@type":"CollectionPage","identifier":"journey:causality-from-observation-to-evaluation","name":"From observation to evaluation","url":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/"}],"keywords":["memory retention experiments","probe cost","paired comparisons","continual learning","literal recall","TextWorld"],"mainEntityOfPage":{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/what-did-selective-memory-buy/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/evidence-and-evaluation/"},"name":"What does the measurement establish?","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/"},"name":"From observation to evaluation","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/what-did-selective-memory-buy/"},"name":"What did selective memory buy?","position":3}],"numberOfItems":3}],"name":"What did selective memory buy?","relatedLink":["https://causality.in/reckon/compare-replay-budgets/","https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/ema-vs-bayesian-updates/","https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/"],"url":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/what-did-selective-memory-buy/"},"name":"What did selective memory buy?","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"What did selective memory buy?\nA memory policy can spend more time discovering which record to keep than the task spends using it. That is what makes the first completed Reckon comparisons interesting. Measuring record removal sometimes improved the outcome over learned utility. In one classification workload it still lost to using no memory. In a text-game diagnostic it matched the simpler first-in-first-out policy\u0027s wins while paying for thousands of extra replays.\nThe research question is whether a limited memory can retain what measurably changes an answer, at a price worth paying. A positive difference answers only part of that question. The outcome, the comparator, the measurement process and its cost have to travel together.\nWhat the policies were allowed to remember\nThese experiments compare nine policies. No memory discards each new admission before it can be retrieved; full memory has enough capacity to avoid pruning in the declared workload. The limited policies choose which record to discard by age (FIFO), last use (LRU), seeded randomness, an explicitly supplied importance score, learned utility, Diversity (which favours coverage across record types), or measured retention. Full capacity is a reference, not a claim that storing more always improves the answer.\nLearned utility updates a record\u0027s score from credited outcomes. Measured retention mixes that utility with a bonus for a positive record-removal estimate, per byte; the estimate is the measured difference in outcome between a reference run and the same run with that record removed, positive when removal made the outcome worse. The experiments retain negative and zero estimates even though the ranking gives only positive estimates that bonus. A comparison between these policies therefore tests the implemented mixture; it does not isolate measurement from utility or establish that every useful record received the right score.\nTutor and Continual copy the current memory into fresh task episodes, then compare keeping it with removing a named record under a FIFO reference policy. Their probes do not continue the live student\u0027s or classifier\u0027s hidden state. Conversation and TextWorld instead reconstruct the actual episode prefix and earlier removals, compare FIFO at the pending write with removing a candidate first, then continue both under FIFO. The FIFO baseline may itself remove that candidate. These are different interventions, not interchangeable estimates of a record\u0027s universal value.\nSmall tutoring gains had a large price\nThe Tutor workload starts with six misunderstood concepts and asks six questions in a session. Each of 256 fresh outer seeds supplies five episodes with carried memory. The outcome is the fraction of those misconceptions cleared, averaged within the seed. At two slots, measured retention clears 33.320% on average, versus utility\u0027s 32.982%; at four, the figures are 36.823% and 36.068%.\nThe paired gains are 0.339 and 0.755 percentage points. Their declared 97.5% intervals are 0.037–0.640 and 0.421–1.089 points. Both exclude zero under the two-comparison correction, and both lie wholly below five points, which was only the effect the sample was sized to detect. That planning value was an analyst\u0027s detectability target, not an accepted threshold for adoption.\nAt two slots, fifty seeds improve, 180 tie and 26 worsen. At four, 74 improve, 157 tie and 25 worsen. The average preserves a small positive effect while the paired outcomes show how unevenly it occurs. Acquiring those measurements used 5,790,720 additional probe episodes across the two measured arms. A small gain can be statistically distinguishable and still leave its practical value unanswered. Four questions behind a benchmark result reads this Tutor confirmation for what can be repeated, who judged it, what supports its interpretation and what it left untested.\nClassification improved against utility and lost against no memory\nThe Continual workload trains a small classifier across three tasks, with replay opportunities for retained examples. The confirmation uses 64 fresh seeds, each averaged over three carried episodes. At two slots, measured retention reaches 85.556% accuracy, utility 83.108%, and no memory 87.135%.\nMeasured retention gains 2.448 percentage points over utility, with a corrected interval of 1.739–3.156. Against no memory it loses 1.580 points, with interval −2.193 to −0.967. Both declared contrasts exclude zero, in opposite directions. Reporting only the first would turn an improvement over one weak comparator into a misleading account of the whole experiment.\nAll one-slot limited policies produce identical seed outcomes because a new admission leaves only one retained candidate to remove. The measured policy nevertheless pays for probing that sole candidate. At two slots it has a real choice, and its probes reach carried records, yet it takes about 1,408 times utility\u0027s inclusive elapsed time on this machine. The result points to the representation, the replay rule and the comparison workload as the things to investigate; choosing what to remember earns nothing just by being selective.\nLiteral recall shows a gain, but the other controls still matter\nConversation uses an eight-step scripted controller whose final answer is scored for literal constraint recall. Across 256 fresh outer seeds, measured retention improves over utility by 6.185 points at two slots and 4.883 at four. The corresponding corrected intervals are 4.045–8.325 and 3.016–6.749 points.\nAt two slots, however, LRU recalls 24.349% on average, compared with measured retention\u0027s 16.927%. At four, measured retention reaches 77.604%, utility 72.721%, and LRU 71.745%. Full memory recalls everything; no memory recalls nothing. The declared tests establish the two comparisons against utility. The other means describe the tested alternatives without supplying additional significance tests or a universal ranking.\nThe measured arms add 26,972 replay episodes and take about 74 and 117 times utility\u0027s inclusive time. The controller is scripted, and the endpoint is literal recall. A gain here does not measure the reasoning quality of an arbitrary language model.\nA text-game diagnostic exposes another limit\nThe later TextWorld diagnostic uses sixteen fresh generated games and a repaired controller that follows visible instructions and retrieved action history. Full memory wins fifteen of sixteen. Measured retention wins one at two slots and three at four, matching FIFO\u0027s complete score vectors. Random retention wins four games at four slots; utility wins zero and two.\nThese are descriptive outcomes, with no confirmation test or confidence interval. The measured policy improves over utility by one seed at each budget, adds 10,672 replays, and takes about 266 and 469 times utility\u0027s recorded inclusive time. Early timings overlapped other local work, so those ratios are observations of that run rather than an isolated hardware benchmark.\nCapacity and language both matter. The normal third instruction needs the goal and two earlier action records; two slots cannot hold all three. Four slots can, but repeated descriptions and inventory compete for that allowance. Two generated quests need only two actions despite the three-command generation setting. In this diagnostic, even full memory failed one case because the controller misread an insertion instruction. Another full-memory win took seventeen commands after an earlier instruction-grounding failure. Since then the parser tells the requested action apart from clauses describing steps already done. Regression checks cover those two parsing repairs.\nOf 5,336 candidate-removal pairs, five have positive signed effects, three negative and 5,328 zero. The negative cases retain an especially useful distinction: removing a candidate lets the FIFO continuation win, but the main ranking removes a different record. The recorded effects expose something the default scoring rule does not exploit. A zero final-score effect also need not mean that intermediate actions were unchanged or that the record is irrelevant under every continuation.\nA subsequent four-game development used the repaired parser to compare that default rule with an optional rule that selects a removal when its measured continuation improves on FIFO. At four slots the optional rule won one game; default measured retention, FIFO and utility won none. Seeded random won the same game. Every limited policy scored zero at two slots, while full memory won all four games in three actions each. The two measured rules together added 5,408 replays. The optional rule\u0027s one improving selection kept the goal for the next action, then lost it before the third; its eventual win came through a six-action fallback. Four games, with random matching the one win, say little about retention in general. Every rule ran under the repaired controller, so they say nothing about what repairing the parser bought.\nPut measurement on the same bill\nThe counts below belong to the measured arms. Each row\u0027s elapsed time already includes its probes or replays. Adding the two time columns would charge that work twice.\nWorkload\tSlots\tMain episodes\tExtra probe or replay episodes\tInclusive seconds\tProbe or replay seconds\t\nTutor\t2\t1,280\t2,096,128\t2,087.329\t2,086.370\t\nTutor\t4\t1,280\t3,694,592\t4,253.775\t4,252.780\t\nContinual\t1\t192\t113,792\t301.467\t301.022\t\nContinual\t2\t192\t246,528\t618.282\t617.819\t\nConversation\t2\t256\t10,356\t17.000\t16.673\t\nConversation\t4\t256\t16,616\t30.840\t30.464\t\nTextWorld\t2\t16\t3,912\t1,028.318\t1,024.377\t\nTextWorld\t4\t16\t6,760\t1,803.517\t1,799.584\t\nThose are episode-execution timings. Saving and checking the result files adds work outside them; TextWorld\u0027s game preparation is also separate. Store byte and slot counts describe retained record payloads, not process memory or every probe\u0027s working storage. The full policy outcomes, seed spreads and costs are in the notes; the saved notebook recomputes the reported gain and cost comparisons from the retained summaries.\nWhat a useful next comparison has to preserve\nThese findings give the laboratory a real answer to build on. Tutor and Conversation establish gains against their declared utility comparators. Continual establishes a gain against utility and a loss against no memory. TextWorld provides diagnostic cases where a simpler policy gets the same wins for far less work. Changing the workload, controller or retention rule can be worthwhile precisely because those differences now have identifiable causes to investigate.\nA revised method needs a separately declared comparison on fresh cases, with the old adverse and null outcomes still visible. The three-seed FIFO replay-budget example asks a separate question about capacity; it is not a confirmation of these policy results. KeyDoor and Bandit, the two control tasks of a separate diagnostic, cannot rank the policies either: every policy with at least one slot keeps the current cue until it is used, so all of them score the same.\nThe stronger question is whether a policy improves the answer under a common total resource allowance, including the work spent deciding what to remember. Until that comparison is made useful, an expensive measurement is evidence to understand, not a reason to deploy its winner.\nReckon, Tutor confirmation completed 15 November 2026, result eef872b88357, source 3d3aea6. The benchmark manual identifies the fixed protocol, all 256 seeds and retained results. The analysis unit is a seed\u0027s mean over five episodes; the inner probes use fresh FIFO-reference tasks.\nReckon, Continual confirmation completed 16 November 2026, result 7e2728490cc1, source adad858. The benchmark manual preserves both primary contrasts, 64 seed means over three episodes, and full measurement cost.\nReckon, Conversation confirmation completed 16 November 2026, result df3d0053c39f, protocol source e60a4a2. The notebook guide distinguishes the 256-seed confirmation from calibration and earlier read-boundary ablations. Each candidate has one deterministic replay pair; inferential intervals concern outer-seed policy differences.\nReckon, TextWorld retention diagnostic completed 16 November 2026, result 6676e6a9ecd8, source dc90275. The notebook guide preserves the sixteen cases, controller limits and complete costs. These games use live environments and a scripted controller, with no model call or hidden solution.\n","url":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/what-did-selective-memory-buy/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
+  <script type="application/ld+json">{"@context":{"@version":1.1,"@vocab":"https://schema.org/","url":{"@id":"https://schema.org/url","@type":"@id"}},"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/what-did-selective-memory-buy/#article","@type":"TechArticle","author":[{"@id":"https://getharsh.in/#person","@type":"Person","identifier":"person:harsh","name":"Harsh Joshi","sameAs":[{"@id":"https://github.com/getHarsh"},{"@id":"https://www.instagram.com/blog.getharsh.in/"},{"@id":"https://www.linkedin.com/in/getharsh/"},{"@id":"https://getharsh.medium.com/"},{"@id":"https://www.youtube.com/@getHarshOnline"},{"@id":"https://x.com/getHarshOnline"}],"url":"https://getharsh.in/about/"}],"creativeWorkStatus":"published","dateModified":{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2026-11-28T10:32:50+05:30"},"datePublished":{"@type":"http://www.w3.org/2001/XMLSchema#date","@value":"2026-11-18"},"description":"Reckon\u0027s completed memory experiments find small gains, a loss against no memory, and a large price for measuring which records to retain.","headline":"What did selective memory buy?","http://www.w3.org/ns/prov#wasGeneratedBy":{"@type":"http://www.w3.org/ns/prov#Activity","http://www.w3.org/ns/prov#used":[{"@id":"https://rawthoughts.in/gazette/"},{"@id":"https://github.com/getHarshOnline/gazette-theme-lattice"}]},"identifier":"content:reckon-memory-comparison","inLanguage":"en","isPartOf":[{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/","@type":"CollectionPage","identifier":"journey:causality-from-observation-to-evaluation","name":"From observation to evaluation","url":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/"}],"keywords":["memory retention experiments","probe cost","paired comparisons","continual learning","literal recall","TextWorld"],"mainEntityOfPage":{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/what-did-selective-memory-buy/","@type":"WebPage","breadcrumb":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://causality.in/collections/evidence-and-evaluation/"},"name":"What does the measurement establish?","position":1},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/"},"name":"From observation to evaluation","position":2},{"@type":"ListItem","item":{"@id":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/what-did-selective-memory-buy/"},"name":"What did selective memory buy?","position":3}],"numberOfItems":3}],"name":"What did selective memory buy?","relatedLink":["https://causality.in/reckon/compare-replay-budgets/","https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/ema-vs-bayesian-updates/","https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/four-questions-for-an-evaluation/"],"url":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/what-did-selective-memory-buy/"},"name":"What did selective memory buy?","potentialAction":[{"@type":"ViewAction","target":"https://rawthoughts.in/services/"},{"@type":"CommunicateAction","name":"Contact","target":"https://meet.causality.in/"}],"publisher":{"@id":"https://rawthoughts.in/#organization","@type":"Organization","identifier":"organization:rtepl","name":"RawThoughts Enterprises Private Limited","sameAs":[{"@id":"https://github.com/getHarshOnline"}],"url":"https://rawthoughts.in/"},"text":"What did selective memory buy?\nA memory policy can spend more time discovering which record to keep than the task spends using it. That is what makes the first completed Reckon comparisons interesting. Measuring record removal sometimes improved the outcome over learned utility. In one classification workload it still lost to using no memory. In a text-game diagnostic it matched the simpler first-in-first-out policy\u0027s wins while paying for thousands of extra replays.\nThe research question is whether a limited memory can retain what measurably changes an answer, at a price worth paying. A positive difference answers only part of that question. The outcome, the comparator, the measurement process and its cost have to travel together.\nWhat the policies were allowed to remember\nThese experiments compare nine policies. No memory discards each new admission before it can be retrieved; full memory has enough capacity to avoid pruning in the declared workload. The limited policies choose which record to discard by age (FIFO), last use (LRU), seeded randomness, an explicitly supplied importance score, learned utility, Diversity (which favours coverage across record types), or measured retention. Full capacity is a reference, not a claim that storing more always improves the answer.\nLearned utility updates a record\u0027s score from credited outcomes. Measured retention mixes that utility with a bonus for a positive record-removal estimate, per byte; the estimate is the measured difference in outcome between a reference run and the same run with that record removed, positive when removal made the outcome worse. The experiments retain negative and zero estimates even though the ranking gives only positive estimates that bonus. A comparison between these policies therefore tests the implemented mixture; it does not isolate measurement from utility or establish that every useful record received the right score.\nTutor and Continual copy the current memory into fresh task episodes, then compare keeping it with removing a named record under a FIFO reference policy. Their probes do not continue the live student\u0027s or classifier\u0027s hidden state. Conversation and TextWorld instead reconstruct the actual episode prefix and earlier removals, compare FIFO at the pending write with removing a candidate first, then continue both under FIFO. The FIFO baseline may itself remove that candidate. These are different interventions, not interchangeable estimates of a record\u0027s universal value.\nSmall tutoring gains had a large price\nThe Tutor workload starts with six misunderstood concepts and asks six questions in a session. Each of 256 fresh outer seeds supplies five episodes with carried memory. The outcome is the fraction of those misconceptions cleared, averaged within the seed. At two slots, measured retention clears 33.320% on average, versus utility\u0027s 32.982%; at four, the figures are 36.823% and 36.068%.\nThe paired gains are 0.339 and 0.755 percentage points. Their declared 97.5% intervals are 0.037–0.640 and 0.421–1.089 points. Both exclude zero under the two-comparison correction, and both lie wholly below five points, which was only the effect the sample was sized to detect. That planning value was an analyst\u0027s detectability target, not an accepted threshold for adoption.\nAt two slots, fifty seeds improve, 180 tie and 26 worsen. At four, 74 improve, 157 tie and 25 worsen. The average preserves a small positive effect while the paired outcomes show how unevenly it occurs. Acquiring those measurements used 5,790,720 additional probe episodes across the two measured arms. A small gain can be statistically distinguishable and still leave its practical value unanswered. Four questions behind a benchmark result reads this Tutor confirmation for what can be repeated, who judged it, what supports its interpretation and what it left untested.\nClassification improved against utility and lost against no memory\nThe Continual workload trains a small classifier across three tasks, with replay opportunities for retained examples. The confirmation uses 64 fresh seeds, each averaged over three carried episodes. At two slots, measured retention reaches 85.556% accuracy, utility 83.108%, and no memory 87.135%.\nMeasured retention gains 2.448 percentage points over utility, with a corrected interval of 1.739–3.156. Against no memory it loses 1.580 points, with interval −2.193 to −0.967. Both declared contrasts exclude zero, in opposite directions. Reporting only the first would turn an improvement over one weak comparator into a misleading account of the whole experiment.\nAll one-slot limited policies produce identical seed outcomes because a new admission leaves only one retained candidate to remove. The measured policy nevertheless pays for probing that sole candidate. At two slots it has a real choice, and its probes reach carried records, yet it takes about 1,408 times utility\u0027s inclusive elapsed time on this machine. The result points to the representation, the replay rule and the comparison workload as the things to investigate; choosing what to remember earns nothing just by being selective.\nLiteral recall shows a gain, but the other controls still matter\nConversation uses an eight-step scripted controller whose final answer is scored for literal constraint recall. Across 256 fresh outer seeds, measured retention improves over utility by 6.185 points at two slots and 4.883 at four. The corresponding corrected intervals are 4.045–8.325 and 3.016–6.749 points.\nAt two slots, however, LRU recalls 24.349% on average, compared with measured retention\u0027s 16.927%. At four, measured retention reaches 77.604%, utility 72.721%, and LRU 71.745%. Full memory recalls everything; no memory recalls nothing. The declared tests establish the two comparisons against utility. The other means describe the tested alternatives without supplying additional significance tests or a universal ranking.\nThe measured arms add 26,972 replay episodes and take about 74 and 117 times utility\u0027s inclusive time. The controller is scripted, and the endpoint is literal recall. A gain here does not measure the reasoning quality of an arbitrary language model.\nA text-game diagnostic exposes another limit\nThe later TextWorld diagnostic uses sixteen fresh generated games and a repaired controller that follows visible instructions and retrieved action history. Full memory wins fifteen of sixteen. Measured retention wins one at two slots and three at four, matching FIFO\u0027s complete score vectors. Random retention wins four games at four slots; utility wins zero and two.\nThese are descriptive outcomes, with no confirmation test or confidence interval. The measured policy improves over utility by one seed at each budget, adds 10,672 replays, and takes about 266 and 469 times utility\u0027s recorded inclusive time. Early timings overlapped other local work, so those ratios are observations of that run rather than an isolated hardware benchmark.\nCapacity and language both matter. The normal third instruction needs the goal and two earlier action records; two slots cannot hold all three. Four slots can, but repeated descriptions and inventory compete for that allowance. Two generated quests need only two actions despite the three-command generation setting. In this diagnostic, even full memory failed one case because the controller misread an insertion instruction. Another full-memory win took seventeen commands after an earlier instruction-grounding failure. Since then the parser tells the requested action apart from clauses describing steps already done. Regression checks cover those two parsing repairs.\nOf 5,336 candidate-removal pairs, five have positive signed effects, three negative and 5,328 zero. The negative cases retain an especially useful distinction: removing a candidate lets the FIFO continuation win, but the main ranking removes a different record. The recorded effects expose something the default scoring rule does not exploit. A zero final-score effect also need not mean that intermediate actions were unchanged or that the record is irrelevant under every continuation.\nA subsequent four-game development used the repaired parser to compare that default rule with an optional rule that selects a removal when its measured continuation improves on FIFO. At four slots the optional rule won one game; default measured retention, FIFO and utility won none. Seeded random won the same game. Every limited policy scored zero at two slots, while full memory won all four games in three actions each. The two measured rules together added 5,408 replays. The optional rule\u0027s one improving selection kept the goal for the next action, then lost it before the third; its eventual win came through a six-action fallback. Four games, with random matching the one win, say little about retention in general. Every rule ran under the repaired controller, so they say nothing about what repairing the parser bought.\nPut measurement on the same bill\nThe counts below belong to the measured arms. Each row\u0027s elapsed time already includes its probes or replays. Adding the two time columns would charge that work twice.\nWorkload\tSlots\tMain episodes\tExtra probe or replay episodes\tInclusive seconds\tProbe or replay seconds\t\nTutor\t2\t1,280\t2,096,128\t2,087.329\t2,086.370\t\nTutor\t4\t1,280\t3,694,592\t4,253.775\t4,252.780\t\nContinual\t1\t192\t113,792\t301.467\t301.022\t\nContinual\t2\t192\t246,528\t618.282\t617.819\t\nConversation\t2\t256\t10,356\t17.000\t16.673\t\nConversation\t4\t256\t16,616\t30.840\t30.464\t\nTextWorld\t2\t16\t3,912\t1,028.318\t1,024.377\t\nTextWorld\t4\t16\t6,760\t1,803.517\t1,799.584\t\nThose are episode-execution timings. Saving and checking the result files adds work outside them; TextWorld\u0027s game preparation is also separate. Store byte and slot counts describe retained record payloads, not process memory or every probe\u0027s working storage. The full policy outcomes, seed spreads and costs are in the notes; the saved notebook recomputes the reported gain and cost comparisons from the retained summaries.\nWhat a useful next comparison has to preserve\nThese findings give the laboratory a real answer to build on. Tutor and Conversation establish gains against their declared utility comparators. Continual establishes a gain against utility and a loss against no memory. TextWorld provides diagnostic cases where a simpler policy gets the same wins for far less work. Changing the workload, controller or retention rule can be worthwhile precisely because those differences now have identifiable causes to investigate.\nA revised method needs a separately declared comparison on fresh cases, with the old adverse and null outcomes still visible. The three-seed FIFO replay-budget example asks a separate question about capacity; it is not a confirmation of these policy results. KeyDoor and Bandit, the two control tasks of a separate diagnostic, cannot rank the policies either: every policy with at least one slot keeps the current cue until it is used, so all of them score the same.\nThe stronger question is whether a policy improves the answer under a common total resource allowance, including the work spent deciding what to remember. Until that comparison is made useful, an expensive measurement is evidence to understand, not a reason to deploy its winner.\nReckon, Tutor confirmation completed 15 November 2026, result eef872b88357, source 3d3aea6. The benchmark manual identifies the fixed protocol, all 256 seeds and retained results. The analysis unit is a seed\u0027s mean over five episodes; the inner probes use fresh FIFO-reference tasks.\nReckon, Continual confirmation completed 16 November 2026, result 7e2728490cc1, source adad858. The benchmark manual preserves both primary contrasts, 64 seed means over three episodes, and full measurement cost.\nReckon, Conversation confirmation completed 16 November 2026, result df3d0053c39f, protocol source e60a4a2. The notebook guide distinguishes the 256-seed confirmation from calibration and earlier read-boundary ablations. Each candidate has one deterministic replay pair; inferential intervals concern outer-seed policy differences.\nReckon, TextWorld retention diagnostic completed 16 November 2026, result 6676e6a9ecd8, source dc90275. The notebook guide preserves the sixteen cases, controller limits and complete costs. These games use live environments and a scripted controller, with no model call or hidden solution.\n","url":"https://causality.in/collections/evidence-and-evaluation/from-observation-to-evaluation/what-did-selective-memory-buy/","usageInfo":{"@id":"https://causality.in/terms/"}}</script>
   
 
   
@@ -524,7 +524,7 @@
 
   
   
-  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" data-search-label="Search" aria-label="Search, ⌘ K" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
+  <a class="control control--secondary shell__trigger shell__search-page shell__search-trigger" aria-label="Search" aria-keyshortcuts="Meta+K Control+K" href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;" 
 
 
   
@@ -722,6 +722,27 @@
 >About</a><p class="frame__destination-description">How Causality connects changing descriptions, learning within a unit and learning among units, with experiments that test what helps.</p></li>
         
       
+        
+        <li><a href="https:&#x2F;&#x2F;meet.causality.in&#x2F;" data-analytics-action="contact-menu" 
+
+
+
+ data-gazette-destination-kind="external"
+ data-relationship="external"
+
+
+
+
+
+
+ rel=" external"
+
+
+
+ aria-describedby=" external-description"
+>Contact</a></li>
+        
+      
       </ul>
     </nav>
     
@@ -763,7 +784,7 @@
     <span id="reading-overflow-label" hidden>Scroll sideways to see the rest. Use the arrow keys when focused.</span>
     
 
-    <article class="reading-document">
+    <div class="reading-composition"><article class="reading-document"><div class="reading-opening">
     <header class="reading-page-header">
     
       
@@ -873,8 +894,245 @@
     </header>
     
     
+    </div>
 
     <div class="publication-layout">
+      
+      <div class="reading-metadata">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dl class="reading-credit">
+  <div class="reading-byline"><dt>By</dt> <dd>
+<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="cross-site"
+ data-relationship="crossing"
+
+ data-gazette-destination-site="site:getharsh"
+ data-gazette-destination-content="content:getharsh-about"
+
+
+ data-gazette-destination-theme="theme:chronicle"
+ 
+
+
+ rel="author"
+
+
+
+ aria-describedby=" crossing-description"
+>Harsh Joshi</a>
+</dd></div>
+  
+  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-11-18">18 November 2026</time></dd></div>
+  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
+</dl>
+
+
+
+      
+
+
+      
+
+
+
+<details class="reading-keywords"><summary><span>Keywords</span> <span>6</span></summary><ul>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=memory%20retention%20experiments" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>memory retention experiments</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=probe%20cost" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>probe cost</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=paired%20comparisons" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>paired comparisons</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=continual%20learning" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>continual learning</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=literal%20recall" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>literal recall</a></li>
+
+<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=TextWorld" 
+
+  
+  
+  
+
+
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-search"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>TextWorld</a></li>
+
+</ul></details>
+
+
+
+      </div>
+      
       <div class="reading-navigation">
       
       
@@ -1392,412 +1650,8 @@
   </span>
 </div>
 
-      
-      <aside class="reading-sidebar">
-      <div class="reading-metadata">
-      
-
-
-
-
-
-
-
-
-
-
-
-
-
-<dl class="reading-credit">
-  <div class="reading-byline"><dt>By</dt> <dd>
-<a href="https:&#x2F;&#x2F;getharsh.in&#x2F;about&#x2F;" data-analytics-action="byline" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="cross-site"
- data-relationship="crossing"
-
- data-gazette-destination-site="site:getharsh"
- data-gazette-destination-content="content:getharsh-about"
-
-
- data-gazette-destination-theme="theme:chronicle"
- 
-
-
- rel="author"
-
-
-
- aria-describedby=" crossing-description"
->Harsh Joshi</a>
-</dd></div>
-  
-  <div class="reading-date"><dt>Published</dt> <dd><time datetime="2026-11-18">18 November 2026</time></dd></div>
-  <div class="reading-date"><dt>Revised</dt> <dd><time datetime="2026-11-28T10:32:50+05:30">28 November 2026</time></dd></div>
-</dl>
-
-
-
-      
-
-
-      
-
-
-
-<details class="reading-keywords"><summary><span>Keywords</span> <span>6</span></summary><ul>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=memory%20retention%20experiments" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->memory retention experiments</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=probe%20cost" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->probe cost</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=paired%20comparisons" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->paired comparisons</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=continual%20learning" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->continual learning</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=literal%20recall" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->literal recall</a></li>
-
-<li><a href="https:&#x2F;&#x2F;causality.in&#x2F;search&#x2F;?keyword=TextWorld" 
-
-  
-  
-  
-
-
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-search"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->TextWorld</a></li>
-
-</ul></details>
-
-
-
-      </div>
-      
-
-
-
-
-  
-    
-    
-  
-
-
-
-  
-
-  
-
-  
-
-  
-
-  
-
-
-
-
-
-<div class="reading-resources">
-
-<h2>Continue exploring</h2>
-<nav class="reading-related discovery-explorer" aria-label="Continue exploring" data-discovery-origin="What did selective memory buy?" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
-  <ul>
-  
-    <li class="reading-card card-surface">
-      <h3><a class="reading-related__title" href="https:&#x2F;&#x2F;causality.in&#x2F;collections&#x2F;evidence-and-evaluation&#x2F;from-observation-to-evaluation&#x2F;ema-vs-bayesian-updates&#x2F;" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:reckon-ema-vs-bayesian-updates"
- data-gazette-destination-relationships="related"
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->EMA and Bayesian updates for online scoring</a></h3>
-      <p>Follow an implemented EMA update into delayed-cue retention, then compare what a candidate Bayesian estimate would add.</p>
-      
-    </li>
-  
-    <li class="reading-card card-surface">
-      <h3><a class="reading-related__title" href="https:&#x2F;&#x2F;causality.in&#x2F;reckon&#x2F;compare-replay-budgets&#x2F;" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:reckon-compare-replay-budgets"
- data-gazette-destination-relationships="related"
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->Compare two replay budgets</a></h3>
-      <p>Follow a local continual-classification comparison from matched inputs through saved accuracy matrices and event logs to their interpretation.</p>
-      
-    </li>
-  
-    <li class="reading-card card-surface">
-      <h3><a class="reading-related__title" href="https:&#x2F;&#x2F;causality.in&#x2F;collections&#x2F;evidence-and-evaluation&#x2F;from-observation-to-evaluation&#x2F;causal-inference-primer&#x2F;" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-causal-inference-primer"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->Did the cache make it faster?</a></h3>
-      <p>Latency falls after a cache rollout. Which comparison could separate the cache&#x27;s contribution from the changing traffic?</p>
-      
-    </li>
-  
-    <li class="reading-card card-surface">
-      <h3><a class="reading-related__title" href="https:&#x2F;&#x2F;causality.in&#x2F;reckon&#x2F;" 
-
-
-  
-  
-  
-  
-  
-
-
- data-gazette-destination-kind="internal-native"
- data-relationship="native"
-
- data-gazette-destination-site="site:causality"
- data-gazette-destination-content="content:causality-project-reckon"
-
-
- data-gazette-destination-theme="theme:lattice"
- 
-
-
-
-
-
-
-
->Reckon</a></h3>
-      <p>Measure what memory changes for its cost, and compare proposed improvements before deciding to use them. Reckon is an open-source laboratory that runs on your own machine.</p>
-      
-    </li>
-  
-  </ul>
-</nav>
-
-
-</div>
-
-
-      </aside>
-      
     </div>
+    <div class="reading-tail">
     
 
 
@@ -2600,7 +2454,176 @@ measured: 3/16
     
     
     
+    </div>
     </article>
+    
+
+
+
+
+  
+    
+    
+  
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+<div class="reading-resources">
+
+<h2 id="base:related-heading">Continue exploring</h2>
+<nav class="reading-related discovery-explorer" aria-labelledby="base:related-heading" data-discovery-origin="What did selective memory buy?" data-discovery-previous="Previous related article" data-discovery-next="Next related article">
+  <ul>
+  
+    <li class="reading-card card-surface">
+      <h3><a class="reading-related__title" href="https:&#x2F;&#x2F;causality.in&#x2F;collections&#x2F;evidence-and-evaluation&#x2F;from-observation-to-evaluation&#x2F;ema-vs-bayesian-updates&#x2F;" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:reckon-ema-vs-bayesian-updates"
+ data-gazette-destination-relationships="related"
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>EMA and Bayesian updates for online scoring</a></h3>
+      <p>Follow an implemented EMA update into delayed-cue retention, then compare what a candidate Bayesian estimate would add.</p>
+      
+    </li>
+  
+    <li class="reading-card card-surface">
+      <h3><a class="reading-related__title" href="https:&#x2F;&#x2F;causality.in&#x2F;reckon&#x2F;compare-replay-budgets&#x2F;" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:reckon-compare-replay-budgets"
+ data-gazette-destination-relationships="related"
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>Compare two replay budgets</a></h3>
+      <p>Follow a local continual-classification comparison from matched inputs through saved accuracy matrices and event logs to their interpretation.</p>
+      
+    </li>
+  
+    <li class="reading-card card-surface">
+      <h3><a class="reading-related__title" href="https:&#x2F;&#x2F;causality.in&#x2F;collections&#x2F;evidence-and-evaluation&#x2F;from-observation-to-evaluation&#x2F;causal-inference-primer&#x2F;" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-causal-inference-primer"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>Did the cache make it faster?</a></h3>
+      <p>Latency falls after a cache rollout. Which comparison could separate the cache&#x27;s contribution from the changing traffic?</p>
+      
+    </li>
+  
+    <li class="reading-card card-surface">
+      <h3><a class="reading-related__title" href="https:&#x2F;&#x2F;causality.in&#x2F;reckon&#x2F;" 
+
+
+  
+  
+  
+  
+  
+
+
+ data-gazette-destination-kind="internal-native"
+ data-relationship="native"
+
+ data-gazette-destination-site="site:causality"
+ data-gazette-destination-content="content:causality-project-reckon"
+
+
+ data-gazette-destination-theme="theme:lattice"
+ 
+
+
+
+
+
+
+
+>Reckon</a></h3>
+      <p>Measure what memory changes for its cost, and compare proposed improvements before deciding to use them. Reckon is an open-source laboratory that runs on your own machine.</p>
+      
+    </li>
+  
+  </ul>
+</nav>
+
+
+</div>
+
+
+    </div>
     
     
     
@@ -2609,10 +2632,10 @@ measured: 3/16
 
 
 <div class="services-closing">
-<section class="focus-reveal focus-reveal--centred" data-focus-reveal data-focus-mode="once">
+<section class="focus-reveal focus-reveal--centred" aria-labelledby="base:services-heading" data-focus-reveal data-focus-mode="once">
 <div class="services-invitation focus-reveal__content">
-  <h2>Engage our services</h2>
-  <a class="control control--primary" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
+  <h2 id="base:services-heading">Engage our services</h2>
+  <a class="control control--primary" id="base:services-action" aria-labelledby="base:services-action base:services-heading" data-enquiry-button="services-invitation" href="https:&#x2F;&#x2F;rawthoughts.in&#x2F;services&#x2F;" 
 
 
   
@@ -2817,6 +2840,8 @@ measured: 3/16
         
           
             
+          
+        
           
         
           
